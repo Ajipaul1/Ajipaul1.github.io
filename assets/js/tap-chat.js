@@ -17,7 +17,7 @@
   var CONFIG_ID = 'e2fb1fc1-9e97-45f6-b7be-bc391794d452';
   var WIDGET = 'https://cloud.google.com/ai/gen-app-builder/client?hl=en_US';
   var WHATSAPP = 'https://wa.me/916282520339?text=' + encodeURIComponent('Hi TechAuditPros, I would like to talk about a project.');
-  var LOGO = '/assets/logoonly.svg?v=2';
+  var LOGO = '/assets/logoonly.svg?v=3';
   var FONT = '"IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
   var TRIGGER = 'tapChatTrigger';
   var state = 'idle';      // idle, loading, ready, failed

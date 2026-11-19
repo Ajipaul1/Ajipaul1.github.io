@@ -1,12 +1,14 @@
 'use strict';
-// LOGO ON EVERY PAGE (owner, 2026-10-15: "Option A, screen face ... make it as logo on site ... jumping ... place
-// nicely on the TechAuditPros letters, only the logo"). In every page's header and footer:
-//   - the old "TA" box becomes the laptop screen-face mark (drawn in tap_mark.js), inline so it can move;
-//   - the name gets the homepage title's split: "Tech" navy, "AuditPros" orange;
-//   - only the mark moves: when the page opens it jumps straight up and bounces lower each time until it rests
-//     (owner, 15 Oct: no travelling), does it again when pointed at, and blinks every few seconds;
-//     people who ask their device for less motion get it still;
-//   - the phone home-screen icon link points at the new 180 px icon (was the 64 px favicon).
+// LOGO ON EVERY PAGE (owner, 2026-11-19: the new logo "A, Blocks" on the website everywhere, the favicon too).
+// In every page's header and footer:
+//   - the mark is the three TAP blocks (drawn in tap_mark.js), inline so it can move; T and P take the page's navy;
+//   - a thin line, then the name "TechAuditPros" in one colour, as outlines (no font to load; a screen reader still
+//     reads "TechAuditPros"). A page holds the outline once: the footer's name points at the header's;
+//   - only the mark moves: when the page opens the three blocks slide into place once, and the orange A lifts a
+//     little when the logo is pointed at; people who ask their device for less motion get it still;
+//   - the icon links carry ?v=3, so a browser that kept the old icon fetches the new one.
+// It also still upgrades the two older logos it finds: the "TA" box (before 2026-10-15) and the laptop screen face
+// (2026-10-15 to 2026-11-19).
 // The favicon files, logoonly.svg (also the logo Google reads) and favicon.ico come from build_kit.js.
 //
 //   node scripts/brand/apply_logo.js           update the pages
@@ -22,41 +24,47 @@ const ROOT = path.resolve(__dirname, '..', '..');
 const CHECK = process.argv.includes('--check');
 const SKIP = /^(archive|node_modules|\.git|scripts|test-results|playwright-report|tools)$/;
 const EXTRA = ['archive/in-kerala-pre-film/index.html'];
+const ICON_V = 3;
 
-const OLD_MARK = '<span class="logo-mark">TA</span>';
+const TA_BOX = '<span class="logo-mark">TA</span>';
 const NEW_MARK = '<span class="logo-mark tap-mark" aria-hidden="true"><svg viewBox="' + [M.TIGHT.x, M.TIGHT.y, M.TIGHT.w, M.TIGHT.h].join(' ')
-  + '" focusable="false">' + M.parts('color') + '</svg></span>';
-const OLD_NAME = '<span class="logo-text">TechAuditPros</span>';
-const NEW_NAME = '<span class="logo-text"><span class="lt-t">Tech</span>AuditPros</span>';
+  + '" focusable="false">' + M.parts('inline') + '</svg></span>';
+const ANY_MARK_RE = /<span class="logo-mark tap-mark" aria-hidden="true"><svg[\s\S]*?<\/svg><\/span>/g;
+// the name in a logo link: plain text, the two-colour split of 2026-10-15, or outlines already
+const NAME_RE = /<span class="logo-text">(?:TechAuditPros|<span class="lt-t">Tech<\/span>AuditPros|<svg class="tap-word"[\s\S]*?<\/svg>)<\/span>/;
+const newName = (first) => '<span class="logo-text">' + M.wordInline(first) + '</span>';
 
-// the bounce (owner, 15 Oct: "do not make it travel ... only jump upward, downward in the empty space and slowly stop,
-// professional"): it jumps straight up from its own place and bounces lower each time until it rests. Going up it
-// slows down (U), coming down it speeds up (D), like a real jump. --tm-h = the height of the first jump.
-const U = 'animation-timing-function:cubic-bezier(.22,.7,.4,1)', D = 'animation-timing-function:cubic-bezier(.6,0,.78,.35)';
-const H = (k) => 'translateY(calc(var(--tm-h) * -' + k + '))';
-const BOUNCE = '0%{transform:none}7%{transform:scale(1.07,.91);' + U + '}24%{transform:' + H(1) + ' scale(.97,1.04);' + D + '}'
-  + '40%{transform:scale(1.09,.9);' + U + '}53%{transform:' + H(.48) + ' scale(.99,1.02);' + D + '}64%{transform:scale(1.05,.95);' + U + '}'
-  + '73%{transform:' + H(.2) + ';' + D + '}81%{transform:scale(1.025,.975);' + U + '}87%{transform:' + H(.07) + ';' + D + '}93%{transform:scale(1.01,.99)}100%{transform:none}';
 const CSS = [
   '<!-- brand-logo:start -->',
   '<style>',
-  '/* the laptop screen-face logo (scripts/brand/apply_logo.js): only the mark moves, never the name */',
-  '.header-logo .logo-mark.tap-mark{width:44px;height:37px;background:none!important;border-radius:0!important;overflow:visible;--tm-h:20px}',
-  '.tap-mark svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:50% 100%}',
-  '.tap-mark .tm-eyes{transform-box:fill-box;transform-origin:50% 50%;animation:tm-blink 6s ease-in-out 2.3s infinite}',
-  '.site-header .tap-mark svg,header .tap-mark svg{animation:tm-bounce 1.8s ease .4s both}',
-  '.header-logo:hover .tap-mark svg,.header-logo:focus-visible .tap-mark svg{animation:tm-bounce2 1.8s ease both}',
-  '.header-logo .logo-text .lt-t{color:var(--navy-deep,#0B2036)}',
-  '@keyframes tm-bounce{' + BOUNCE + '}',
-  '@keyframes tm-bounce2{' + BOUNCE + '}',
-  '@keyframes tm-blink{0%,3%,7%,100%{transform:none}5%{transform:scaleY(.12)}}',
-  '@media (max-width:640px){.header-logo .logo-mark.tap-mark{width:36px;height:30px;--tm-h:14px}}',
-  '@media (prefers-reduced-motion:reduce){.tap-mark svg,.tap-mark .tm-eyes{animation:none!important}}',
+  '/* the TAP blocks logo (scripts/brand/apply_logo.js): the mark, a thin line, the name as outlines; only the mark moves */',
+  // mark and name on one row, the small tagline (where a page has one) under both: narrower than beside the mark, so the menu keeps its room
+  '.header-logo{display:grid;grid-template-columns:auto 1fr;justify-content:start;align-items:center;column-gap:14px;row-gap:6px}',
+  '.header-logo .header-logo-text-wrap{display:contents}',
+  '.header-logo .logo-tagline{grid-column:1 / -1}',
+  '@media (min-width:1200px){.header-logo .logo-tagline{white-space:nowrap}}',
+  '/* the one page with a dark header and footer (/in/kerala/, body.kf): white blocks and a lighter line, like its white name */',
+  'body.kf .header-logo .logo-mark.tap-mark{color:#fff}',
+  'body.kf .header-logo .logo-mark.tap-mark::after{background:rgba(255,255,255,.3)}',
+  '.header-logo .logo-mark.tap-mark{position:relative;width:74px;height:28px;margin-right:13px;background:none!important;border-radius:0!important;overflow:visible;color:var(--navy-deep,#0B2036)}',
+  '.header-logo .logo-mark.tap-mark::after{content:"";position:absolute;right:-14px;top:50%;width:1px;height:30px;margin-top:-15px;background:var(--line-strong,#C3CDCA)}',
+  '.tap-mark svg{display:block;width:100%;height:100%;overflow:visible}',
+  '.header-logo .logo-text{display:block;color:var(--navy-deep,#0B2036);line-height:0}',
+  '.header-logo .logo-text .tap-word{display:block;height:' + M.WORD_EM + 'em;width:auto;overflow:visible}',
+  '.tap-mark .tm-a{transition:transform .25s cubic-bezier(.2,.8,.2,1)}',
+  '.header-logo:hover .tap-mark .tm-a,.header-logo:focus-visible .tap-mark .tm-a{transform:translateY(-4px)}',
+  '.site-header .tap-mark path,header .tap-mark path{animation:tm-in .5s cubic-bezier(.2,.8,.2,1) backwards}',
+  '.site-header .tap-mark .tm-t,header .tap-mark .tm-t{--tm-x:0px;--tm-y:-12px;animation-delay:.2s}',
+  '.site-header .tap-mark .tm-a,header .tap-mark .tm-a{--tm-x:0px;--tm-y:12px;animation-delay:.32s}',
+  '.site-header .tap-mark .tm-p,header .tap-mark .tm-p{--tm-x:12px;--tm-y:0px;animation-delay:.44s}',
+  '@keyframes tm-in{from{opacity:0;transform:translate(var(--tm-x),var(--tm-y))}to{opacity:1;transform:none}}',
+  '@media (max-width:640px){.header-logo .logo-mark.tap-mark{width:58px;height:22px;margin-right:11px}.header-logo .logo-mark.tap-mark::after{right:-13px;height:24px;margin-top:-12px}}',
+  '@media (prefers-reduced-motion:reduce){.tap-mark path{animation:none!important;transition:none!important}}',
   '</style>',
   '<!-- brand-logo:end -->'
 ];
 const BLOCK_RE = /<!-- brand-logo:start -->[\s\S]*?<!-- brand-logo:end -->\r?\n?/;
-const ICON_RE = /(<link href="[^"?]*?(?:favicon-(?:16|32|48|64).png|logoonly.svg|apple-touch-icon.png))(" rel="(?:icon|apple-touch-icon)")/g;
+const ICON_RE = /(<link href="[^"?]*?(?:favicon-(?:16|32|48|64)\.png|logoonly\.svg|apple-touch-icon\.png))(?:\?v=\d+)?(" rel="(?:icon|apple-touch-icon)")/g;
 const TOUCH_RE = /<link (?:href="([^"]*?)favicon-64\.png" rel="apple-touch-icon"|rel="apple-touch-icon" href="([^"]*?)favicon-64\.png")\s*\/?>/g;
 
 function pages() {
@@ -75,13 +83,19 @@ for (const file of pages()) {
   const before = fs.readFileSync(file, 'utf8');
   let h = before;
   const nl = h.includes('\r\n') ? '\r\n' : '\n';
-  const marks = h.split(OLD_MARK).length - 1;
-  if (marks) { h = h.split(OLD_MARK).join(NEW_MARK); tally.marks += marks; }
-  // the name: only inside a header-logo link that now has the new mark (older blog templates keep their own style)
+  // the mark: the old "TA" box and the laptop screen face both become the TAP blocks
+  const boxes = h.split(TA_BOX).length - 1;
+  if (boxes) { h = h.split(TA_BOX).join(NEW_MARK); tally.marks += boxes; }
+  h = h.replace(ANY_MARK_RE, function (m) { if (m === NEW_MARK) return m; tally.marks++; return NEW_MARK; });
+  // the name: only inside a logo link that has the new mark (older blog templates keep their own style);
+  // the first one on a page carries the outline, the others point at it
+  let seen = 0;
   h = h.replace(/<a class="header-logo"[^>]*>[\s\S]*?<\/a>/g, function (a) {
-    if (a.indexOf('tap-mark') < 0 || a.indexOf(OLD_NAME) < 0) return a;
-    tally.names++;
-    return a.split(OLD_NAME).join(NEW_NAME);
+    if (a.indexOf('tap-mark') < 0 || !NAME_RE.test(a)) return a;
+    const b = a.replace(NAME_RE, newName(seen === 0));
+    seen++;
+    if (b !== a) tally.names++;
+    return b;
   });
   if (h.indexOf('tap-mark') >= 0) {
     const block = CSS.join(nl) + nl;
@@ -95,8 +109,8 @@ for (const file of pages()) {
     }
   }
   h = h.replace(TOUCH_RE, function (m, a, b) { tally.touch++; return '<link href="' + (a || b) + 'apple-touch-icon.png" rel="apple-touch-icon"/>'; });
-  // the icon links carry ?v=2 (15 Oct): a browser that kept the old favicon fetches the new one
-  h = h.replace(ICON_RE, function (m, a, b) { tally.iconv++; return a + '?v=2' + b; });
+  // the icon links carry ?v=<ICON_V>: a browser that kept the old favicon fetches the new one
+  h = h.replace(ICON_RE, function (m, a, b) { const n = a + '?v=' + ICON_V + b; if (n !== m) tally.iconv++; return n; });
   if (h !== before) {
     tally.files++;
     if (!CHECK) fs.writeFileSync(file, h);

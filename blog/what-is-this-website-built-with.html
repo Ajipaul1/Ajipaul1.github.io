@@ -94,12 +94,12 @@
 }
 </script>
 <!-- Favicons -->
-<link href="/assets/favicon-32.png?v=2" rel="icon" sizes="32x32" type="image/png"/>
-<link href="/assets/favicon-16.png?v=2" rel="icon" sizes="16x16" type="image/png"/>
-<link href="/assets/favicon-48.png?v=2" rel="icon" sizes="48x48" type="image/png"/>
-<link href="/assets/favicon-64.png?v=2" rel="icon" sizes="64x64" type="image/png"/>
-<link href="/assets/logoonly.svg?v=2" rel="icon" type="image/svg+xml"/>
-<link href="/assets/apple-touch-icon.png?v=2" rel="apple-touch-icon"/>
+<link href="/assets/favicon-32.png?v=3" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/favicon-16.png?v=3" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/assets/favicon-48.png?v=3" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/assets/favicon-64.png?v=3" rel="icon" sizes="64x64" type="image/png"/>
+<link href="/assets/logoonly.svg?v=3" rel="icon" type="image/svg+xml"/>
+<link href="/assets/apple-touch-icon.png?v=3" rel="apple-touch-icon"/>
 <!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -1056,18 +1056,28 @@
     </script>
 <!-- brand-logo:start -->
 <style>
-/* the laptop screen-face logo (scripts/brand/apply_logo.js): only the mark moves, never the name */
-.header-logo .logo-mark.tap-mark{width:44px;height:37px;background:none!important;border-radius:0!important;overflow:visible;--tm-h:20px}
-.tap-mark svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:50% 100%}
-.tap-mark .tm-eyes{transform-box:fill-box;transform-origin:50% 50%;animation:tm-blink 6s ease-in-out 2.3s infinite}
-.site-header .tap-mark svg,header .tap-mark svg{animation:tm-bounce 1.8s ease .4s both}
-.header-logo:hover .tap-mark svg,.header-logo:focus-visible .tap-mark svg{animation:tm-bounce2 1.8s ease both}
-.header-logo .logo-text .lt-t{color:var(--navy-deep,#0B2036)}
-@keyframes tm-bounce{0%{transform:none}7%{transform:scale(1.07,.91);animation-timing-function:cubic-bezier(.22,.7,.4,1)}24%{transform:translateY(calc(var(--tm-h) * -1)) scale(.97,1.04);animation-timing-function:cubic-bezier(.6,0,.78,.35)}40%{transform:scale(1.09,.9);animation-timing-function:cubic-bezier(.22,.7,.4,1)}53%{transform:translateY(calc(var(--tm-h) * -0.48)) scale(.99,1.02);animation-timing-function:cubic-bezier(.6,0,.78,.35)}64%{transform:scale(1.05,.95);animation-timing-function:cubic-bezier(.22,.7,.4,1)}73%{transform:translateY(calc(var(--tm-h) * -0.2));animation-timing-function:cubic-bezier(.6,0,.78,.35)}81%{transform:scale(1.025,.975);animation-timing-function:cubic-bezier(.22,.7,.4,1)}87%{transform:translateY(calc(var(--tm-h) * -0.07));animation-timing-function:cubic-bezier(.6,0,.78,.35)}93%{transform:scale(1.01,.99)}100%{transform:none}}
-@keyframes tm-bounce2{0%{transform:none}7%{transform:scale(1.07,.91);animation-timing-function:cubic-bezier(.22,.7,.4,1)}24%{transform:translateY(calc(var(--tm-h) * -1)) scale(.97,1.04);animation-timing-function:cubic-bezier(.6,0,.78,.35)}40%{transform:scale(1.09,.9);animation-timing-function:cubic-bezier(.22,.7,.4,1)}53%{transform:translateY(calc(var(--tm-h) * -0.48)) scale(.99,1.02);animation-timing-function:cubic-bezier(.6,0,.78,.35)}64%{transform:scale(1.05,.95);animation-timing-function:cubic-bezier(.22,.7,.4,1)}73%{transform:translateY(calc(var(--tm-h) * -0.2));animation-timing-function:cubic-bezier(.6,0,.78,.35)}81%{transform:scale(1.025,.975);animation-timing-function:cubic-bezier(.22,.7,.4,1)}87%{transform:translateY(calc(var(--tm-h) * -0.07));animation-timing-function:cubic-bezier(.6,0,.78,.35)}93%{transform:scale(1.01,.99)}100%{transform:none}}
-@keyframes tm-blink{0%,3%,7%,100%{transform:none}5%{transform:scaleY(.12)}}
-@media (max-width:640px){.header-logo .logo-mark.tap-mark{width:36px;height:30px;--tm-h:14px}}
-@media (prefers-reduced-motion:reduce){.tap-mark svg,.tap-mark .tm-eyes{animation:none!important}}
+/* the TAP blocks logo (scripts/brand/apply_logo.js): the mark, a thin line, the name as outlines; only the mark moves */
+.header-logo{display:grid;grid-template-columns:auto 1fr;justify-content:start;align-items:center;column-gap:14px;row-gap:6px}
+.header-logo .header-logo-text-wrap{display:contents}
+.header-logo .logo-tagline{grid-column:1 / -1}
+@media (min-width:1200px){.header-logo .logo-tagline{white-space:nowrap}}
+/* the one page with a dark header and footer (/in/kerala/, body.kf): white blocks and a lighter line, like its white name */
+body.kf .header-logo .logo-mark.tap-mark{color:#fff}
+body.kf .header-logo .logo-mark.tap-mark::after{background:rgba(255,255,255,.3)}
+.header-logo .logo-mark.tap-mark{position:relative;width:74px;height:28px;margin-right:13px;background:none!important;border-radius:0!important;overflow:visible;color:var(--navy-deep,#0B2036)}
+.header-logo .logo-mark.tap-mark::after{content:"";position:absolute;right:-14px;top:50%;width:1px;height:30px;margin-top:-15px;background:var(--line-strong,#C3CDCA)}
+.tap-mark svg{display:block;width:100%;height:100%;overflow:visible}
+.header-logo .logo-text{display:block;color:var(--navy-deep,#0B2036);line-height:0}
+.header-logo .logo-text .tap-word{display:block;height:0.734em;width:auto;overflow:visible}
+.tap-mark .tm-a{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.header-logo:hover .tap-mark .tm-a,.header-logo:focus-visible .tap-mark .tm-a{transform:translateY(-4px)}
+.site-header .tap-mark path,header .tap-mark path{animation:tm-in .5s cubic-bezier(.2,.8,.2,1) backwards}
+.site-header .tap-mark .tm-t,header .tap-mark .tm-t{--tm-x:0px;--tm-y:-12px;animation-delay:.2s}
+.site-header .tap-mark .tm-a,header .tap-mark .tm-a{--tm-x:0px;--tm-y:12px;animation-delay:.32s}
+.site-header .tap-mark .tm-p,header .tap-mark .tm-p{--tm-x:12px;--tm-y:0px;animation-delay:.44s}
+@keyframes tm-in{from{opacity:0;transform:translate(var(--tm-x),var(--tm-y))}to{opacity:1;transform:none}}
+@media (max-width:640px){.header-logo .logo-mark.tap-mark{width:58px;height:22px;margin-right:11px}.header-logo .logo-mark.tap-mark::after{right:-13px;height:24px;margin-top:-12px}}
+@media (prefers-reduced-motion:reduce){.tap-mark path{animation:none!important;transition:none!important}}
 </style>
 <!-- brand-logo:end -->
 </head>
@@ -1087,9 +1097,9 @@
     <div class="main-header-bar">
         <div class="container header-container">
             <a class="header-logo" href="/">
-                <span class="logo-mark tap-mark" aria-hidden="true"><svg viewBox="4 5.75 56 46.95" focusable="false"><rect x="9" y="7" width="46" height="34" rx="8" fill="#0B2036" stroke="#D9531E" stroke-width="2.5"/><g class="tm-eyes"><g fill="#FFB547"><circle cx="24.5" cy="23" r="7"/><circle cx="39.5" cy="23" r="7"/></g><g fill="#0B2036"><circle cx="25.6" cy="22" r="3.3"/><circle cx="40.6" cy="22" r="3.3"/></g><g fill="#fff"><circle cx="26.7" cy="20.8" r="1.1"/><circle cx="41.7" cy="20.8" r="1.1"/></g></g><path d="M27.5 33 Q32 36.6 36.5 33" fill="none" stroke="#FFB547" stroke-width="2.4" stroke-linecap="round"/><path d="M4 45 H60 L56 52.5 H8 Z" fill="#0B2036"/><path d="M9 51.8 H55" stroke="#FF8A4C" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+                <span class="logo-mark tap-mark" aria-hidden="true"><svg viewBox="0 0 126 48" focusable="false"><path class="tm-t" fill="currentColor" d="M0 0H44V14H29V48H15V14H0Z"/><path class="tm-a" fill="#D9531E" d="M42 48L66 0L90 48H74L66 32L58 48Z"/><path class="tm-p" fill="currentColor" d="M97 0H111A15 15 0 0 1 111 30V48H97Z"/></svg></span>
                 <span class="header-logo-text-wrap">
-                    <span class="logo-text"><span class="lt-t">Tech</span>AuditPros</span>
+                    <span class="logo-text"><svg class="tap-word" viewBox="4.4 -144.6 1284 146.79999999999998" role="img" aria-label="TechAuditPros" focusable="false"><path id="tap-word-d" fill="currentColor" d="M77 0L49 0L49-138L77-138L77 0ZM121-116L4-116L4-141L121-141L121-116ZM158 2L158 2Q142 2 131-5Q119-11 112-22Q105-34 105-48L105-48Q105-63 112-74Q118-85 130-92Q142-99 156-99L156-99Q170-99 181-93Q191-86 197-75Q203-64 203-51L203-51Q203-48 203-45Q203-43 202-39L202-39L121-39L121-59L190-59L179-51Q179-59 176-65Q173-71 168-74Q163-77 156-77L156-77Q148-77 142-74Q136-70 133-64Q130-57 130-49L130-49Q130-40 134-34Q137-27 143-24Q149-20 157-20L157-20Q165-20 171-23Q177-25 181-30L181-30L197-15Q190-6 180-2Q169 2 158 2ZM263 2L263 2Q248 2 237-5Q225-11 218-23Q211-34 211-48L211-48Q211-63 218-74Q225-85 237-92Q249-99 263-99L263-99Q275-99 284-95Q294-90 301-83L301-83L284-66Q280-70 275-72Q270-74 263-74L263-74Q256-74 250-71Q245-68 241-62Q238-56 238-48L238-48Q238-41 241-35Q245-29 250-26Q256-22 263-22L263-22Q270-22 275-25Q280-27 284-31L284-31L301-14Q294-6 284-2Q275 2 263 2ZM405 0L379 0L379-55Q379-64 374-69Q368-75 360-75L360-75Q354-75 350-72Q345-70 343-66Q340-61 340-55L340-55L330-61Q330-72 335-81Q340-89 348-94Q357-99 368-99L368-99Q379-99 387-94Q396-89 400-81Q405-72 405-61L405-61L405 0ZM340 0L314 0L314-145L340-145L340 0ZM445 0L417 0L473-141L496-141L552 0L523 0L479-115L489-115L445 0ZM522-26L447-26L447-49L522-49L522-26ZM603 2L603 2Q590 2 580-3Q570-9 565-18Q559-28 559-41L559-41L559-97L586-97L586-41Q586-35 588-31Q590-27 594-24Q598-22 603-22L603-22Q611-22 616-27Q620-32 620-41L620-41L620-97L647-97L647-41Q647-28 641-18Q636-9 626-3Q616 2 603 2ZM706 2L706 2Q693 2 682-5Q672-11 666-23Q659-34 659-48L659-48Q659-63 666-74Q672-85 682-92Q693-99 706-99L706-99Q717-99 725-94Q733-90 738-83Q743-75 744-66L744-66L744-31Q743-22 738-14Q733-7 725-2Q717 2 706 2ZM711-22L711-22Q718-22 724-26Q729-29 732-35Q735-41 735-48L735-48Q735-56 732-62Q729-68 724-71Q718-74 711-74L711-74Q703-74 698-71Q692-68 689-62Q686-56 686-48L686-48Q686-41 689-35Q692-29 698-26Q704-22 711-22ZM760-145L760 0L734 0L734-26L738-50L734-73L734-145L760-145ZM807 0L781 0L781-97L807-97L807 0ZM794-112L794-112Q788-112 784-117Q779-121 779-127L779-127Q779-133 784-138Q788-142 794-142L794-142Q801-142 805-138Q809-133 809-127L809-127Q809-121 805-117Q801-112 794-112ZM869 0L843 0L843-137L869-137L869 0ZM892-74L820-74L820-97L892-97L892-74ZM963-52L927-52L927-74L960-74Q966-74 971-77Q977-80 980-85Q983-89 983-96L983-96Q983-103 980-108Q977-113 971-116Q966-118 960-118L960-118L927-118L927-141L963-141Q976-141 987-135Q997-130 1004-120Q1010-110 1010-96L1010-96Q1010-83 1004-73Q997-63 987-58Q976-52 963-52L963-52ZM934 0L907 0L907-141L934-141L934 0ZM1052 0L1026 0L1026-97L1052-97L1052 0ZM1052-53L1052-53L1042-60Q1043-78 1052-88Q1061-99 1077-99L1077-99Q1084-99 1089-96Q1095-94 1100-89L1100-89L1083-70Q1081-72 1078-74Q1075-75 1071-75L1071-75Q1062-75 1057-70Q1052-64 1052-53ZM1150 2L1150 2Q1135 2 1123-5Q1112-11 1105-23Q1098-34 1098-49L1098-49Q1098-63 1105-74Q1111-85 1123-92Q1135-99 1149-99L1149-99Q1164-99 1176-92Q1188-85 1194-74Q1201-63 1201-49L1201-49Q1201-34 1194-23Q1188-11 1176-5Q1164 2 1150 2ZM1149-22L1149-22Q1157-22 1163-26Q1168-29 1171-35Q1174-41 1174-48L1174-48Q1174-56 1171-62Q1168-68 1162-71Q1157-74 1149-74L1149-74Q1142-74 1137-71Q1131-68 1128-62Q1125-56 1125-48L1125-48Q1125-41 1128-35Q1131-29 1137-26Q1142-22 1149-22ZM1249 2L1249 2Q1241 2 1233 0Q1225-2 1219-6Q1212-10 1207-16L1207-16L1223-31Q1228-26 1234-23Q1241-20 1249-20L1249-20Q1255-20 1259-22Q1262-24 1262-27L1262-27Q1262-31 1258-34Q1255-36 1249-37Q1244-39 1238-41Q1232-43 1226-46Q1220-49 1217-54Q1213-60 1213-69L1213-69Q1213-78 1218-85Q1222-91 1231-95Q1239-99 1251-99L1251-99Q1263-99 1272-95Q1282-91 1288-82L1288-82L1273-66Q1268-72 1263-74Q1257-77 1251-77L1251-77Q1245-77 1242-75Q1239-73 1239-70L1239-70Q1239-66 1242-64Q1246-62 1251-61Q1257-59 1263-57Q1269-55 1275-52Q1280-49 1284-43Q1287-37 1287-29L1287-29Q1287-14 1277-6Q1267 2 1249 2Z"/></svg></span>
                     <span class="logo-tagline">Your Dedicated Offshore Technical Team &bull; India</span>
                 </span>
             </a>
@@ -1518,8 +1528,8 @@
         <div class="footer-content">
             <div class="footer-column">
                 <a class="header-logo" href="/" style="margin-bottom: 16px;">
-                    <span class="logo-mark tap-mark" aria-hidden="true"><svg viewBox="4 5.75 56 46.95" focusable="false"><rect x="9" y="7" width="46" height="34" rx="8" fill="#0B2036" stroke="#D9531E" stroke-width="2.5"/><g class="tm-eyes"><g fill="#FFB547"><circle cx="24.5" cy="23" r="7"/><circle cx="39.5" cy="23" r="7"/></g><g fill="#0B2036"><circle cx="25.6" cy="22" r="3.3"/><circle cx="40.6" cy="22" r="3.3"/></g><g fill="#fff"><circle cx="26.7" cy="20.8" r="1.1"/><circle cx="41.7" cy="20.8" r="1.1"/></g></g><path d="M27.5 33 Q32 36.6 36.5 33" fill="none" stroke="#FFB547" stroke-width="2.4" stroke-linecap="round"/><path d="M4 45 H60 L56 52.5 H8 Z" fill="#0B2036"/><path d="M9 51.8 H55" stroke="#FF8A4C" stroke-width="1.8" stroke-linecap="round"/></svg></span>
-                    <span class="logo-text"><span class="lt-t">Tech</span>AuditPros</span>
+                    <span class="logo-mark tap-mark" aria-hidden="true"><svg viewBox="0 0 126 48" focusable="false"><path class="tm-t" fill="currentColor" d="M0 0H44V14H29V48H15V14H0Z"/><path class="tm-a" fill="#D9531E" d="M42 48L66 0L90 48H74L66 32L58 48Z"/><path class="tm-p" fill="currentColor" d="M97 0H111A15 15 0 0 1 111 30V48H97Z"/></svg></span>
+                    <span class="logo-text"><svg class="tap-word" viewBox="4.4 -144.6 1284 146.79999999999998" role="img" aria-label="TechAuditPros" focusable="false"><use href="#tap-word-d"/></svg></span>
                 </a>
                 <p>Your dedicated offshore technical team. We run your ERP, web development and SEO operations every month so you don't have to.</p>
                 <div class="footer-social-icons" style="display: flex; gap: 14px; margin-top: 16px; flex-wrap: wrap;">
