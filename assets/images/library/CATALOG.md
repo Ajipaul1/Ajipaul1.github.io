@@ -992,3 +992,13 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 **What's in it:** hero pictures and hero film (AI-made office pictures from the owner's own account, the logo placed from the brand kit; the people are not real staff and the page does not call them a team); recordings of our own work (the tyre ERP demo, and the Telgo, Oneiro, PowerZone and appliance repair sites); six sector films from Pexels (free licence: 8293017, 10135156, 34277591, 30086730, 7233787, 4477603) and four Pexels photographs (29454379, 21812146, 30705550, 19599329); two appliance-visit pictures the owner made for the Sherwood Park site; three charts cut from the owner's Search Console screenshots; the logos of Oneiro, Telgo and PowerZone in white, from their own sites, shown with the owner's word.
 
 **Region:** all. **Best used for:** the homepage only. **Used on:** /
+
+---
+
+## Homepage first-screen films, 2026-12-03 (assets/images/home9, assets/videos/home9)
+
+*Four full-screen backdrops for the homepage hero, from Pexels (free licence): videos 7652011 (people), 13522186 (software), 1350205 (websites), 8348732 (search). Credits: assets/videos/home9/CREDITS.md.*
+
+**What's in it:** each film as `hf-NAME.av1.mp4` and `hf-NAME.mp4` (1920x1080) and `hf-NAME-m.*` (1280x720), with its first picture as `hf-NAME.webp` and `hf-NAME-m.webp`; `site-oneiro.mp4` is our own recording of the Oneiro site. The people in the films are not our staff and the page does not say they are.
+
+**Region:** all. **Best used for:** the homepage first screen only. **Used on:** /

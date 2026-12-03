@@ -211,7 +211,7 @@
 <script>(function(){document.documentElement.classList.add('js');
 
 var w=window.innerWidth,d=window.devicePixelRatio||1,l=document.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
-l.href='/assets/images/home8/hero'+(w<=860?'-m':(w>=1500||d>=1.4)?'-2461':'-1600')+'.webp';document.head.appendChild(l);})();</script>
+l.href='/assets/images/home9/hf-people.webp';l.imageSrcset='/assets/images/home9/hf-people-m.webp 960w, /assets/images/home9/hf-people.webp 1920w';l.imageSizes='100vw';document.head.appendChild(l);})();</script>
 <style>
 
 :root{ --bg:#07141F; --acc:#F0672B; --acc-2:#D9531E; --acc-hi:#FFAB7A; --g1:#FF7B42; --g2:#FFBE96; --line:rgba(255,255,255,.12); --soft:rgba(255,255,255,.76);
@@ -692,6 +692,7 @@ html:has(.pop[open]){ overflow:hidden; }
 .clients__row .c-oneiro img{ height:2.3rem; }
 .clients__row .c-powerzone img{ height:2.9rem; }
 .say{ padding-top:6rem; }
+.say__lede{ margin:1.7rem 0 0; max-width:38rem; font:300 1.14rem/1.6 'Outfit',sans-serif; color:var(--soft); }
 
 .dev__scr{ position:relative; border-radius:.5rem; overflow:hidden; background:#fff; }
 .dev__scr img{ border-radius:0; }
@@ -742,6 +743,96 @@ html:has(.pop[open]){ overflow:hidden; }
   .say{ padding-top:3.6rem; }
   .post{ min-height:0; }
 }
+
+.h9{ position:relative; isolation:isolate; display:flex; flex-direction:column; height:100vh; height:100svh; min-height:40rem; overflow:clip; background:var(--bg); }
+.hf{ position:absolute; inset:0; z-index:-1; }
+.hf__s{ position:absolute; inset:0; opacity:0; visibility:hidden; transition:opacity 1.2s ease,visibility 0s 1.2s; }
+.hf__s.is-on{ opacity:1; visibility:visible; transition:opacity 1.2s ease; }
+.hf__s > img,.hf__s > video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.hf__s > video{ opacity:0; transition:opacity .9s; }
+.hf__s.is-play > video{ opacity:1; }
+
+.hf__s::after{ content:''; position:absolute; inset:0; background:
+  linear-gradient(90deg,rgba(4,12,20,.9) 0%,rgba(4,12,20,.6) 34%,rgba(4,12,20,.14) 62%,rgba(4,12,20,.22) 100%),
+  linear-gradient(0deg,rgba(4,12,20,.95) 0%,rgba(4,12,20,.22) 40%,transparent 56%),
+  linear-gradient(180deg,rgba(4,12,20,.76) 0,transparent 17%); }
+
+.hf__dev,.hf__num{ position:absolute; z-index:1; right:5.5%; top:46%; opacity:0; transition:opacity .9s .35s,transform 1.6s cubic-bezier(.16,1,.3,1) .2s; }
+.hf__s.is-on .hf__dev,.hf__s.is-on .hf__num{ opacity:1; }
+.hf__dev{ width:min(42rem,41%); padding:.6rem; border-radius:1.1rem; background:linear-gradient(145deg,#2E3743,#0C1118);
+  box-shadow:0 3rem 5rem -1.5rem rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.14),0 0 7rem -1rem color-mix(in srgb,var(--acc) 55%,transparent);
+  transform:translateY(-58%) perspective(1700px) rotateY(-20deg) rotateX(7deg) rotate(1deg) translateX(3rem); }
+.hf__s.is-on .hf__dev{ transform:translateY(-58%) perspective(1700px) rotateY(-13deg) rotateX(5deg) rotate(1deg); }
+.hf__bar{ display:flex; align-items:center; gap:.35rem; height:1.5rem; padding:0 .5rem; }
+.hf__bar i{ width:.45rem; height:.45rem; border-radius:50%; background:rgba(255,255,255,.3); }
+.hf__scr{ position:relative; border-radius:.5rem; overflow:hidden; background:#fff; }
+.hf__scr img{ display:block; width:100%; height:auto; }
+.hf__scr video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.hf__num{ width:min(27rem,36%); padding:1.9rem 2rem 1.5rem; border-radius:1.3rem; border:1px solid rgba(255,255,255,.2); background:rgba(5,18,28,.64); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); box-shadow:0 3rem 5rem -1.5rem rgba(0,0,0,.8); transform:translateY(-52%) translateX(2rem); }
+.hf__s.is-on .hf__num{ transform:translateY(-56%); }
+.hf__num p{ margin:0 0 1.3rem; }
+.hf__num b{ display:block; font:700 3.9rem/1 'Outfit',sans-serif; letter-spacing:-.035em; font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--g1); }
+.hf__num p + p b{ font-size:2.6rem; color:#fff; }
+.hf__num span{ display:block; margin-top:.45rem; font:400 1rem/1.35 'Outfit',sans-serif; color:var(--soft); }
+.hf__num img{ display:block; width:100%; height:auto; padding:.35rem; border-radius:.5rem; background:#fff; }
+.hf__num small{ display:block; margin-top:.7rem; font:400 .78rem/1.3 'Outfit',sans-serif; letter-spacing:.06em; color:rgba(255,255,255,.62); }
+@media (prefers-reduced-motion: no-preference){
+  .hf__s.is-on .hf__num img{ animation:h9wipe 1.9s .6s both; }
+  @keyframes h9wipe{ from{ clip-path:inset(0 100% 0 0); } to{ clip-path:inset(0 0 0 0); } }
+}
+
+.h9__say{ margin-top:auto; width:100%; max-width:60rem; padding:0 2rem 8.8rem 3.5rem; }
+.h9__lines{ display:grid; margin-top:1.4rem; }
+.h9__lines > *{ grid-area:1 / 1; align-self:end; margin:0; font:300 4.5rem/1.07 'Outfit',sans-serif; letter-spacing:-.032em; text-shadow:0 2px 30px rgba(4,12,20,.55); text-wrap:balance; opacity:0; transform:translateY(1.4rem); transition:opacity .5s,transform .8s cubic-bezier(.16,1,.3,1); pointer-events:none; }
+.h9__lines > * b{ font-weight:600; }
+.h9__lines > .is-on{ opacity:1; transform:none; transition-delay:.25s; pointer-events:auto; }
+.h9 .cta{ margin-top:2.3rem; }
+
+.h9__count{ position:absolute; left:3.5rem; bottom:3rem; margin:0; font:400 .9rem/1 'Outfit',sans-serif; letter-spacing:.16em; color:var(--soft); }
+.h9__count b{ color:#fff; font-weight:600; }
+.h9__next{ position:absolute; z-index:2; right:3.5rem; bottom:2.8rem; width:23rem; }
+.h9__card{ display:flex; align-items:center; gap:1rem; width:100%; padding:.6rem; border-radius:.9rem; border:1px solid var(--line); background:rgba(6,16,26,.6); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); text-align:left; transition:border-color .3s,background .3s; }
+.h9__card:hover{ border-color:rgba(255,255,255,.45); background:rgba(6,16,26,.82); }
+.h9__card img{ flex:none; width:7.4rem; height:4.3rem; object-fit:cover; border-radius:.5rem; }
+.h9__card small{ display:block; font:400 .78rem/1 'Outfit',sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--soft); }
+.h9__card b{ display:block; margin-top:.45rem; font:500 1.1rem/1.2 'Outfit',sans-serif; }
+.h9__ctl{ display:flex; align-items:center; gap:.8rem; margin-top:.8rem; }
+.h9__pause{ flex:none; display:grid; place-items:center; width:1.9rem; height:1.9rem; border-radius:50%; border:1px solid rgba(255,255,255,.38); transition:background .25s,color .25s; }
+.h9__pause:hover{ background:#fff; color:var(--ink); }
+.h9__pause svg{ width:.72rem; height:.72rem; fill:currentColor; }
+.h9__pause .i-go,.h9__pause.is-paused .i-stop{ display:none; }
+.h9__pause.is-paused .i-go{ display:block; }
+.h9__bars{ flex:1; display:grid; grid-template-columns:repeat(4,1fr); gap:.5rem; }
+.h9__bars button{ display:flex; align-items:center; height:1.5rem; }
+.h9__bars i{ display:block; width:100%; height:2px; background:linear-gradient(90deg,#fff calc(var(--p,0) * 100%),rgba(255,255,255,.3) 0); }
+.h9 + .cards{ margin-top:3.4rem; }
+
+@media (max-width:1100px){
+  .h9__say{ max-width:44rem; padding:0 2rem 9.4rem; }
+  .h9__lines > *{ font-size:3.5rem; }
+  .hf__dev{ right:2rem; width:40%; }
+  .hf__num{ right:2rem; }
+  .h9__count{ left:2rem; }
+  .h9__next{ right:2rem; width:20rem; }
+}
+@media (max-width:860px){
+  .h9{ min-height:42rem; }
+  .hf__s::after{ background:linear-gradient(0deg,rgba(4,12,20,.97) 0%,rgba(4,12,20,.74) 46%,rgba(4,12,20,.22) 74%),linear-gradient(180deg,rgba(4,12,20,.78) 0,transparent 18%); }
+  .hf__dev,.hf__s.is-on .hf__dev{ left:1.4rem; right:1.4rem; top:5.3rem; width:auto; padding:.35rem; border-radius:.7rem; transform:none; }
+  .hf__num,.hf__s.is-on .hf__num{ left:1.4rem; right:1.4rem; top:5.3rem; width:auto; padding:1.2rem 1.3rem 1.1rem; transform:none; }
+  .hf__num p{ margin-bottom:.9rem; }
+  .hf__num b{ font-size:2.9rem; }
+  .hf__num p + p b{ font-size:2rem; }
+  .hf__num span{ font-size:.92rem; }
+  .hf__num img{ display:none; }
+  .h9__say{ max-width:none; padding:0 1.4rem 4.9rem; }
+  .h9__lines > *{ font-size:clamp(2.05rem,8.4vw,2.9rem); line-height:1.1; }
+  .h9 .cta{ margin-top:1.6rem; }
+  .h9__count,.h9__card{ display:none; }
+  .h9__next{ left:1.4rem; right:1.4rem; bottom:1.2rem; width:auto; }
+  .h9__ctl{ margin-top:0; }
+  .h9 + .cards{ margin-top:2.4rem; }
+}
 .pop--zoho .enq__form{ display:none !important; }
 .enq__zoho{ position:relative; max-height:calc(100vh - 2rem); max-height:calc(100dvh - 2rem); overflow-y:auto; overscroll-behavior:contain; padding:2.2rem 2.2rem 1.7rem; border-radius:1.5rem; border:1px solid transparent; box-shadow:0 3rem 6rem -2rem rgba(0,0,0,.85);
   background:linear-gradient(180deg,#132B3F,#081826) padding-box,linear-gradient(150deg,rgba(255,255,255,.34),rgba(255,255,255,.06) 42%,color-mix(in srgb,var(--acc) 60%,transparent)) border-box; }
@@ -786,12 +877,33 @@ html:has(.pop[open]){ overflow:hidden; }
   <symbol id="i-laurel" viewBox="0 0 26 52"><path class="ic" d="M20 50C9 41 5 27 10 6"/><g fill="currentColor"><ellipse cx="7.5" cy="12" rx="2.6" ry="5.2" transform="rotate(-28 7.5 12)"/><ellipse cx="5" cy="21" rx="2.6" ry="5.2" transform="rotate(-50 5 21)"/><ellipse cx="5.4" cy="30.5" rx="2.6" ry="5.2" transform="rotate(-72 5.4 30.5)"/><ellipse cx="8.6" cy="39" rx="2.6" ry="5.2" transform="rotate(-98 8.6 39)"/><ellipse cx="14" cy="45.5" rx="2.6" ry="5" transform="rotate(-124 14 45.5)"/><ellipse cx="13.2" cy="9" rx="2.2" ry="4.4" transform="rotate(10 13.2 9)"/><ellipse cx="12.6" cy="19" rx="2.2" ry="4.4" transform="rotate(-14 12.6 19)"/><ellipse cx="13.6" cy="29" rx="2.2" ry="4.4" transform="rotate(-36 13.6 29)"/><ellipse cx="16.8" cy="38" rx="2.2" ry="4.4" transform="rotate(-58 16.8 38)"/></g></symbol>
 </svg>
 
-<div class="hero">
-  <div class="bg" aria-hidden="true">
-    <div class="bg__full"><video class="bg__film" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
-    <div class="bg__shade"></div>
+<div class="h9">
+  <div class="hf" aria-hidden="true">
+    <div class="hf__s is-on" data-label="A team that builds" data-thumb="/assets/images/home9/hf-people-m.webp">
+      <img src="/assets/images/home9/hf-people.webp" srcset="/assets/images/home9/hf-people-m.webp 960w, /assets/images/home9/hf-people.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
+      <video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home9/hf-people.mp4" data-av1="/assets/videos/home9/hf-people.av1.mp4" data-src-m="/assets/videos/home9/hf-people-m.mp4" data-av1-m="/assets/videos/home9/hf-people-m.av1.mp4"></video>
+    </div>
+    <div class="hf__s" data-label="Software you can try" data-thumb="/assets/images/home9/hf-software-m.webp">
+      <img src="/assets/images/home9/hf-software.webp" srcset="/assets/images/home9/hf-software-m.webp 960w, /assets/images/home9/hf-software.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy">
+      <video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home9/hf-software.mp4" data-av1="/assets/videos/home9/hf-software.av1.mp4" data-src-m="/assets/videos/home9/hf-software-m.mp4" data-av1-m="/assets/videos/home9/hf-software-m.av1.mp4"></video>
+      <div class="hf__dev"><div class="hf__scr"><img src="/assets/images/home8/erp-tyre-screen.webp" width="1200" height="630" alt="" loading="lazy"><video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home8/erp-tyre.mp4"></video></div></div>
+    </div>
+    <div class="hf__s" data-label="Websites we built" data-thumb="/assets/images/home9/hf-web-m.webp">
+      <img src="/assets/images/home9/hf-web.webp" srcset="/assets/images/home9/hf-web-m.webp 960w, /assets/images/home9/hf-web.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy">
+      <video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home9/hf-web.mp4" data-av1="/assets/videos/home9/hf-web.av1.mp4" data-src-m="/assets/videos/home9/hf-web-m.mp4" data-av1-m="/assets/videos/home9/hf-web-m.av1.mp4"></video>
+      <div class="hf__dev"><div class="hf__bar"><i></i><i></i><i></i></div><div class="hf__scr"><img src="/assets/images/home8/oneiro.webp" width="1280" height="720" alt="" loading="lazy"><video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home9/site-oneiro.mp4"></video></div></div>
+    </div>
+    <div class="hf__s" data-label="Real search numbers" data-thumb="/assets/images/home9/hf-search-m.webp">
+      <img src="/assets/images/home9/hf-search.webp" srcset="/assets/images/home9/hf-search-m.webp 960w, /assets/images/home9/hf-search.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" loading="lazy">
+      <video muted playsinline loop preload="none" tabindex="-1" data-src="/assets/videos/home9/hf-search.mp4" data-av1="/assets/videos/home9/hf-search.av1.mp4" data-src-m="/assets/videos/home9/hf-search-m.mp4" data-av1-m="/assets/videos/home9/hf-search-m.av1.mp4"></video>
+      <div class="hf__num">
+        <p><b data-count="1.98" data-dec="2" data-suf="M">1.98M</b><span>Google impressions in 16 months</span></p>
+        <p><b data-count="47.9" data-dec="1" data-suf="K" data-pre="0 &rarr; ">0 &rarr; 47.9K</b><span>impressions in a new site's first 100 days</span></p>
+        <img src="/assets/images/home8/gsc-a.png" width="1500" height="330" alt="" loading="lazy">
+        <small>Google Search Console &middot; client names private</small>
+      </div>
+    </div>
   </div>
-
   <header class="nav">
     <a class="brand" href="/" aria-label="TechAuditPros, home">
       <svg viewBox="0 0 126 48" aria-hidden="true" focusable="false"><path class="m-t" d="M0 0H44V14H29V48H15V14H0Z"/><path class="m-a" d="M42 48L66 0L90 48H74L66 32L58 48Z"/><path class="m-p" d="M97 0H111A15 15 0 0 1 111 30V48H97Z"/></svg>
@@ -821,23 +933,27 @@ html:has(.pop[open]){ overflow:hidden; }
       </div>
     </details>
   </header>
-
-  <main class="copy">
+  <main class="h9__say">
     <p class="eyebrow up">AI-first tech consultancy</p>
-    <h1 class="up" style="--d:90ms"><span>AI is changing your market.</span><span>We build what</span><span class="grad">keeps you ahead.<svg class="swoosh" viewBox="0 0 150 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C40 2 96 1 147 6"/></svg></span></h1>
-    <p class="lede up" style="--d:200ms">TechAuditPros is an AI-first tech consultancy. We build software, design websites and grow brands, so technology works for your business and the people who run it.</p>
-    <div class="cta up" style="--d:300ms">
-      <a class="btn btn--pri" href="#enquiry">Start a Project <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="btn btn--ghost" href="#erp"><svg aria-hidden="true"><use href="#i-play"/></svg>See Our Work</a>
+    <div class="h9__lines">
+      <h1 class="is-on">AI is changing your market. <b>We build what keeps you ahead.</b></h1>
+      <p aria-hidden="true">Software built around <b>your business.</b></p>
+      <p aria-hidden="true">Websites that win <b>the first visit.</b></p>
+      <p aria-hidden="true">Found on Google <b>and in AI answers.</b></p>
     </div>
-    <ul class="trust up" style="--d:400ms">
-      <li><svg aria-hidden="true"><use href="#i-shield"/></svg>Trusted Partner</li>
-      <li><svg aria-hidden="true"><use href="#i-bars"/></svg>Measurable Growth</li>
-      <li><svg aria-hidden="true"><use href="#i-bolt"/></svg>Engineering-Led</li>
-      <li><svg aria-hidden="true"><use href="#i-layers-s"/></svg>End-to-End Delivery</li>
-    </ul>
+    <div class="cta up" style="--d:250ms">
+      <a class="btn btn--pri" href="#enquiry">Start a Project <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="/demo/tyre-erp/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-play"/></svg>Try the Live ERP Demo</a>
+    </div>
   </main>
-  <button class="film__btn" type="button" hidden aria-label="Pause the film"><svg class="i-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+  <p class="h9__count" aria-hidden="true"><b>01</b> / 04</p>
+  <div class="h9__next">
+    <button class="h9__card" type="button" aria-label="Show the next film"><img src="/assets/images/home9/hf-software-m.webp" width="160" height="90" alt="" loading="lazy"><span><small>Next</small><b>Software you can try</b></span></button>
+    <div class="h9__ctl">
+      <button class="h9__pause" type="button" aria-label="Pause the films"><svg class="i-stop" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="i-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <div class="h9__bars"><button type="button" aria-label="Film 1: the team"><i></i></button><button type="button" aria-label="Film 2: software"><i></i></button><button type="button" aria-label="Film 3: websites"><i></i></button><button type="button" aria-label="Film 4: search numbers"><i></i></button></div>
+    </div>
+  </div>
 </div>
 
 <section class="cards" id="services" aria-label="What we do">
@@ -861,6 +977,7 @@ html:has(.pop[open]){ overflow:hidden; }
     <div class="rv">
       <p class="eyebrow">Tech consultancy</p>
       <h2 class="say__line" id="say-h">We make technology work for your business: the <b class="grad8">software</b> you run on, the <b class="grad8">website</b> people see, and the <b class="grad8">marketing</b> that brings them in.</h2>
+      <p class="say__lede">TechAuditPros is an AI-first tech consultancy. We build software, design websites and grow brands, so technology works for your business and the people who run it.</p>
     </div>
     <ul class="say__pts rv" style="--d:120ms">
       <li><svg aria-hidden="true"><use href="#i-bolt"/></svg><b>AI in the work</b><span>We plan, build and test with the leading AI models.</span></li>
@@ -1308,6 +1425,94 @@ html:has(.pop[open]){ overflow:hidden; }
       pans.forEach(function (p) { one.observe(p); });
     }
   }
+})();
+</script>
+<script>
+
+(function () {
+  var root = document.querySelector('.h9'); if (!root) return;
+  var q = function (s) { return [].slice.call(root.querySelectorAll(s)); };
+  var slides = q('.hf__s'), lines = q('.h9__lines > *'), bars = q('.h9__bars button');
+  var card = root.querySelector('.h9__card'), count = root.querySelector('.h9__count b'), stopBtn = root.querySelector('.h9__pause');
+  var mm = function (s) { return !!(window.matchMedia && matchMedia(s).matches); };
+  var quiet = mm('(prefers-reduced-motion: reduce)') || !!(navigator.connection && navigator.connection.saveData);
+  var small = mm('(max-width:860px)');
+  var RATE = window.__filmRate || 1;
+  var DUR = 8000, k = 0, spent = 0, last = performance.now(), paused = false, seen = true;
+  var ready = false, useAv1 = false;
+
+  function films(s) { return [].slice.call(s.querySelectorAll('video')); }
+  function fetchFilms(s) {
+    if (quiet || !ready) return;
+    films(s).forEach(function (v) {
+      if (v.getAttribute('src')) return;
+      v.muted = true; v.defaultPlaybackRate = RATE; v.playbackRate = RATE;
+      if (v.parentNode === s) v.addEventListener('playing', function () { s.classList.add('is-play'); });
+      var m = small ? '-m' : '';
+      v.src = (useAv1 && v.getAttribute('data-av1' + m)) || v.getAttribute('data-src' + m) || v.getAttribute('data-src');
+    });
+  }
+  function run(s, on) {
+    films(s).forEach(function (v) {
+      if (on && !quiet && !paused && seen) { v.playbackRate = RATE; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause();
+    });
+  }
+  function countUp(s) {
+    [].slice.call(s.querySelectorAll('b[data-count]')).forEach(function (b) {
+      var to = +b.getAttribute('data-count'), dec = +b.getAttribute('data-dec') || 0, pre = b.getAttribute('data-pre') || '', suf = b.getAttribute('data-suf') || '';
+      if (quiet) { b.textContent = pre + to.toFixed(dec) + suf; return; }
+      var t0 = performance.now(), len = 1700 / RATE;
+      (function step() {
+        var p = Math.max(0, Math.min(1, (performance.now() - t0) / len));
+        b.textContent = pre + (to * (1 - Math.pow(1 - p, 3))).toFixed(dec) + suf;
+        if (p < 1 && s.classList.contains('is-on')) requestAnimationFrame(step); else b.textContent = pre + to.toFixed(dec) + suf;
+      })();
+    });
+  }
+  function show(i) {
+    k = (i + slides.length) % slides.length; spent = 0;
+    slides.forEach(function (s, j) {
+      var on = j === k; s.classList.toggle('is-on', on);
+      if (on) { fetchFilms(s); films(s).forEach(function (v) { try { v.currentTime = 0; } catch (e) {} }); }
+      run(s, on);
+    });
+    lines.forEach(function (l, j) { l.classList.toggle('is-on', j === k); });
+    bars.forEach(function (b, j) { b.firstChild.style.setProperty('--p', j < k ? 1 : 0); b.setAttribute('aria-current', j === k ? 'true' : 'false'); });
+    if (count) count.textContent = '0' + (k + 1);
+    var nx = slides[(k + 1) % slides.length];
+    if (card) { card.querySelector('img').src = nx.getAttribute('data-thumb'); card.querySelector('b').textContent = nx.getAttribute('data-label'); }
+    countUp(slides[k]);
+    setTimeout(function () { fetchFilms(nx); }, 2500 / RATE);
+  }
+  function tick() {
+    var now = performance.now(), dt = now - last; last = now;
+    if (!paused && seen && !quiet && dt < 600) {
+      spent += dt * RATE;
+      bars[k].firstChild.style.setProperty('--p', Math.min(1, spent / DUR));
+      if (spent >= DUR) show(k + 1);
+    }
+    requestAnimationFrame(tick);
+  }
+  if (card) card.addEventListener('click', function () { show(k + 1); });
+  bars.forEach(function (b, j) { b.addEventListener('click', function () { show(j); }); });
+  if (stopBtn) stopBtn.addEventListener('click', function () {
+    paused = !paused; stopBtn.classList.toggle('is-paused', paused);
+    stopBtn.setAttribute('aria-label', paused ? 'Play the films' : 'Pause the films');
+    run(slides[k], true);
+  });
+  if (quiet && stopBtn) stopBtn.hidden = true;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { seen = en[0].isIntersecting; run(slides[k], true); }, { threshold: 0.15 }).observe(root);
+  show(0);
+  requestAnimationFrame(tick);
+
+  var probe = Promise.resolve();
+  try {
+    if (!quiet && navigator.mediaCapabilities && navigator.mediaCapabilities.decodingInfo) probe = navigator.mediaCapabilities.decodingInfo({ type: 'file', video: { contentType: 'video/mp4; codecs="av01.0.08M.10"', width: small ? 1280 : 1920, height: small ? 720 : 1080, bitrate: 2500000, framerate: 25 } }).then(function (i) { useAv1 = !!(i && i.supported && i.smooth); }).catch(function () {});
+  } catch (e) {}
+  var begin = function () { if (ready) return; ready = true; fetchFilms(slides[k]); run(slides[k], true); setTimeout(function () { fetchFilms(slides[(k + 1) % slides.length]); }, 2500 / RATE); };
+  var go = function () { Promise.race([probe, new Promise(function (r) { setTimeout(r, 1500); })]).then(begin); };
+  if (document.readyState === 'complete') go(); else addEventListener('load', go);
 })();
 </script>
 <script>
