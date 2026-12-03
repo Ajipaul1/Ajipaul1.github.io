@@ -1002,3 +1002,13 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 **What's in it:** each film as `hf-NAME.av1.mp4` and `hf-NAME.mp4` (1920x1080) and `hf-NAME-m.*` (1280x720), with its first picture as `hf-NAME.webp` and `hf-NAME-m.webp`; `site-oneiro.mp4` is our own recording of the Oneiro site. The people in the films are not our staff and the page does not say they are.
 
 **Region:** all. **Best used for:** the homepage first screen only. **Used on:** /
+
+---
+
+## Homepage 3D service objects, 2026-12-03 (assets/images/home9/obj-*.webp)
+
+*Our own drawings, made with three.js (MIT licence) in the preview project: tools/studio3d.html, tools/render3d.mjs, tools/media9b.sh.*
+
+**What's in it:** four objects in glassy blue with brand orange, each as a moving picture with a clear background (`obj-NAME.webp`) and a still (`obj-NAME-still.webp`): `blocks`, `butterfly`, `rocket`, `bag`.
+
+**Region:** all. **Best used for:** the four service cards of the homepage; could be reused on the service pages. **Used on:** /
