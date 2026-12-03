@@ -982,3 +982,13 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 **What's in it:** the same sign-in page in a desktop browser: a narrow centred card on a pale lavender background. Reads small; pair it with the phone shot.
 
 **Region:** INDIA / KERALA. **Best used for:** second frame beside the phone shot. **Used on:** /results/
+
+---
+
+## Homepage media, 2026-12-03 (assets/images/home8, assets/videos/home8)
+
+*New homepage. Made with the tools in D:\Projects\_preview\techauditpros-home (media8.mjs, media8b.sh, erp-film8.mjs); credits in its video/stock8, video/secv8 and video/brand-photos CREDITS.md files.*
+
+**What's in it:** hero pictures and hero film (AI-made office pictures from the owner's own account, the logo placed from the brand kit; the people are not real staff and the page does not call them a team); recordings of our own work (the tyre ERP demo, and the Telgo, Oneiro, PowerZone and appliance repair sites); six sector films from Pexels (free licence: 8293017, 10135156, 34277591, 30086730, 7233787, 4477603) and four Pexels photographs (29454379, 21812146, 30705550, 19599329); two appliance-visit pictures the owner made for the Sherwood Park site; three charts cut from the owner's Search Console screenshots; the logos of Oneiro, Telgo and PowerZone in white, from their own sites, shown with the owner's word.
+
+**Region:** all. **Best used for:** the homepage only. **Used on:** /
