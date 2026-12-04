@@ -1024,3 +1024,9 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 **Region:** all. **Best used for:** the homepage sections named above. **Used on:** /
 
 **Moved out:** `assets/images/home8/sherwood.webp` and `assets/videos/home8/work-sherwood.mp4` are in archive/home-2026-12-04/ (the owner asked for that site to leave the works).
+
+---
+
+## Homepage pictures of 2026-12-04 (assets/images/home9/og-share-tagline.jpg)
+
+*AI-made background (Cloudflare Workers AI) with our own logo and words, made in the preview project (brand10/share-card.html, tools/snap.mjs).* **What is in it:** `og-share-tagline.jpg`, 1200 x 630: the share picture of the homepage, with the logo, the tagline "Get found. Sell more. Run smarter." and the three services over a dark office at dusk. **Region:** all. **Best used for:** link previews (WhatsApp, Facebook, LinkedIn, X). **Used on:** / (og:image, twitter:image)
