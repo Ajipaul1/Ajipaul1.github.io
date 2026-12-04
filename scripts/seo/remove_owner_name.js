@@ -59,6 +59,18 @@ const PAGE_RULES = {
     ['question in the data', /,\s*\{\s*"@type": "Question",\s*"name": "Are you certified\?",\s*"acceptedAnswer": \{[^\n]*\}\s*\}/, ''],
     ['question on the page', /[ \t]*<div class="faq-item">\s*<button class="faq-trigger"><span>Are you certified\?<\/span>[^\n]*\n[^\n]*<div class="faq-content">[^\n]*<\/div>\s*<\/div>\r?\n/, ''],
   ],
+  // 4 Dec 2026, later the same day: "remove [his] photo too from everywhere". The film on /why-us/ shows his likeness.
+  'why-us/index.html': [
+    ['film section', /<section class="wu-film-section" id="film">[\s\S]*?<\/section>\r?\n/, ''],
+    ['film in the data', /[ \t]*<script type="application\/ld\+json">\s*\{\s*"@context": "https:\/\/schema\.org",\s*"@type": "VideoObject",[\s\S]*?<\/script>\r?\n/, ''],
+    ['film question in the data', /\{\s*"@type": "Question",\s*"name": "Is the video on this page real\?",\s*"acceptedAnswer": \{[^\n]*\}\s*\},\s*/, ''],
+    ['film question on the page', /[ \t]*<div class="faq-item">\s*<button class="faq-trigger"><span>Is the video on this page real\?<\/span>[^\n]*\n[^\n]*<div class="faq-content">[^\n]*<\/div>\s*<\/div>\r?\n/, ''],
+    ['share picture', /https:\/\/techauditpros\.com\/assets\/images\/why-us-film-poster\.jpg/g, 'https://techauditpros.com/assets/images/home9/og-share-tagline.jpg?v=2'],
+    ['film button', '<a href="#film" class="wu-btn wu-btn-primary">Watch the film</a>', '<a href="/results/" class="wu-btn wu-btn-primary">See our work</a>'],
+    ['share picture width', '<meta property="og:image:width" content="1920" />', '<meta property="og:image:width" content="1200" />'],
+    ['share picture height', '<meta property="og:image:height" content="1080" />', '<meta property="og:image:height" content="630" />'],
+    ['share picture words', /The opening frame of the TechAuditPros film: the founder seated in a book-lined room, captioned, with an AI-generated presentation label/g, 'TechAuditPros: Get found. Sell more. Run smarter. ERP software, website design, SEO, AEO and GEO.'],
+  ],
   'us/seo-services/index.html': [
     ['figure card: certificate', /[ \t]*<div class="us-stat-card"><span class="num">Semrush<\/span>[^\n]*<\/div>\r?\n/, ''],
   ],
@@ -85,7 +97,7 @@ const PAGE_RULES = {
     ['picture note', 'created by the owner (Aji Paul)', 'created by the owner'],
   ],
 };
-const LEFT = /aji[ \-]?paul|ajipaul|\baji\b|Semrush-certified|certificate issued|EducationalOccupationalCredential/i;
+const LEFT = /aji[ \-]?paul|ajipaul|\baji\b|Semrush-certified|certificate issued|EducationalOccupationalCredential|likeness|why-us-film|href="#film"/i;
 
 const tracked = execSync('git ls-files', { cwd: ROOT, encoding: 'utf8' }).split(/\r?\n/).filter(Boolean);
 const served = tracked.filter((f) => !NOT_SERVED.test(f) && !SKIP.has(f) && /\.(html|js|json|txt|xml|md|css)$/.test(f));
