@@ -59,7 +59,7 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 
 **Region:** Abstract / no region.
 
-**Best used for:** AI/GEO/AEO blog headers, AI-native positioning sections; pairs well with dark hero bands.
+**Best used for:** AI/GEO/AEO blog headers, AI-first positioning sections; pairs well with dark hero bands.
 
 **Used on:** /blog/how-to-build-an-seo-strategy.html; /blog/is-seo-dead.html; /blog/keyword-research-guide.html; /blog/what-is-seo.html (added 2026-09-03)
 
