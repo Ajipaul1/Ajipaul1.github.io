@@ -23,7 +23,7 @@ const GENERIC = 'TechAuditPros is an AI-first tech consultancy for ERP software,
 const CLAIM = new RegExp([
   'one agreed (?:monthly )?fee', 'one monthly fee', 'flat[- ]rate', 'flat rate', 'no upfront', '(?<!compare )month[- ]to[- ]month', 'no long-term contract', 'no lock-in', 'no minimum term',
   '\\d+\\s*% less', '57%', '14[- ]day (?:site|website)', '14 working days', '30[- ]day (?:erp|system)', '45[- ]days?', '19 (?:role )?desks', 'role desks', 'client systems live',
-  'own the code', 'code is yours', 'you own (?:100% of |all (?:of )?|every line of )?(?:the |your )?(?:source )?code', 'own 100%', 'Code (?:&amp;|&|and) Repo Ownership', 'Source Code Ownership', 'zero proprietary lock-in', 'you keep everything', 'you keep every', 'dedicated engineering team', 'NDA[- ]protected', 'under (?:an |a )?(?:mutual )?NDA', 'Non-Disclosure Agreement', 'mutual NDA',
+  'own the code', 'code is yours', 'you own (?:100% of |all (?:of )?|every line of )?(?:the |your )?(?:source )?code', 'own 100%', 'Code\\s*(?:&amp;|&|and)?\\s*Repo Ownership', 'Source Code Ownership', 'zero proprietary lock-in', 'you keep everything', 'you keep every', 'dedicated engineering team', 'NDA[- ]protected', 'under (?:an |a )?(?:mutual )?NDA', 'Non-Disclosure Agreement', 'mutual NDA',
   'WCAG 2\\.\\d', 'AWS Sydney', 'audit is yours', 'keep it either way', 'findings are yours', 'picked up the same day',
 ].join('|'), 'i');
 const FIRST_PERSON = /\b(?:[Ww]e|[Oo]urs?|us|TechAuditPros)\b/;        // case matters: "US" is a country, not us
