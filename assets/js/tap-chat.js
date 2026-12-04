@@ -1,3 +1,5 @@
+// The sales chat on every page (4 Dec 2026: dressed as a sales chat: a "Chat" tab at the right edge, a sales greeting,
+// quick questions, and a row that hands the visitor to a person). What it was before, and still is underneath:
 // TAP Assistant on every page: the TechAuditPros logo button (bottom right) opens Google's chat panel (the agent
 // "TAP Assistant" in the Google Cloud project techauditpros-leadmagnet), restyled as a small round chat window.
 // One file, so the bot changes in one place. scripts/seo/add_chat.js puts the script tag on every page; run it again
@@ -23,13 +25,20 @@
   var state = 'idle';      // idle, loading, ready, failed
   var wantOpen = false;
 
-  // ---------- the button: the logo in a white round button with an orange highlight ----------
+  // ---------- the opener: a "Chat" tab at the right edge; pages with the older floating logo button keep that button ----------
   var PAGE_CSS = ''
-    + '.tidio-custom-float,.tap-chat-fab{position:fixed;right:22px;z-index:900;width:56px!important;height:56px!important;padding:0!important;border:2px solid #D9531E!important;border-radius:50%!important;'
+    + '.tidio-custom-float{position:fixed;right:22px;bottom:146px;z-index:900;width:56px!important;height:56px!important;padding:0!important;border:2px solid #D9531E!important;border-radius:50%!important;'
     + 'display:flex!important;align-items:center;justify-content:center;background:#fff!important;box-shadow:0 8px 24px rgba(11,32,54,.28)!important;cursor:pointer;overflow:visible!important;transition:transform .15s ease}'
-    + '.tidio-custom-float{bottom:146px}.tap-chat-fab{bottom:22px;border:2px solid #D9531E}'
-    + '.tidio-custom-float:hover,.tap-chat-fab:hover{transform:scale(1.06)}'
-    + '.tidio-custom-float img,.tap-chat-fab img{width:38px;height:38px;display:block;pointer-events:none}'
+    + '.tidio-custom-float:hover{transform:scale(1.06)}'
+    + '.tidio-custom-float img{width:38px;height:38px;display:block;pointer-events:none}'
+    // the tab is laid out flat and turned a quarter, so it stands on the right edge and reads upwards
+    + '.tap-chat-fab{position:fixed;right:0;top:46%;z-index:900;display:flex;align-items:center;gap:9px;margin:0;padding:12px 18px 12px 15px;border:0;border-radius:12px 12px 0 0;background:#F0672B;color:#fff;'
+    + 'font:600 15px/1 ' + FONT + ';letter-spacing:.03em;cursor:pointer;transform-origin:100% 100%;transform:rotate(-90deg);box-shadow:0 0 22px rgba(7,20,31,.4);transition:background .2s,padding .2s}'
+    + '.tap-chat-fab:hover,.tap-chat-fab:focus-visible{background:#D9531E;padding-bottom:16px}'
+    + '.tap-chat-fab svg{width:18px;height:18px;flex:none;transform:rotate(90deg);pointer-events:none}'
+    + '.tap-chat-fab span{pointer-events:none}'
+    + 'body.tap-chat-open .tap-chat-fab{display:none}'
+    + '@media(max-width:600px){.tap-chat-fab{top:52%;padding:10px 14px 10px 12px;font-size:14px}}'
     + '.tap-chat-pulse::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid rgba(217,83,30,.85);animation:tapChatPulse 2.4s ease-out infinite;pointer-events:none}'
     + '@keyframes tapChatPulse{0%{transform:scale(1);opacity:.9}70%{transform:scale(1.5);opacity:0}100%{transform:scale(1.5);opacity:0}}'
     + '.tap-chat-tip{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);white-space:nowrap;background:#0B2036;color:#fff;font:600 13px/1 ' + FONT + ';padding:10px 13px;border-radius:999px;'
@@ -46,7 +55,7 @@
     + 'border-radius:22px!important;overflow:hidden!important;background:#fff!important;box-shadow:0 18px 50px rgba(11,32,54,.34)!important}'
     // the header: logo, name, one line about it, Close
     + '.backdrop{height:60px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;gap:10px!important;padding:0 12px 0 16px!important;background:#0B2036!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}'
-    + '.backdrop::before{content:"TAP Assistant";order:0;flex:none;padding-left:40px;background:url("' + LOGO + '") no-repeat left center / 32px 32px;color:#fff;font:700 15px/32px ' + FONT + '}'
+    + '.backdrop::before{content:"TAP Sales Assistant";order:0;flex:none;padding-left:40px;background:url("' + LOGO + '") no-repeat left center / 32px 32px;color:#fff;font:700 15px/32px ' + FONT + '}'
     + '.backdrop::after{content:"TechAuditPros";order:1;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:rgba(255,255,255,.62);font:500 12px/1 ' + FONT + '}'
     + '.backdrop button{order:2;position:static!important;margin:0!important;color:#fff!important;background:rgba(255,255,255,.14)!important;border-radius:999px!important;padding:7px 12px!important;font:600 13px/1 ' + FONT + '!important}'
     + '.content{top:0!important;height:calc(100% - 60px)!important;border-radius:0!important;background:#F7F9F8!important}'
@@ -102,9 +111,12 @@
     var b = button();
     if (!b || b.getAttribute('data-tap-dressed')) return;
     b.setAttribute('data-tap-dressed', '1');
-    b.setAttribute('aria-label', 'Chat with TAP Assistant');
-    b.innerHTML = '<img src="' + LOGO + '" alt="" width="38" height="38"><span class="tap-chat-tip" aria-hidden="true">Ask TAP Assistant</span>';
-    b.classList.add('tap-chat-pulse');
+    var tab = b.classList.contains('tap-chat-fab');
+    b.setAttribute('aria-label', 'Chat with the TAP Sales Assistant');
+    b.innerHTML = tab
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Chat</span>'
+      : '<img src="' + LOGO + '" alt="" width="38" height="38"><span class="tap-chat-tip" aria-hidden="true">Chat with sales</span>';
+    if (!tab) b.classList.add('tap-chat-pulse');
   }
 
   // ---------- the brain: our own chat window, used when the server's AI (api/tap-chat.js) is switched on ----------
@@ -125,6 +137,13 @@
     + '.tb-form textarea{box-sizing:border-box;flex:1;min-width:0;height:46px;max-height:110px;padding:11px 12px;font:400 16px/1.35 ' + FONT + ';color:#0B2036;border:1px solid #D5CCC4;border-radius:14px;resize:none;outline-color:#D9531E}'
     + '.tb-form button{flex:none;height:46px;padding:0 16px;font:600 14px ' + FONT + ';color:#fff;background:#D9531E;border:0;border-radius:14px;cursor:pointer}.tb-form button[disabled]{opacity:.55}'
     + '.tb-note{flex:none;padding:0 12px 8px;font-size:11px;color:#6B7785;background:#fff;text-align:center}'
+    + '.tb-chips{display:flex;flex-direction:column;align-items:flex-start;gap:7px}'
+    + '.tb-chips button{padding:9px 13px;font:500 14px/1.3 ' + FONT + ';color:#0B2036;text-align:left;background:#fff;border:1px solid #D9531E;border-radius:16px;cursor:pointer;transition:background .15s}'
+    + '.tb-chips button:hover{background:#FFF1EA}'
+    + '.tb-go{flex:none;display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid #E7E0DA;background:#fff;font-size:13px;color:#6B7785}'
+    + '.tb-go span{flex:1;min-width:0}'
+    + '.tb-go a{flex:none;padding:9px 13px;border-radius:16px;font-size:13px;font-weight:600;color:#fff;text-decoration:none}'
+    + '.tb-go__p{background:#0B2036}.tb-go__w{background:#128C4B}'
     + '@media(max-width:480px){.tb-panel{right:8px;bottom:8px;width:calc(100vw - 16px);height:calc(100dvh - 16px)}}';
   var brain = null;
 
@@ -135,11 +154,14 @@
     var p = document.createElement('div');
     p.className = 'tb-panel';
     p.setAttribute('role', 'dialog');
-    p.setAttribute('aria-label', 'Chat with TAP Assistant');
-    p.innerHTML = '<div class="tb-head"><img src="' + LOGO + '" alt=""><b>TAP Assistant</b><span>TechAuditPros</span><button type="button" data-close>Close</button></div>'
+    p.setAttribute('aria-label', 'Chat with the TAP Sales Assistant');
+    // "Start a project" opens the enquiry pop-up where the page has one (the homepage), and goes to the homepage's contact part elsewhere
+    p.innerHTML = '<div class="tb-head"><img src="' + LOGO + '" alt=""><b>TAP Sales Assistant</b><span>TechAuditPros</span><button type="button" data-close>Close</button></div>'
       + '<div class="tb-log" aria-live="polite"></div>'
+      + '<div class="tb-go"><span>Talk to a person</span><a class="tb-go__p" data-project href="' + (document.getElementById('enquiry') ? '#enquiry' : '/#contact') + '">Start a project</a>'
+      + '<a class="tb-go__w" href="' + WHATSAPP + '" target="_blank" rel="noopener">WhatsApp</a></div>'
       + '<form class="tb-form"><textarea rows="1" maxlength="500" placeholder="Type your message" aria-label="Your message"></textarea><button type="submit">Send</button></form>'
-      + '<div class="tb-note">AI can make mistakes. Please don\'t share passwords or card details.</div>';
+      + '<div class="tb-note">We do not save this chat. AI can make mistakes. Please don\'t share passwords or card details.</div>';
     document.body.appendChild(p);
     var log = p.querySelector('.tb-log'), box = p.querySelector('textarea'), send = p.querySelector('.tb-form button'), talk = [], busy = false;
 
@@ -172,6 +194,7 @@
     function ask(text) {
       if (busy) return;
       busy = true; send.disabled = true;
+      if (chips.parentNode) chips.remove();
       add('u', text);
       var wait = add('a w', 'Typing…'), past = talk.slice(-6);
       var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 22000);
@@ -197,8 +220,19 @@
     box.addEventListener('input', function () { box.style.height = 'auto'; box.style.height = Math.min(box.scrollHeight, 110) + 'px'; });
     function close() { p.classList.remove('on'); document.body.classList.remove('tap-chat-open'); }
     p.querySelector('[data-close]').addEventListener('click', close);
+    p.querySelector('[data-project]').addEventListener('click', close);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && p.classList.contains('on')) close(); });
-    add('a', "Hi, I'm TAP Assistant. Ask me anything about websites, SEO or custom ERP software.");
+    add('a', "Hi! I'm the TAP Sales Assistant. How can I help you today?");
+    // quick questions: one tap asks it; they leave as soon as the visitor asks anything
+    var chips = document.createElement('div');
+    chips.className = 'tb-chips';
+    ['I need custom ERP software', 'I need a new website', 'I want more leads from Google and AI search', 'How do we start a project?'].forEach(function (q) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = q;
+      b.addEventListener('click', function () { ask(q); });
+      chips.appendChild(b);
+    });
+    log.appendChild(chips);
     return { open: function () { p.classList.add('on'); document.body.classList.add('tap-chat-open'); box.focus({ preventScroll: true }); } };
   }
 

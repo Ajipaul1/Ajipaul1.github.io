@@ -1012,3 +1012,15 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 **What's in it:** four objects in glassy blue with brand orange, each as a moving picture with a clear background (`obj-NAME.webp`) and a still (`obj-NAME-still.webp`): `blocks`, `butterfly`, `rocket`, `bag`.
 
 **Region:** all. **Best used for:** the four service cards of the homepage; could be reused on the service pages. **Used on:** /
+
+---
+
+## Homepage pictures of 2026-12-04 (assets/images/home9/all-*.webp, closing4.webp; assets/images/home8/client-viraat.png)
+
+*AI-made pictures (Cloudflare Workers AI, made in the preview project) and one client logo from the client's own site.*
+
+**What's in it:** `all-startup.webp`, `all-growing.webp`, `all-established.webp`: three portraits for "A tech partner for every stage" (a young founder, a shop owner, a senior manager). `closing4.webp`: four people on black for the closing section. All four are AI-made people: never present them as clients, staff or reviewers. `client-viraat.png`: the Viraat Marine logo in white on clear, for the client row (shown with the owner's word).
+
+**Region:** all. **Best used for:** the homepage sections named above. **Used on:** /
+
+**Moved out:** `assets/images/home8/sherwood.webp` and `assets/videos/home8/work-sherwood.mp4` are in archive/home-2026-12-04/ (the owner asked for that site to leave the works).
