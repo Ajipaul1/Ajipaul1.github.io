@@ -1,0 +1,34 @@
+# TechAuditPros
+
+> TechAuditPros is an AI-first tech consultancy based in Kochi, Kerala, India. It builds custom ERP software, designs and develops websites, and grows businesses in search with SEO, AEO and GEO. It works with businesses in India and worldwide. Tagline: Get found. Sell more. Run smarter.
+
+## Services
+
+- [ERP software](https://techauditpros.com/erp-software/): custom ERP software (TAP ERP) that puts stock, orders, jobs and billing in one system, with a login for every role.
+- [Website design](https://techauditpros.com/website-design/): business websites and online stores, designed and built to be found and to sell.
+- [SEO, AEO and GEO](https://techauditpros.com/seo-aeo-geo/): search engine optimisation, answer engine optimisation and generative engine optimisation.
+
+## Work
+
+- [Live ERP demo](https://techauditpros.com/demo/tyre-erp/): a tyre distributor ERP anyone can click through.
+- [Case studies](https://techauditpros.com/results/): the shipyard ERP and client websites.
+- [About TechAuditPros](https://techauditpros.com/why-us/)
+
+## Where we work
+
+- [India](https://techauditpros.com/in/)
+- [United Arab Emirates](https://techauditpros.com/ae/)
+- [United Kingdom](https://techauditpros.com/uk/)
+- [United States](https://techauditpros.com/us/)
+- [Canada](https://techauditpros.com/ca/)
+- [Australia](https://techauditpros.com/au/)
+
+## Guides
+
+- [Blog and guides](https://techauditpros.com/blog/): more than 100 plain-English guides on ERP, websites, SEO, AEO and GEO.
+
+## Contact
+
+- Email: info@techauditpros.com
+- WhatsApp: +91 62825 20339
+- Enquiries: the "Start a Project" form on https://techauditpros.com/
