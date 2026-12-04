@@ -1030,3 +1030,11 @@ The 29 `istock-*` files below are iStock/Getty assets (asset ID preserved in eac
 ## Homepage pictures of 2026-12-04 (assets/images/home9/og-share-tagline.jpg)
 
 *AI-made background (Cloudflare Workers AI) with our own logo and words, made in the preview project (brand10/share-card.html, tools/snap.mjs).* **What is in it:** `og-share-tagline.jpg`, 1200 x 630: the share picture of the homepage, with the logo, the tagline "Get found. Sell more. Run smarter." and the three services over dark ribbons of light (the first background, an office at dusk, was replaced the same day). **Region:** all. **Best used for:** link previews (WhatsApp, Facebook, LinkedIn, X). **Used on:** / (og:image, twitter:image)
+
+---
+
+## Email signature logo, 2026-12-04 (assets/images/brand/tap-email-logo.png)
+
+*Our own logo (the version for dark backgrounds) on a navy box, 624 x 156, so it reads in light and dark mail apps.*
+
+**Region:** all. **Best used for:** email signatures (shown at 208 x 52). **Used on:** no page; linked from the email signature only.
