@@ -69,6 +69,7 @@ const PARTS = [
   ['WCAG bullet', / &bull; WCAG 2\.2 AA/g, ''],
   ['card: code ownership', /[ \t]*<div class="highlight-item">\s*<strong>Complete Source Code Ownership<\/strong>\s*<span>[^<]*<\/span>\s*<\/div>\r?\n?/g, ''],
   ['blog: own and NDA', / You own the source code\. We sign an NDA\./g, ''],
+  ['picture words: team', /alt="A dedicated engineering team reviewing/g, 'alt="A team reviewing'],
   ['Kerala step: you keep everything', /<li class="kf-glass kf-step kf-r"><i>4<\/i><h3>You keep everything<\/h3><p>[\s\S]*?<\/p><\/li>/g, ''],
 ];
 
