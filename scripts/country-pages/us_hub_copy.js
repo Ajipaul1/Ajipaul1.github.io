@@ -1,3 +1,4 @@
+// 4 Dec 2026: STOP before running this again. The owner asked for his name, portrait and certificates to be taken off the site; the page this script writes was cleaned by scripts/seo/remove_owner_name.js. This script still holds the old wording: remove it here first, or run remove_owner_name.js straight after.
 'use strict';
 // Copy for /us/ (2026-09-29, agent "us"): US-only content — sales-tax nexus after Wayfair, 1099-NEC/1099-K,
 // ADA/WCAG, CCPA/CPRA and the other state privacy laws, US platforms, US local search, US time zones vs IST.

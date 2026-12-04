@@ -1,3 +1,4 @@
+// 4 Dec 2026: STOP before running this again. The owner asked for his name, portrait and certificates to be taken off the site; the page this script writes was cleaned by scripts/seo/remove_owner_name.js. This script still holds the old wording: remove it here first, or run remove_owner_name.js straight after.
 'use strict';
 // /in/kerala/ — rebuilt to SERP parity (PLAN-IN §8) with its own design (PLAN-IN §2.2, §7).
 //

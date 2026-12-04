@@ -32,12 +32,12 @@ const L = require('./lib');
 const fs = require('fs');
 const path = require('path');
 
-const FOOTER = '© 2026 TechAuditPros &middot; Proprietor: Aji Paul &middot; Ernakulam, Kerala 686671, India &middot; GSTIN 32CXYPP6750P1ZC';
+const FOOTER = '© 2026 TechAuditPros &middot; Ernakulam, Kerala 686671, India &middot; GSTIN 32CXYPP6750P1ZC';
 
 /* Every footer wording this site has carried, so a re-run converges on the current one. */
 const OLD_FOOTERS = [
   '© 2026 TechAuditPros. All rights reserved. | Infopark Phase 1, Kochi, Kerala, 682030, India',
-  '© 2026 TechAuditPros &middot; Proprietor: Aji Paul &middot; Pothanicad, Ernakulam, Kerala 686671, India &middot; GSTIN 32CXYPP6750P1ZC',
+  '© 2026 TechAuditPros &middot; Pothanicad, Ernakulam, Kerala 686671, India &middot; GSTIN 32CXYPP6750P1ZC',
 ];
 
 const OLD_TEAM = 'backed by a senior team in Kochi that has shipped 250+ projects across 16 countries';
@@ -65,10 +65,6 @@ const IDENTITY_JSON = `  "address": {
   },
   "taxID": "32CXYPP6750P1ZC",
   "telephone": "+91-62825-20339",
-  "founder": {
-    "@type": "Person",
-    "name": "Aji Paul"
-  },
 `;
 
 /* The repo is CRLF. Matching the line break as a bare \n silently found nothing, which is why the

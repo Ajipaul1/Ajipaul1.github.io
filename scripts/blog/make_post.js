@@ -111,10 +111,10 @@ ${sectionsHtml}${faqHtml}
         </div>
 
         <div class="article-author-row">
-            <img src="/assets/images/founder/aji-paul.webp" alt="Aji Paul" width="1536" height="1024" loading="lazy" decoding="async" />
+            <img src="/assets/logoonly.svg?v=3" alt="TechAuditPros" width="44" height="44" loading="lazy" decoding="async" style="object-fit:contain;background:#0B2036;padding:9px;box-sizing:border-box" />
             <div>
-                <div class="article-author-name">Aji Paul</div>
-                <div class="article-author-role">Founder &amp; CEO, TechAuditPros</div>
+                <div class="article-author-name">TechAuditPros</div>
+                <div class="article-author-role">AI-first tech consultancy</div>
             </div>
         </div>
         </div>
@@ -135,7 +135,7 @@ ${sectionsHtml}${faqHtml}
       "headline": ${L.jsonStr(d.h1)},
       "description": ${L.jsonStr(d.desc)},
       "image": "https://techauditpros.com/assets/images/library/${d.lead.img}",
-      "author": { "@type": "Person", "name": "Aji Paul", "url": "https://linkedin.com/in/ajipaul-officia/" },
+      "author": { "@type": "Organization", "name": "TechAuditPros", "url": "https://techauditpros.com/" },
       "publisher": { "@type": "Organization", "name": "TechAuditPros", "logo": { "@type": "ImageObject", "url": "https://techauditpros.com/assets/logoonly.svg" } },
       "datePublished": "${d.date}",
       "dateModified": "${d.date}",
@@ -169,7 +169,7 @@ ${sectionsHtml}${faqHtml}
 <meta property="og:description" content="${L.esc(d.desc)}" />
 <meta property="og:image" content="https://techauditpros.com/assets/images/library/${d.lead.img}" />
 <meta property="article:published_time" content="${d.date}" />
-<meta property="article:author" content="Aji Paul" />
+<meta property="article:author" content="TechAuditPros" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@techauditpros" />
 <meta name="twitter:title" content="${L.esc(d.title)}" />

@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path'), { execSync } = require('child_
 const ROOT = path.resolve(__dirname, '../..');
 const DRY = process.argv.includes('--dry');
 
-const TRUE_LINE = 'Live shipyard ERP in Kerala &bull; Semrush-certified SEO lead &bull; GST-registered in India';
+const TRUE_LINE = 'Live shipyard ERP in Kerala &bull; GST-registered in India';
 
 const STRIP = { // hero trust strip, one-for-one
   '250+': ['45 days', 'Shipyard ERP, first line to live'],
@@ -105,7 +105,7 @@ function transform(s) {
     (m, w1, w2) => `<p class="eyebrow">What you can hold us to</p>${w1}<h2>Four things every SEO engagement includes.</h2>${w2}<p class="us-lead">Written into the agreement, not promised on a call.</p>`);
   rep('footer countries', /<h3>Serving Businesses in 16 Countries<\/h3>/g, '<h3>Serving Businesses in Six Markets</h3>');
   rep('footer countries', / &bull; and clients in ten more, remotely, from Kochi/g, ', remotely, from Kochi');
-  rep('byline', /By Shreya K, Chief Technical Editor/g, 'By Aji Paul, Founder');
+  rep('byline', /By Shreya K, Chief Technical Editor/g, 'By TechAuditPros');
   // the same claims as generator arrays (scripts/country-pages/*.js)
   rep('gen strip', /\['4\.9\/5', 'Client (rating|satisfaction)'\]/g, "['GST', 'Registered business, Kerala']");
   rep('gen strip', /\['16', 'Countries served'\]/g, "['3', 'Client systems live today']");
