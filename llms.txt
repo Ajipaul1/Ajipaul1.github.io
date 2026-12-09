@@ -40,6 +40,7 @@
 ## Guides
 
 - [Blog and guides](https://techauditpros.com/blog/): more than 100 plain-English guides on ERP, websites, SEO, AEO and GEO.
+- [How to choose a responsive web design company in the UAE](https://techauditpros.com/blog/responsive-web-design-company-uae/): how to choose a responsive web design company in the UAE, with a 10-point checklist, real screens and UAE points (Arabic layouts, data rules, .ae domains).
 
 ## Contact
 
