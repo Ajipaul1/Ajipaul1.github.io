@@ -66,6 +66,8 @@
 .rwx-dev.desk{ flex:0 1 56%; }
 .rwx-dev.tab{ flex:0 1 24.5%; }
 .rwx-dev.ph{ flex:0 1 13%; border-radius:14px 14px 0 0; }
+/* a figure with a desktop and a phone only (no tablet): give the desktop more room */
+@media (min-width:641px){ .rwx-devices.two .rwx-dev.desk{ flex:0 1 70%; } .rwx-devices.two .rwx-dev.ph{ flex:0 1 16.5%; } }
 .rwx-fig figcaption, .rwx-video figcaption{ font-size:.86rem; line-height:1.5; color:var(--ink-faint); margin-top:10px; }
 .rwx-video{ margin:26px 0 30px; }
 .rwx-video video{ display:block; width:100%; aspect-ratio:16 / 9; border-radius:16px; background:#0B2036; }

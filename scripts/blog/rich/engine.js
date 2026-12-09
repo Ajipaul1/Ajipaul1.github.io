@@ -9,7 +9,7 @@ const SITE = 'https://techauditpros.com';
 const SHELL = REPO + '/blog/what-is-erp-software-plain-english.html';
 const ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
 const WA = 'https://wa.me/916282520339';
-const V = '1';
+const V = '2';
 
 const name = process.argv[2];
 if (!name) { console.error('usage: node scripts/blog/rich/engine.js <post>'); process.exit(1); }
@@ -26,7 +26,7 @@ const usDate = iso => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', {
 // ---------- guards: house rules for anything this script publishes ----------
 function guard(text) {
   const bad = [
-    [/(US\$|\$|AED|£|€|₹|Rs\.?|INR)\s?\d/i, 'a price'],
+    [/(US\$|\$|£|€|₹|\bAED|\bRs\.?|\bINR)\s?\d/i, 'a price'],   // \b so "hours 30 minutes" is not read as "Rs 3"
     [/\bfree (audit|quote|consultation|strategy|call|trial)\b|\bfor free\b|\bfree of charge\b/i, 'a "free" offer'],
     [/aji\s*paul/i, "the owner's name"],
     [/appliance\s*kingdom|sherwood/i, 'a business that must not be named'],
