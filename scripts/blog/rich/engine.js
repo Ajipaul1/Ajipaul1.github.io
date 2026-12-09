@@ -9,7 +9,7 @@ const SITE = 'https://techauditpros.com';
 const SHELL = REPO + '/blog/what-is-erp-software-plain-english.html';
 const ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
 const WA = 'https://wa.me/916282520339';
-const V = '2';
+const V = '3';
 
 const name = process.argv[2];
 if (!name) { console.error('usage: node scripts/blog/rich/engine.js <post>'); process.exit(1); }
@@ -117,7 +117,10 @@ const ICON = {
   x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78zm-1.08 16.17h1.7L7.4 4.74H5.58z"/></svg>',
   wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm0 1.8a7.7 7.7 0 1 1-3.9 14.3l-.4-.2-2.6.7.7-2.5-.3-.4A7.7 7.7 0 0 1 12 4.3zM9 7.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.100 0 1.200.9 2.400 1 2.600.2.2 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.6.5 0 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3l-1.800-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.9-.4-1.900-1.100-2.700-2.500-.2-.3 0-.5.1-.6l.5-.6c.1-.2.2-.3.1-.5l-.8-2c-.2-.4-.4-.4-.6-.4z"/></svg>',
   search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5" stroke-linecap="round"/></svg>',
+  ...require('./social.js').ICON,
 };
+// the company's own profiles (not share links): see social.js
+const follow = require('./social.js').followRow('rwx-follow', 'Follow us');
 const share = `
 <aside class="rwx-share" aria-label="Share this guide">
   <button type="button" data-share="copy" aria-label="Copy link">${ICON.link}</button>
@@ -137,7 +140,7 @@ const main = `
     <p class="rwx-meta"><time datetime="${post.datePublished}">${longDate(post.datePublished)}</time><i></i><span>${readMins} min read</span>${post.region ? '<i></i><span>' + esc(post.region) + '</span>' : ''}</p>
     <h1>${esc(post.h1)}</h1>
     <p class="rwx-lede">${esc(post.lede)}</p>
-    <div class="rwx-by"><img src="/assets/logoonly.svg" alt="" width="44" height="44" /><div><strong>TechAuditPros</strong><span>Software · Web · Marketing. Kochi, Kerala, India</span></div></div>
+    <div class="rwx-by"><img src="/assets/logoonly.svg" alt="" width="44" height="44" /><div><strong>TechAuditPros</strong><span>Software · Web · Marketing. Kochi, Kerala, India</span></div>${follow}</div>
   </div>
   <div class="rwx-grid">
     <aside class="rwx-toc" aria-label="On this page"><p>On this page</p>${tocList}</aside>
@@ -258,6 +261,9 @@ for (const m of hub.matchAll(/<a class="post-card"[^>]*href="([^"]+)"[^>]*>[\s\S
   index.push({ t: decode(strip(m[2])), u: m[1], d: decode(strip(m[3])) });
 }
 write(REPO + '/assets/js/blog-search-index.json', JSON.stringify(index), false);
+
+// ---------- blog hub: redraw the featured block and the topic counts from the cards now in the page ----------
+require('../hub/build_hub.js').build();
 
 // ---------- sitemap + llms.txt ----------
 let sm = read(REPO + '/sitemap.xml');

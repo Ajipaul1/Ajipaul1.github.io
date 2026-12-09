@@ -18,6 +18,15 @@
 .rwx-by img{ width:44px; height:44px; border-radius:50%; background:var(--navy-deep); padding:9px; }
 .rwx-by strong{ display:block; color:var(--ink); font-size:.98rem; line-height:1.3; }
 .rwx-by span{ display:block; font-size:.8rem; color:var(--ink-faint); }
+/* follow row: the company's own profiles. Outlined, so it does not read as the solid share buttons. */
+.rwx-by .rwx-follow{ margin-left:auto; display:flex; align-items:center; gap:8px; }
+.rwx-by .rwx-follow span{ display:inline; font-size:.72rem; font-weight:600; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-faint); margin-right:4px; }
+.rwx-follow a{ width:34px; height:34px; border-radius:50%; border:1px solid var(--line); color:var(--ink); display:grid; place-items:center; transition:border-color .15s ease, color .15s ease, transform .15s ease; }
+.rwx-follow a:hover{ border-color:var(--orange); color:var(--orange); transform:translateY(-2px); }
+.rwx-follow svg{ width:15px; height:15px; fill:currentColor; }
+.rwx-follow svg.ln{ fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+@media (max-width:640px){ .rwx-by{ flex-wrap:wrap; } .rwx-by .rwx-follow{ margin-left:0; flex:0 0 100%; padding-top:6px; gap:6px; } .rwx-follow a{ width:36px; height:36px; } .rwx-follow svg{ width:16px; height:16px; } } /* 36px keeps the row clear of the floating chat buttons on a phone */
+@media (prefers-reduced-motion: reduce){ .rwx-follow a{ transition:none; } }
 
 /* ---------- three-column body ---------- */
 .rwx-grid{ display:grid; grid-template-columns:minmax(0, 1fr); padding:34px 0 120px; }
