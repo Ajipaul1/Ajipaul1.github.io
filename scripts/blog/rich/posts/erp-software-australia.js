@@ -77,7 +77,7 @@ module.exports = {
 </figure>
 <p>The profit and loss is not typed up at month end. It builds itself from every invoice, supplier bill and expense as they are entered, so the owner can check the month on a Tuesday afternoon, from the car park if need be.</p>
 <figure class="rwx-video">
-  <video controls playsinline preload="none" poster="${IMG}au-erp-video-poster.jpg" width="1920" height="1080">
+  <video controls playsinline preload="none" data-sound poster="${IMG}au-erp-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-set-up-for-australia.mp4" type="video/mp4" />
   </video>
   <figcaption>About 33 seconds. It opens on an AI-made scene, then shows the real demo set to Australian dollars and 10% tax: finance, supplier bills, access by role and the phone view. Every screen after the opening is the working demo.</figcaption>

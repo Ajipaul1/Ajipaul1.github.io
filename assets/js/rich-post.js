@@ -115,3 +115,69 @@
     if (first) first.click();
   });
 })();
+
+/* highlight films: fill the box, play muted and looping when in view, pause button, optional sound button */
+(function () {
+  var vids = document.querySelectorAll('.rwx-video video');
+  if (!vids.length) return;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var I = {
+    play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>',
+    off: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z"/></svg>',
+    on: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>'
+  };
+  Array.prototype.forEach.call(vids, function (v) {
+    var box = document.createElement('div');
+    box.className = 'rwx-vbox';
+    v.parentNode.insertBefore(box, v);
+    box.appendChild(v);
+    v.removeAttribute('controls');
+    v.muted = true; v.setAttribute('muted', '');
+    v.loop = true; v.setAttribute('loop', '');
+    v.playsInline = true; v.setAttribute('playsinline', '');
+    var ctl = document.createElement('div');
+    ctl.className = 'rwx-vctl';
+    var pb = document.createElement('button');
+    pb.type = 'button'; pb.className = 'rwx-vbtn icon';
+    ctl.appendChild(pb);
+    var sb = null, heard = false;
+    if (v.hasAttribute('data-sound')) {
+      sb = document.createElement('button');
+      sb.type = 'button'; sb.className = 'rwx-vbtn';
+      ctl.appendChild(sb);
+    }
+    box.appendChild(ctl);
+    var userPaused = false;
+    function sync() {
+      pb.innerHTML = v.paused ? I.play : I.pause;
+      pb.setAttribute('aria-label', v.paused ? 'Play the film' : 'Pause the film');
+      if (sb) {
+        sb.innerHTML = (v.muted ? I.off : I.on) + '<span>' + (v.muted ? 'Sound on' : 'Sound off') + '</span>';
+        sb.setAttribute('aria-pressed', v.muted ? 'false' : 'true');
+      }
+    }
+    function go() { var p = v.play(); if (p && p.catch) p.catch(function () { sync(); }); }
+    function toggle() { if (v.paused) { userPaused = false; go(); } else { userPaused = true; v.pause(); } }
+    pb.addEventListener('click', toggle);
+    v.addEventListener('click', toggle);
+    if (sb) sb.addEventListener('click', function () {
+      v.muted = !v.muted;
+      if (!v.muted && !heard) { heard = true; try { v.currentTime = 0; } catch (e) {} }
+      if (v.paused) { userPaused = false; go(); }
+      sync();
+    });
+    v.addEventListener('play', sync);
+    v.addEventListener('pause', sync);
+    v.addEventListener('volumechange', sync);
+    sync();
+    if (reduce) return;
+    if (!('IntersectionObserver' in window)) { go(); return; }
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting && !userPaused) go();
+        else if (!e.isIntersecting && !v.paused) v.pause();
+      });
+    }, { threshold: 0.35 }).observe(v);
+  });
+})();

@@ -78,8 +78,18 @@
 /* a figure with a desktop and a phone only (no tablet): give the desktop more room */
 @media (min-width:641px){ .rwx-devices.two .rwx-dev.desk{ flex:0 1 70%; } .rwx-devices.two .rwx-dev.ph{ flex:0 1 16.5%; } }
 .rwx-fig figcaption, .rwx-video figcaption{ font-size:.86rem; line-height:1.5; color:var(--ink-faint); margin-top:10px; }
-.rwx-video{ margin:26px 0 30px; }
-.rwx-video video{ display:block; width:100%; aspect-ratio:16 / 9; border-radius:16px; background:#0B2036; }
+.rwx-video{ margin:30px 0 34px; }
+/* the film fills its box exactly: height follows the width (the height attribute must not stretch it) */
+.rwx-video video{ display:block; width:100%; height:auto; aspect-ratio:16 / 9; object-fit:cover; border-radius:18px; background:#0B2036; }
+.rwx-vbox{ position:relative; border-radius:18px; overflow:hidden; background:#0B2036; box-shadow:0 24px 60px rgba(11,32,54,.18), 0 4px 14px rgba(11,32,54,.08); }
+.rwx-vbox video{ border-radius:0; cursor:pointer; }
+.rwx-vctl{ position:absolute; right:14px; bottom:14px; display:flex; gap:8px; z-index:2; }
+.rwx-vbtn{ display:inline-flex; align-items:center; gap:7px; height:40px; padding:0 15px; border:0; border-radius:999px; background:rgba(10,18,30,.6); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); color:#fff; font-family:inherit; font-size:.84rem; font-weight:600; line-height:1; cursor:pointer; transition:background .2s; }
+.rwx-vbtn:hover{ background:rgba(10,18,30,.82); }
+.rwx-vbtn:focus-visible{ outline:2px solid #F08A4B; outline-offset:2px; }
+.rwx-vbtn svg{ width:17px; height:17px; fill:currentColor; flex:none; }
+.rwx-vbtn.icon{ width:40px; padding:0; justify-content:center; }
+@media (max-width:640px){ .rwx-vctl{ right:10px; bottom:10px; } .rwx-vbtn{ height:36px; padding:0 12px; font-size:.78rem; } .rwx-vbtn.icon{ width:36px; padding:0; } }
 .rwx-pic{ margin:26px 0 30px; }
 .rwx-pic img{ display:block; width:100%; height:auto; border-radius:16px; }
 .rwx-pic figcaption{ font-size:.86rem; line-height:1.5; color:var(--ink-faint); margin-top:10px; }
