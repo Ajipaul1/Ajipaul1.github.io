@@ -1,6 +1,21 @@
 {
   "redirects": [
     {
+      "source": "/au/seo-services",
+      "destination": "/seo-aeo-geo/",
+      "permanent": true
+    },
+    {
+      "source": "/au/seo-services/",
+      "destination": "/seo-aeo-geo/",
+      "permanent": true
+    },
+    {
+      "source": "/au/seo-services/(.*)",
+      "destination": "/seo-aeo-geo/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -12,17 +27,17 @@
     },
     {
       "source": "/white-label-seo-services-for-agencies",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/white-label-seo-services-for-agencies/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/white-label-seo-services-for-agencies/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -162,17 +177,17 @@
     },
     {
       "source": "/website-design-development",
-      "destination": "/ca/website-development/",
+      "destination": "/website-design/",
       "permanent": true
     },
     {
       "source": "/website-design-development/",
-      "destination": "/ca/website-development/",
+      "destination": "/website-design/",
       "permanent": true
     },
     {
       "source": "/website-design-development/(.*)",
-      "destination": "/ca/website-development/",
+      "destination": "/website-design/",
       "permanent": true
     },
     {
@@ -237,17 +252,17 @@
     },
     {
       "source": "/healthcare-seo-services",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/healthcare-seo-services/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/healthcare-seo-services/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -347,17 +362,17 @@
     },
     {
       "source": "/saas-app-development",
-      "destination": "/ca/erp/",
+      "destination": "/erp-software/",
       "permanent": true
     },
     {
       "source": "/saas-app-development/",
-      "destination": "/ca/erp/",
+      "destination": "/erp-software/",
       "permanent": true
     },
     {
       "source": "/saas-app-development/(.*)",
-      "destination": "/ca/erp/",
+      "destination": "/erp-software/",
       "permanent": true
     },
     {
@@ -452,47 +467,47 @@
     },
     {
       "source": "/shopify-seo-company",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/shopify-seo-company/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/shopify-seo-company/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/technical-seo-audit",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/technical-seo-audit/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/technical-seo-audit/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/local-seo-services",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/local-seo-services/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/local-seo-services/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -562,17 +577,17 @@
     },
     {
       "source": "/international-seo",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/international-seo/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/international-seo/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -622,17 +637,17 @@
     },
     {
       "source": "/website-seo-audit",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/website-seo-audit/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/website-seo-audit/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -652,17 +667,17 @@
     },
     {
       "source": "/b2b-seo-strategy",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/b2b-seo-strategy/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/b2b-seo-strategy/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -757,32 +772,32 @@
     },
     {
       "source": "/off-page-seo",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/off-page-seo/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/off-page-seo/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/seo-services",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/seo-services/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/seo-services/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
@@ -802,17 +817,17 @@
     },
     {
       "source": "/on-page-seo",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/on-page-seo/",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
       "source": "/on-page-seo/(.*)",
-      "destination": "/ca/seo-services/",
+      "destination": "/seo-aeo-geo/",
       "permanent": true
     },
     {
