@@ -968,6 +968,21 @@ body.kf .header-logo .logo-mark.tap-mark::after{background:rgba(255,255,255,.3)}
 @media (prefers-reduced-motion:reduce){.tap-mark path{animation:none!important;transition:none!important}}
 </style>
 <!-- brand-logo:end -->
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zrbtzve9ke");
+</script>
+<script>
+/* Passes the visitor's cookie-banner choice (CookieYes) on to Clarity. */
+(function(){var w=window;w.clarity=w.clarity||function(){(w.clarity.q=w.clarity.q||[]).push(arguments)};
+function send(ok){w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:ok?"granted":"denied"});}
+document.addEventListener("cookieyes_consent_update",function(e){var a=(e.detail&&e.detail.accepted)||[];send(a.indexOf("analytics")>-1);});
+w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){var c=getCkyConsent();if(c&&c.isUserActionCompleted){send(!!(c.categories&&c.categories.analytics));}}}catch(e){}});})();
+</script>
 </head>
 <body class="home-page-redesign">
 
