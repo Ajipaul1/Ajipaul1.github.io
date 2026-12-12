@@ -200,7 +200,7 @@ module.exports = {
     { tag: 'Service', url: '/us/seo-services/', title: 'SEO, AEO and GEO services for US businesses' },
     { tag: 'Guide', url: '/blog/llm-seo-usa/', title: 'LLM SEO: how AI crawlers read your website' },
     { tag: 'Guide', url: '/blog/ai-seo-agency-usa/', title: 'AI SEO agency: how to choose one in the US' },
-    { tag: 'Guide', url: '/blog/generative-engine-optimization-geo/', title: 'Generative engine optimization (GEO) guide' },
+    { tag: 'Guide', url: '/blog/answer-engine-optimization-usa/', title: 'Answer engine optimization: how to write the answer first' },
     { tag: 'Service', url: '/seo-aeo-geo/', title: 'SEO, AEO and GEO by TechAuditPros' },
   ],
 
