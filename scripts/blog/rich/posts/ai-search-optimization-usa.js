@@ -48,7 +48,7 @@ module.exports = {
       id: 'what-it-is', toc: 'What it is', h2: 'What is AI search optimization?',
       html: `
 <p>For twenty years a search gave you a list of links and you chose one. Now a customer types or speaks a whole question, such as "which coffee shop near me opens before six and has oat milk", and reads one written answer with two or three links under it. AI search optimization is the work of being one of the businesses that answer names, and one of the pages it links.</p>
-<p>You will hear other names for the same family of work. Answer engine optimization (AEO) is about writing answers a machine can lift. Generative engine optimization (GEO) is about being cited inside a generated answer. LLM SEO looks at the technical side: which crawlers read your site and what they can understand. Our <a href="/blog/aeo-and-geo-explained.html">explainer on AEO and GEO</a> sets out the terms.</p>
+<p>You will hear other names for the same family of work. Answer engine optimization (AEO) is about writing answers a machine can lift. Generative engine optimization (GEO) is about being cited inside a generated answer. LLM SEO looks at the technical side: which crawlers read your site and what they can understand. Our <a href="/blog/aeo-and-geo-explained.html">explainer on AEO and GEO</a> sets out the terms, and our <a href="/blog/llm-seo-usa/">LLM SEO guide</a> covers the crawler side in detail.</p>
 <p>Is it a different job from SEO? Mostly it is the same job done more carefully. Google's own guide to its generative AI features says: <q>plenty of content thrives in Google Search (including generative AI experiences) without any overt SEO at all</q>. The base has not moved: a page that can be crawled, indexed and trusted. What has changed is the unit that wins. A classic result rewards a whole page. An AI answer rewards one clear sentence.</p>`,
     },
     {
@@ -150,7 +150,7 @@ module.exports = {
 <h3>Google-Extended</h3>
 <p>This robots.txt token is about training and grounding in other Google AI products, not about Search. In Google's words: <q>Google-Extended doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search.</q></p>
 <h3>The assistants' crawlers</h3>
-<p>The AI companies run separate crawlers for search and for training, and each obeys its own robots.txt line. OpenAI's page gives the common choice: <q>a webmaster can allow OAI-SearchBot in order to appear in search results while disallowing GPTBot</q>.</p>
+<p>The AI companies run separate crawlers for search and for training, and each obeys its own robots.txt line. OpenAI's page gives the common choice: <q>a webmaster can allow OAI-SearchBot in order to appear in search results while disallowing GPTBot</q>. Our <a href="/blog/llm-seo-usa/">LLM SEO guide</a> lists each crawler and a sample robots.txt.</p>
 <p>For most local and small businesses our advice is plain: stay in. Being named is the point. Block a training crawler only if you have a reason, and check twice that you have not blocked a search crawler by mistake.</p>
 <p class="rwx-hint">These settings change. Read the official page linked under Sources before you change one, and treat this section as a summary, not legal advice.</p>`,
     },
@@ -161,7 +161,7 @@ module.exports = {
 <p><strong>A paid shortcut in local results.</strong> Google's Business Profile help says: <q>There's no way to request or pay for a better local ranking on Google.</q></p>
 <p><strong>Safe fake reviews.</strong> AI answers lean on what reviewers say, so the temptation is real. In the United States the Federal Trade Commission's rule on reviews <q>went into effect on October 21, 2024</q>. Under it a business <q>could be liable if it wrote or created fake or false reviews</q>, and the FTC adds: <q>The rule authorizes courts to impose civil penalties for knowing violations</q>. Ask real customers, and never write a review yourself.</p>
 <p><strong>Results from volume alone.</strong> Hundreds of machine-written pages are the scaled content abuse Google warns about above.</p>
-<p>What an honest provider can promise is the work: which pages will be fixed, by what date, and a report you can read.</p>
+<p>What an honest provider can promise is the work: which pages will be fixed, by what date, and a report you can read. Our <a href="/blog/ai-seo-agency-usa/">guide to choosing an AI SEO agency</a> gives the questions to ask before you sign.</p>
 <p class="rwx-hint">We are a search team, not lawyers. The FTC wording above is quoted from its own page; for your own case, read the rule or ask a US attorney. This is not legal advice.</p>`,
     },
     {
@@ -198,8 +198,8 @@ module.exports = {
   related: [
     { tag: 'United States', url: '/us/', title: 'TechAuditPros for US businesses' },
     { tag: 'Service', url: '/us/seo-services/', title: 'SEO, AEO and GEO services for US businesses' },
-    { tag: 'Guide', url: '/blog/aeo-and-geo-explained.html', title: 'AEO and GEO explained' },
-    { tag: 'Guide', url: '/blog/how-to-do-local-seo/', title: 'How to do local SEO' },
+    { tag: 'Guide', url: '/blog/llm-seo-usa/', title: 'LLM SEO: how AI crawlers read your website' },
+    { tag: 'Guide', url: '/blog/ai-seo-agency-usa/', title: 'AI SEO agency: how to choose one in the US' },
     { tag: 'Guide', url: '/blog/generative-engine-optimization-geo/', title: 'Generative engine optimization (GEO) guide' },
     { tag: 'Service', url: '/seo-aeo-geo/', title: 'SEO, AEO and GEO by TechAuditPros' },
   ],
