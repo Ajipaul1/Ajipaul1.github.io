@@ -82,7 +82,7 @@ module.exports = {
 <li><strong>Writes for local questions</strong><span>Pages that answer what people near you ask: walk-ins or bookings, how long a service takes, where to park.</span></li>
 <li><strong>Counts what matters</strong><span>Calls, direction requests, bookings and visits, taken from your own accounts and shown for each location.</span></li>
 </ul>
-<p>What is not on the list: tricks. Local work that lasts is mostly housekeeping, done every month without fail. The AI side of the same work, being named when someone asks an assistant, is covered in our <a href="/blog/ai-search-optimization-usa/">guide to AI search optimization</a>.</p>`,
+<p>What is not on the list: tricks. Local work that lasts is mostly housekeeping, done every month without fail. Our guide to <a href="/blog/local-seo-services-usa/">local SEO services</a> lays that housekeeping out month by month. The AI side of the same work, being named when someone asks an assistant, is covered in our <a href="/blog/ai-search-optimization-usa/">guide to AI search optimization</a>.</p>`,
     },
     {
       id: 'signs-of-skill', toc: 'Seven questions', h2: 'How do you tell whether an agency really knows local work?',
@@ -242,7 +242,7 @@ module.exports = {
     { tag: 'Guide', url: '/blog/ai-seo-agency-usa/', title: 'AI SEO agency: how to choose one that shows you the work' },
     { tag: 'Guide', url: '/blog/how-to-do-local-seo/', title: 'How to do local SEO' },
     { tag: 'Service', url: '/us/seo-services/', title: 'SEO, AEO and GEO services for US businesses' },
-    { tag: 'Guide', url: '/blog/ai-search-optimization-usa/', title: 'AI search optimization: a US owner\'s guide' },
+    { tag: 'Guide', url: '/blog/local-seo-services-usa/', title: 'Local SEO services: what you should get, month by month' },
     { tag: 'Service', url: '/seo-aeo-geo/', title: 'SEO, AEO and GEO by TechAuditPros' },
   ],
 
