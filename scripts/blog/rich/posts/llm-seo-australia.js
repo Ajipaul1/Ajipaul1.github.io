@@ -30,6 +30,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'What is LLM SEO?', 'How does AI learn about my business?', 'What goes on a facts page?', 'An AI answer about us is wrong. What now?'],
   llms: 'a guide to LLM SEO for Australian business owners, by a team in Kochi, India with no Australian office: what LLM SEO is; the two routes by which a language model knows a business (training and live search) and what each needs; the common wrong facts models give about small businesses and why; a ten-line facts page to copy; a list of places where details must match; saying facts twice, in words and in structured data, with Google wording quoted; a routine for when an AI answer is wrong; a one-week plan; how to measure with a question sheet and the Search Console generative AI report; three sample screens for a made-up Perth surf school',
 
+  hubPic: { src: IMG + 'lla-hub.webp', w: 1400, h: 788 },
   leadPic: { src: IMG + 'lla-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a surf instructor in a navy rash vest standing beside a row of upright surfboards at sunset, smiling out at the sea while children run along the sand behind her.',
     caption: 'An AI-made picture of the idea behind this guide: the right people found her today. Scroll down for the sample screens and a short film.' },

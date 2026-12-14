@@ -76,7 +76,7 @@ function build() {
   const rich = richPosts();
   const metaLine = c => '<p class="hubx-meta">' + c.meta.map(t => '<span>' + t + '</span>').join('<i></i>') + '</p>';
   const pic = (c, big) => {
-    const lp = (rich[c.href] || {}).leadPic;
+    const lp = (rich[c.href] || {}).hubPic || (rich[c.href] || {}).leadPic;   // hubPic: the magazine-cover photo, cropped wide
     if (lp) return `<img src="${lp.src}" alt="" width="${lp.w}" height="${lp.h}" ${big ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" />`;
     let t = c.img.replace(/\salt="[^"]*"/, ' alt=""').replace(/\ssizes="[^"]*"/, ' sizes="(max-width:960px) 100vw, ' + (big ? 760 : 470) + 'px"');
     if (big) t = t.replace(/\sloading="lazy"/, ' fetchpriority="high"');
