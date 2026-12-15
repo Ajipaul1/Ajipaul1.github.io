@@ -164,7 +164,7 @@ const S6 = [
 const S7 = [
   '<section class="e7s" id="e7-check" aria-label="Before you sign">',
   '  <div class="container">',
-  head('Before you sign', 'Six questions for any automotive ERP vendor in the UAE &mdash; including one four hours away.', 'Ask them in the demo, with your own vehicle and job card on the screen.'),
+  head('Before you sign', 'Six questions for any automotive ERP vendor in the UAE &mdash; including one four hours away.', 'Ask them in the demo, with your own vehicle and job card on the screen. Our buyer&rsquo;s guide adds <a href="/blog/automotive-erp-software-uae/">a 30-minute demo test, the repair-invoice rules and a used-car VAT calculator</a>.'),
   '    <ol class="e7s-qs">' + CHECK.map(([q, p], i) => '<li style="--d:' + i + '"><b>0' + (i + 1) + '</b><div><h3>' + q + '</h3><p>' + p + '</p></div></li>').join('') + '</ol>',
   '  </div>',
   '</section>',
