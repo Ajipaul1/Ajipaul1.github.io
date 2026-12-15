@@ -95,7 +95,7 @@ const S1 = [
   '<section class="e7s" id="e7-vendors" aria-label="What ranks">',
   '  <div class="container e7s-two">',
   '    <div>',
-  head('What ranks', 'Five hundred and ninety searches a month, and every answer is a global product that has never heard of Sharjah.', '&ldquo;Automotive ERP software&rdquo; has a keyword difficulty of seven. The pages that rank are Dynamics-based dealer suites built for franchised dealers in Europe and Japan, a workshop module from an Indian vendor, and a Gartner list. Good products, some of them; none mentions the profit-margin scheme, re-export, GCC spec or the fact that a Dubai parts trader sells to Lagos and Tashkent from a warehouse in Sharjah.'),
+  head('What ranks', '590 searches a month, and every answer is a global product that does not know Sharjah.', '&ldquo;Automotive ERP software&rdquo; has a keyword difficulty of seven. The pages that rank are Dynamics-based dealer suites built for franchised dealers in Europe and Japan, a workshop module from an Indian vendor, and a Gartner list. Good products, some of them; none mentions the profit-margin scheme, re-export, GCC spec or the fact that a Dubai parts trader sells to Lagos and Tashkent from a warehouse in Sharjah.'),
   '      <div class="e7s-plates">' + VENDORS.map(([b, by], i) => '<div class="np" style="--d:' + i + '"><b>' + b + '</b><span>' + by + '</span></div>').join('') + '</div>',
   '    </div>',
   '    <figure class="e7s-side">' + img(STOCK.garage, 'Cars parked in a garage', '(max-width:860px) 100vw, 40vw') + '<figcaption>Stock is stock, whether it is a vehicle, a part or an hour of a technician&rsquo;s day.</figcaption></figure>',
@@ -106,7 +106,7 @@ const S1 = [
 const S2 = [
   '<section class="e7s dark" id="e7-bays" aria-label="Dealer, workshop, parts">',
   '  <div class="container">',
-  head('Three businesses, one record', 'A dealer, a workshop and a parts trader are three businesses. In the UAE they are usually the same company.', 'The suites ranking here sell them as modules. The point of one system is that the part issued to a job card leaves the same stock the counter sells from, the vehicle in the workshop is the one the sales team is trying to deliver, and the accounts see all three as one set of books.'),
+  head('Three businesses, one record', 'Dealer, workshop and parts trader: in the UAE, usually one company.', 'The suites ranking here sell them as modules. The point of one system is that the part issued to a job card leaves the same stock the counter sells from, the vehicle in the workshop is the one the sales team is trying to deliver, and the accounts see all three as one set of books.'),
   '    <div class="e7s-bays">' + BAYS.map((b, i) => '<article class="bay" style="--d:' + i + '"><figure>' + img(STOCK[b.k], b.alt, '(max-width:860px) 100vw, 32vw') + '</figure><div class="t"><span class="k">0' + (i + 1) + '</span><h3>' + b.h + '</h3><p>' + b.p + '</p></div></article>').join('') + '</div>',
   '  </div>',
   '</section>',

@@ -36,6 +36,8 @@ for (const dir of ['ae', 'au', 'ca', 'in', 'uk', 'us']) {
     }
   })(dir);
 }
+add('/contact/', 'contact/index.html');
+add('/editorial-policy/', 'editorial-policy/index.html');
 add('/results/', 'results/index.html');
 for (const f of fs.readdirSync(path.join(L.REPO, 'results')).sort()) { const p = path.join(L.REPO, 'results', f); if (fs.statSync(p).isDirectory() && fs.existsSync(path.join(p, 'index.html'))) add('/results/' + f + '/', 'results/' + f + '/index.html'); }
 add('/why-us/', 'why-us/index.html'); add('/privacy/', 'privacy/index.html'); add('/seo-audit-kochi/', 'seo-audit-kochi/index.html'); add('/terms/', 'terms/index.html');

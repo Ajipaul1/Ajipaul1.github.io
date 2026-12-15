@@ -110,7 +110,7 @@ const S1 = [
   '<section class="ecs" id="aec-market" aria-label="What Dubai searches for, and what ranks">',
   '  <div class="container ecs-two">',
   '    <div>',
-  head('01', 'What ranks, and what it says', 'Dubai searches for an ecommerce developer 3,700 times a month. What it finds is Magento and a wall of logos.', '&ldquo;Ecommerce website development company Dubai&rdquo; is 1,600 searches a month at a difficulty of 22 &mdash; the best web cluster in the whole UAE export. The pages that rank are agencies of 250 people leading with Magento, Adobe Commerce and Salesforce, carrying fifteen-year histories and awards, and publishing no price. They are good at what they build. This page is about what a UAE store needs that none of them mentions, and it hangs the published numbers where you can see them.'),
+  head('01', 'What ranks, and what it says', 'Dubai searches for an ecommerce developer 3,700 times a month, and finds a wall of logos.', '&ldquo;Ecommerce website development company Dubai&rdquo; is 1,600 searches a month at a difficulty of 22 &mdash; the best web cluster in the whole UAE export. The pages that rank are agencies of 250 people leading with Magento, Adobe Commerce and Salesforce, carrying fifteen-year histories and awards, and publishing no price. They are good at what they build. This page is about what a UAE store needs that none of them mentions, and it hangs the published numbers where you can see them.'),
   '    </div>',
   '    <div class="ecs-tags">' + TAGS.map(([p, by], i) => '<div class="tag" style="--d:' + i + '"><i class="string"></i><div class="card"><b>' + p + '</b><span>' + by + '</span></div></div>').join('') + '</div>',
   '  </div>',

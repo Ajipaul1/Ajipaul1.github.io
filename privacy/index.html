@@ -32,136 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../assets/css/homepage.css" rel="stylesheet"/>
 <link href="../assets/css/seo-services.css" rel="stylesheet"/>
-<style>
-    /* --- TOP TRUST SCORE STRIP --- */
-    .tap-top-trust-bar {
-        background-color: #0f172a;
-        color: #ffffff;
-        padding: 10px 0;
-        font-size: 0.85rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        font-family: 'Inter', sans-serif;
-    }
-    .trust-bar-flex {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 10px;
-        width: 92%;
-        max-width: 1440px;
-        margin: 0 auto;
-        padding: 0 16px;
-        box-sizing: border-box;
-    }
-    .trust-left {
-        font-weight: 500;
-    }
-    .trust-right {
-        display: flex;
-        gap: 16px;
-        flex-wrap: wrap;
-    }
-    .trust-right a {
-        color: rgba(255, 255, 255, 0.85);
-        text-decoration: none;
-        transition: color 0.2s ease;
-        display: flex;
-        align-items: center;
-        gap: 4px;
-        font-weight: 600;
-    }
-    .trust-right a:hover {
-        color: #60a5fa;
-    }
-
-    .mg-cols{ grid-template-columns:repeat(3, minmax(200px, 1fr)); gap:18px; }
-    .mg-regions{ grid-template-columns:repeat(3, minmax(180px, 1fr)); gap:18px; }
-    .nav-dropdown-panel.nav-services{ min-width:min(880px, 96vw); }
-    .nav-dropdown-panel.nav-regions{ min-width:min(900px, 96vw); }
-  }
-  /* mobile drawer accordion */
-  .drawer-acc{ display:flex; align-items:center; justify-content:space-between; width:100%; padding:14px 6px; background:none; border:none; border-bottom:1px solid var(--line); font:inherit; font-weight:600; font-size:1rem; color:var(--ink); cursor:pointer; text-align:left; }
-  .drawer-acc-i{ position:relative; width:11px; height:11px; flex:0 0 11px; }
-  .drawer-acc-i::before, .drawer-acc-i::after{ content:""; position:absolute; background:var(--ink-faint); transition:transform .2s ease, opacity .2s ease; }
-  .drawer-acc-i::before{ left:0; top:5px; width:11px; height:1.5px; }
-  .drawer-acc-i::after{ left:5px; top:0; width:1.5px; height:11px; }
-  .drawer-acc[aria-expanded="true"]{ color:var(--orange); }
-  .drawer-acc[aria-expanded="true"] .drawer-acc-i::after{ transform:scaleY(0); opacity:0; }
-  .drawer-sub{ padding:6px 0 12px 4px; border-bottom:1px solid var(--line); }
-  .drawer-sub-h{ display:flex; align-items:center; gap:7px; margin:12px 0 4px; font-family:var(--font-mono, monospace); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); }
-  .drawer-sub-h img{ width:16px; height:16px; border-radius:50%; object-fit:cover; }
-  .drawer-nav .drawer-sub a{ display:flex; align-items:center; gap:8px; padding:10px 8px; font-size:.92rem; font-weight:500; color:var(--ink-soft); border-bottom:none; border-radius:6px; }
-  .drawer-nav .drawer-sub a:active, .drawer-nav .drawer-sub a:hover{ background:var(--paper-alt); color:var(--orange); }
-  .drawer-nav .drawer-sub a img{ width:17px; height:17px; border-radius:50%; object-fit:cover; }
-  .drawer-nav .drawer-sub a.is-sub{ padding-left:26px; font-size:.87rem; }
-
-
-
-
-
-
-  /* nav_v4:start two-pane dropdowns + nested mobile accordions */
-  .nav-dropdown::after{ width:340px; }
-  /* block, fixed width: the base stylesheet makes these a 5-col grid, and max-content overflows the screen */
-  .nav-dropdown-panel.nav-mega{ display:block; padding:0; left:50%; gap:0; min-width:0; }
-  .nav-dropdown-panel.nav-services{ width:min(760px, 95vw); }
-  .nav-dropdown-panel.nav-regions{ width:min(720px, 95vw); }
-  .mg2{ display:grid; grid-template-columns:minmax(0, 300px) minmax(0, 1fr); }
-  .mg2-rail{ padding:16px 14px; background:var(--paper-alt); border-radius:10px 0 0 0; border-right:1px solid var(--line); }
-  .mg2-eyebrow{ font-family:var(--font-mono, monospace); font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 10px 8px; }
-  .mg2-tab{ display:flex; width:100%; gap:10px; align-items:flex-start; text-align:left; padding:9px 10px; margin:0 0 2px; background:none; border:none; border-radius:8px; font:inherit; cursor:pointer; }
-  .mg2-tab:hover, .mg2-tab.is-active{ background:#fff; box-shadow:0 1px 3px rgba(11,32,54,.08); }
-  .mg2-ico, .mg2-flag{ flex:0 0 26px; width:26px; height:26px; border-radius:7px; display:grid; place-items:center; background:#fff; }
-  .mg2-tab.is-active .mg2-ico, .mg2-tab:hover .mg2-ico{ background:var(--paper-alt); }
-  .mg2-ico svg{ width:15px; height:15px; fill:var(--orange); }
-  .mg2-flag img{ width:22px; height:22px; border-radius:50%; object-fit:cover; }
-  .mg2-tab-t{ display:block; min-width:0; flex:1 1 auto; }
-  .mg2-tab-t strong{ display:block; font-size:.9rem; color:var(--ink); line-height:1.25; }
-  .mg2-tab-t em{ display:block; font-style:normal; font-size:.73rem; line-height:1.4; color:var(--ink-faint); margin-top:2px; }
-  .mg2-chev{ flex:0 0 7px; width:7px; height:7px; margin-top:9px; border-right:1.5px solid var(--ink-faint); border-bottom:1.5px solid var(--ink-faint); transform:rotate(-45deg); opacity:0; transition:opacity .15s ease; }
-  .mg2-tab.is-active .mg2-chev{ opacity:1; border-color:var(--orange); }
-  .mg2-panes{ padding:18px 20px; min-width:0; }
-  .mg2-pane{ display:none; }
-  .mg2-pane.is-active{ display:block; }
-  .mg2-pane-h{ font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 10px; }
-  .mg2-links{ display:grid; grid-template-columns:1fr 1fr; gap:1px 10px; }
-  .mg2-links a{ display:flex; align-items:center; gap:7px; padding:7px 8px; border-radius:6px; color:var(--ink-soft); text-decoration:none; font-size:.86rem; line-height:1.25; }
-  .mg2-links a:hover{ background:var(--paper-alt); color:var(--orange); }
-  .mg2-links img{ width:17px; height:17px; border-radius:50%; object-fit:cover; flex-shrink:0; }
-  .mg2-links a.is-sub{ padding-left:24px; font-size:.82rem; }
-  .mg2-links a.is-hub{ grid-column:1 / -1; font-weight:700; color:var(--ink); }
-  .mg2-foot{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:13px 20px; background:var(--paper-alt); border-top:1px solid var(--line); border-radius:0 0 10px 10px; }
-  .mg2-foot-t{ flex:1 1 300px; min-width:0; font-size:.76rem; line-height:1.5; color:var(--ink-faint); }
-  .mg2-foot-l{ font-size:.79rem; font-weight:700; color:var(--ink); text-decoration:none; white-space:nowrap; }
-  .mg2-foot-l:hover{ color:var(--orange); }
-  .mg2-foot-cta{ font-size:.79rem; font-weight:700; background:var(--orange); color:#fff; text-decoration:none; padding:9px 14px; border-radius:7px; white-space:nowrap; }
-  .mg2-foot-cta:hover{ filter:brightness(1.07); }
-  @media (max-width:1180px){
-    .mg2{ grid-template-columns:minmax(0, 260px) minmax(0, 1fr); }
-    .nav-dropdown-panel.nav-services, .nav-dropdown-panel.nav-regions{ width:min(680px, 96vw); }
-  }
-  /* mobile drawer — nested accordions; the panel must scroll or an open level pushes items out of reach */
-  .mobile-drawer .drawer-content{ overflow-y:auto; max-height:100vh; max-height:100dvh; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; }
-  .drawer-acc{ display:flex; align-items:center; justify-content:space-between; width:100%; padding:14px 6px; background:none; border:none; border-bottom:1px solid var(--line); font:inherit; font-weight:600; font-size:1rem; color:var(--ink); cursor:pointer; text-align:left; }
-  .drawer-acc-i{ position:relative; width:11px; height:11px; flex:0 0 11px; margin-left:10px; }
-  .drawer-acc-i::before, .drawer-acc-i::after{ content:""; position:absolute; background:var(--ink-faint); transition:transform .2s ease, opacity .2s ease; }
-  .drawer-acc-i::before{ left:0; top:5px; width:11px; height:1.5px; }
-  .drawer-acc-i::after{ left:5px; top:0; width:1.5px; height:11px; }
-  .drawer-acc[aria-expanded="true"]{ color:var(--orange); }
-  .drawer-acc[aria-expanded="true"] .drawer-acc-i::after{ transform:scaleY(0); opacity:0; }
-  .drawer-sub{ padding:4px 0 10px; border-bottom:1px solid var(--line); }
-  .drawer-acc2{ display:flex; align-items:center; justify-content:space-between; width:100%; gap:8px; padding:12px 8px; margin:2px 0; background:var(--paper-alt); border:none; border-radius:8px; font:inherit; font-weight:600; font-size:.94rem; color:var(--ink); cursor:pointer; text-align:left; }
-  .drawer-acc2 img{ width:18px; height:18px; border-radius:50%; object-fit:cover; margin-right:6px; vertical-align:-4px; }
-  .drawer-acc2[aria-expanded="true"]{ background:#fff; color:var(--orange); box-shadow:inset 0 0 0 1px var(--line); }
-  .drawer-acc2[aria-expanded="true"] .drawer-acc-i::after{ transform:scaleY(0); opacity:0; }
-  .drawer-sub2{ padding:2px 0 8px 6px; }
-  .drawer-nav .drawer-sub2 a{ display:flex; align-items:center; gap:8px; padding:10px 8px; font-size:.9rem; font-weight:500; color:var(--ink-soft); border-bottom:none; border-radius:6px; }
-  .drawer-nav .drawer-sub2 a:hover, .drawer-nav .drawer-sub2 a:active{ background:var(--paper-alt); color:var(--orange); }
-  .drawer-nav .drawer-sub2 a img{ width:17px; height:17px; border-radius:50%; object-fit:cover; }
-  .drawer-nav .drawer-sub2 a.is-sub{ padding-left:26px; font-size:.86rem; }
-  /* nav_v4:end */
-</style>
+<link rel="stylesheet" href="/assets/css/p/4661d84d58.css"/>
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -177,8 +48,11 @@ function send(ok){w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:o
 document.addEventListener("cookieyes_consent_update",function(e){var a=(e.detail&&e.detail.accepted)||[];send(a.indexOf("analytics")>-1);});
 w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){var c=getCkyConsent();if(c&&c.isUserActionCompleted){send(!!(c.categories&&c.categories.analytics));}}}catch(e){}});})();
 </script>
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt: guide for AI assistants"/>
+<style id="tap-health">.tap-skip{position:absolute;left:12px;top:-80px;z-index:99999;background:#0B2036;color:#fff;padding:12px 18px;border-radius:0 0 10px 10px;font:600 16px/1.2 sans-serif;text-decoration:none}.tap-skip:focus{top:0}.tap-legal{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0 0}.tap-legal a{color:inherit;display:inline-block;padding:6px 0;text-decoration:underline;text-underline-offset:3px}.tap-legal--bare{max-width:1180px;margin:0 auto;padding:22px 20px 34px;font-size:.95rem}.tap-by a{color:inherit}</style>
 </head>
 <body class="premium-seo-service">
+<a class="tap-skip" href="#main">Skip to content</a>
 
 <!-- TRUST BAR TOP STRIP -->
 <div class="tap-top-trust-bar">
@@ -244,8 +118,8 @@ w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){v
                             <a href="/seo-audit-kochi/">Kochi HQ</a>
                             <a href="/in/kerala/">Kerala Agency</a>
                             <a href="/in/">India National</a>
-                            <a href="/in/mumbai/">Mumbai Office</a>
-                            <a href="/in/">Bangalore Office</a>
+                            <a href="/in/mumbai/">Mumbai</a>
+                            <a href="/in/">Bangalore</a>
                             <a href="/uk/london/">London UK</a>
                             <a href="/us/seo-services/">USA Market</a>
                             <a href="/ca/seo-services/">Canada Market</a>
@@ -396,7 +270,7 @@ w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){v
 </div>
 <!-- MOBILE_DRAWER_END -->
 <!-- Main Content -->
-<main style="max-width: 800px; margin: 4rem auto; padding: 0 2rem;">
+<main id="main" style="max-width: 800px; margin: 4rem auto; padding: 0 2rem;">
 <h1 class="premium-heading">Privacy Policy</h1>
 <p class="premium-subheading">Last updated: June 4, 2026</p>
 <div style="color: var(--text-secondary); line-height: 1.8;">
@@ -495,7 +369,7 @@ w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){v
                     <span style="color: #475569;">&bull;</span>
                     <a href="/in/kerala/" class="footer-link">Kerala Agency</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/calicut/" class="footer-link">Calicut Office</a>
+                    <a href="/in/calicut/" class="footer-link">Calicut</a>
                     <span style="color: #475569;">&bull;</span>
                     <a href="/in/" class="footer-link">India National</a>
                     <span style="color: #475569;">&bull;</span>
@@ -507,21 +381,21 @@ w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){v
                     <span style="color: #475569;">&bull;</span>
                     <a href="/in/" class="footer-link">Outsource to India</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/mumbai/" class="footer-link">Mumbai Office</a>
+                    <a href="/in/mumbai/" class="footer-link">Mumbai</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/" class="footer-link">Bangalore Office</a>
+                    <a href="/in/" class="footer-link">Bangalore</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/" class="footer-link">Chennai Office</a>
+                    <a href="/in/" class="footer-link">Chennai</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/" class="footer-link">Pune Office</a>
+                    <a href="/in/" class="footer-link">Pune</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/" class="footer-link">Delhi Office</a>
+                    <a href="/in/" class="footer-link">Delhi</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/in/vadodara/" class="footer-link">Vadodara Office</a>
+                    <a href="/in/vadodara/" class="footer-link">Vadodara</a>
                     <span style="color: #475569;">&bull;</span>
                     <a href="/uk/london/" class="footer-link">London UK</a>
                     <span style="color: #475569;">&bull;</span>
-                    <a href="/uk/scotland/" class="footer-link">Edinburgh Office</a>
+                    <a href="/uk/scotland/" class="footer-link">Edinburgh</a>
                     <span style="color: #475569;">&bull;</span>
                     <a href="/us/seo-services/" class="footer-link">USA Market</a>
                     <span style="color: #475569;">&bull;</span>
@@ -541,7 +415,8 @@ w.addEventListener("load",function(){try{if(typeof getCkyConsent==="function"){v
                 </div>
             </div>
             
-            <div class="footer-bottom" style="margin-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 20px;">
+            <nav class="tap-legal" aria-label="Company"><a href="/contact/">Contact</a><a href="/why-us/#about">About us</a><a href="/editorial-policy/">How we write</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
+<div class="footer-bottom" style="margin-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 20px;">
                 <p>&copy; 2026 TechAuditPros. All rights reserved.</p>
                 <p>Get found. Sell more. Run smarter.</p>
             </div>
@@ -584,69 +459,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 <!-- MOBILE_SCRIPT_END -->
 <!-- nav_v4:js:start -->
-<script>
-    // nav_v4: two-pane dropdowns and nested drawer accordions
-    (function () {
-        // desktop: hovering or focusing a rail tab swaps the pane beside it
-        [].slice.call(document.querySelectorAll('.nav-dropdown-panel .mg2')).forEach(function (menu) {
-            var tabs = [].slice.call(menu.querySelectorAll('.mg2-tab'));
-            function show(tab) {
-                tabs.forEach(function (t) {
-                    var on = t === tab;
-                    t.classList.toggle('is-active', on);
-                    t.setAttribute('aria-selected', on ? 'true' : 'false');
-                    var pane = document.getElementById(t.getAttribute('data-pane'));
-                    if (pane) pane.classList.toggle('is-active', on);
-                });
-            }
-            tabs.forEach(function (tab) {
-                tab.addEventListener('mouseenter', function () { show(tab); });
-                tab.addEventListener('focus', function () { show(tab); });
-                tab.addEventListener('click', function (e) { e.preventDefault(); show(tab); });
-            });
-        });
-        // the triggers point at #services / #regions, anchors that exist on no page: open on click too
-        [].slice.call(document.querySelectorAll('.nav-dropdown > a')).forEach(function (a) {
-            var href = a.getAttribute('href') || '';
-            if (href.indexOf('#services') < 0 && href.indexOf('#regions') < 0) return;
-            a.setAttribute('aria-haspopup', 'true');
-            a.setAttribute('aria-expanded', 'false');
-            a.addEventListener('click', function (e) {
-                e.preventDefault();
-                var wrap = a.parentNode, open = wrap.classList.contains('is-open');
-                [].slice.call(document.querySelectorAll('.nav-dropdown.is-open')).forEach(function (w) {
-                    w.classList.remove('is-open');
-                    var t = w.firstElementChild; if (t && t.tagName === 'A') t.setAttribute('aria-expanded', 'false');
-                });
-                if (!open) { wrap.classList.add('is-open'); a.setAttribute('aria-expanded', 'true'); }
-            });
-        });
-        document.addEventListener('click', function (e) {
-            if (e.target.closest && e.target.closest('.nav-dropdown')) return;
-            [].slice.call(document.querySelectorAll('.nav-dropdown.is-open')).forEach(function (w) { w.classList.remove('is-open'); });
-        });
-        // mobile: two levels of accordion. Buttons, so the drawer's close-on-link-tap handler is unaffected.
-        function wire(sel, attr) {
-            var btns = [].slice.call(document.querySelectorAll(sel));
-            btns.forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    var panel = document.getElementById(btn.getAttribute(attr));
-                    var isOpen = btn.getAttribute('aria-expanded') === 'true';
-                    btns.forEach(function (other) {              // one open at a time, per level
-                        if (other === btn || other.parentNode !== btn.parentNode) return;
-                        other.setAttribute('aria-expanded', 'false');
-                        var op = document.getElementById(other.getAttribute(attr));
-                        if (op) op.hidden = true;
-                    });
-                    btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
-                    if (panel) panel.hidden = isOpen;
-                });
-            });
-        }
-        wire('.drawer-acc', 'data-acc');
-        wire('.drawer-acc2', 'data-acc2');
-    })();
-</script>
+<script src="/assets/js/p/1f753f0918.js"></script>
 <!-- nav_v4:js:end -->
 <script src="/assets/js/tap-chat.js?v=1" defer></script>
 </body>
