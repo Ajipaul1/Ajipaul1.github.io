@@ -239,7 +239,7 @@ const ACT_NAVI = [
 const ACT_WEB = [
   '<section class="mum" id="mum-web" aria-label="Websites and WordPress">',
   '  <div class="container">',
-  head('06', 'Website development', 'WordPress, a platform, or hand-built: the honest trade-offs.', 'The second-largest cluster in Mumbai&rsquo;s search data is website development &mdash; WordPress specifically. Here is how we choose, with the bars set where we would set them for a client, not for a sales page.'),
+  head('06', 'Website development', 'WordPress, a platform, or hand-built: the honest trade-offs.', 'The second-largest cluster in Mumbai&rsquo;s search data is website development &mdash; WordPress specifically. Here is how we choose, with the bars set where we would set them for a client, not for a sales page. Our guide to <a href="/blog/wordpress-website-development-mumbai/">WordPress website development in Mumbai</a> goes further.'),
   '    <div class="mum-webgrid">',
   ...WEB.map((w, i) => '      <article class="mum-web" style="--d:' + i + '"><h3>' + w.h + '</h3>' + w.bars.map(([l, v]) => '<div class="bar"><span>' + l + '</span><i style="--v:' + v + '%"></i></div>').join('') + '<p>' + w.p + '</p></article>'),
   '    </div>',
