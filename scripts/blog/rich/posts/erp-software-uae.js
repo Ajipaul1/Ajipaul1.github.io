@@ -194,7 +194,7 @@ ${SCORE}
     {
       id: 'reference-calls', toc: 'Call their customers', h2: 'What should you ask the supplier\'s customers?',
       html: `
-<p>Ask for a customer of your size who has used the system for more than a year. Then ask for one who had a difficult start. A supplier with nothing to hide will know exactly who to call.</p>
+<p>Ask for a customer of your size who has used the system for more than a year. Then ask for one who had a difficult start. A supplier with nothing to hide will know exactly who to call. Our guide to <a href="/blog/erp-software-companies-in-dubai/">ERP software companies in Dubai</a> covers licences, offers and payments.</p>
 <ol class="rwx-checks">
 <li><strong>What do you still do in a spreadsheet?</strong><span>The honest answer is never "nothing".</span></li>
 <li><strong>What did the second year cost?</strong><span>The first year is in the offer. The second is the truth.</span></li>
@@ -260,6 +260,7 @@ ${SCORE}
 
   related: [
     { tag: 'UAE', url: '/ae/erp/', title: 'ERP for UAE businesses: rules, costs and answers' },
+    { tag: 'Guide', url: '/blog/erp-software-companies-in-dubai/' },
     { tag: 'Guide', url: '/blog/erp-and-accounting-software-uae/' },
     { tag: 'Guide', url: '/blog/erp-implementation-uae/' },
     { tag: 'Guide', url: '/blog/automotive-erp-software-uae/' },

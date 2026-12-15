@@ -282,6 +282,7 @@ ${DATES}
     { tag: 'Guide', url: '/blog/automotive-erp-software-uae/' },
     { tag: 'Guide', url: '/blog/erp-implementation-uae/' },
     { tag: 'Guide', url: '/blog/erp-software-uae/' },
+    { tag: 'Guide', url: '/blog/erp-software-companies-in-dubai/' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Try the tyre business ERP demo' },
     { tag: 'Guide', url: '/blog/is-sage-an-erp-vs-accounting-software.html' },
     { tag: 'Guide', url: '/blog/how-to-choose-erp-software.html' },

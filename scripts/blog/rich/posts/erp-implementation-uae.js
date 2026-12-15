@@ -270,6 +270,7 @@ ${PLAN}
     { tag: 'Guide', url: '/blog/erp-and-accounting-software-uae/' },
     { tag: 'Guide', url: '/blog/automotive-erp-software-uae/' },
     { tag: 'Guide', url: '/blog/erp-software-uae/' },
+    { tag: 'Guide', url: '/blog/erp-software-companies-in-dubai/' },
     { tag: 'UAE', url: '/ae/erp/', title: 'ERP for UAE businesses' },
     { tag: 'Guide', url: '/blog/erp-implementation-guide.html' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Try a live ERP demo' },
