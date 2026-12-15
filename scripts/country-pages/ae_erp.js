@@ -81,7 +81,7 @@ const COST = [
 const DRIVERS = [
   ['Users, times years', 'Per-user pricing is designed for stable headcounts. Model the seats you will have in three years &mdash; a second shift, a third godown, handhelds for the sales team &mdash; not today&rsquo;s.'],
   ['Which modules are real', 'Accounting and stock are cheap; job costing, customs and multi-entity are where quotes diverge and where products start needing a &ldquo;localisation partner&rdquo;.'],
-  ['Migration and clean-up', 'Item masters, customer ledgers and open orders from Tally, Zoho or Excel. Dirty data costs weeks and is never in the quote.'],
+  ['Migration and clean-up', 'Item masters, customer ledgers and open orders from Tally, Zoho or Excel. Dirty data costs weeks and is never in the quote. <a href="/blog/erp-implementation-uae/">Plan an ERP implementation around the 2027 calendar</a>.'],
   ['Integrations', 'The storefront, the courier, the bank file, the ASP, the accounting package your accountant uses. Each is development; each is where a &ldquo;fourteen-day implementation&rdquo; becomes month four.'],
 ];
 
