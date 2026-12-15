@@ -143,3 +143,4 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - 14-12-2026: Australia posts 10 (/blog/llm-seo-australia/, surf story film) and 11 (/blog/local-seo-services-australia/, dive story film) live; both films end with three technical sample screens.
 - 14-12-2026: Australia posts 12 (/blog/seo-agency-brisbane/, balloon story film), 13 (/blog/seo-agency-sydney/, sailing story film) and 14 (/blog/how-to-choose-an-seo-agency-australia/, ski story film) live; Australia set of 14 complete.
 - 14-12-2026: blog hub now shows the magazine-cover photos (Maya, Leo and each owner) for Australia posts 10-14; build_hub.js uses a post's hubPic before its leadPic.
+- 15-12-2026: UAE pages (/ae/, /ae/erp/, /ae/erp/construction/): e-invoicing dates corrected to 1 January 2027 (revenue AED 50 million or more) and 1 July 2027 (smaller), read from Ministerial Decisions 244 of 2025 and 66 of 2026; format XML, not JSON.
