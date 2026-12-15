@@ -257,6 +257,7 @@ ${MARGIN}
     { tag: 'UAE', url: '/ae/erp/automotive/', title: 'Automotive ERP for UAE dealers, workshops and parts traders' },
     { tag: 'Guide', url: '/blog/erp-and-accounting-software-uae/' },
     { tag: 'Guide', url: '/blog/erp-implementation-uae/' },
+    { tag: 'Guide', url: '/blog/erp-software-uae/' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Open the tyre business ERP demo' },
     { tag: 'Guide', url: '/blog/how-to-choose-erp-software.html' },
     { tag: 'UAE', url: '/ae/erp/', title: 'ERP for UAE businesses' },

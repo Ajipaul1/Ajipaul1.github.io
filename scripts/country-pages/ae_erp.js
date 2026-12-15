@@ -87,7 +87,7 @@ const DRIVERS = [
 
 const CHECK = [
   ['Show one invoice go from despatch to PINT-AE to the ledger, with my data.', 'In the demo, not in a slide. A product that needs a &ldquo;localisation partner&rdquo; for this is not UAE-ready.'],
-  ['What happens on day fifteen of the fourteen-day guarantee?', 'Ask what &ldquo;implemented&rdquo; means in the refund clause. Usually it means installed, not in use.'],
+  ['What happens on day fifteen of the fourteen-day guarantee?', 'Ask what &ldquo;implemented&rdquo; means in the refund clause. Usually it means installed, not in use. <a href="/blog/erp-software-uae/">Run our demo test on any ERP software</a>.'],
   ['Which entity and zone does the system think it is?', 'Free-zone and mainland entities, designated zones and re-export all change the tax treatment. If the demo has one company, ask for two.'],
   ['What does a change request cost after go-live?', 'The licence is rarely what hurts. Ask for the rate card for the pricing rule you know they will have to build.'],
   ['Who, by name, does the work &mdash; and where is my data?', 'Two-hundred-person vendors rank here. Ask which three people are yours, where the database lives, and whether you can take it with you.'],
