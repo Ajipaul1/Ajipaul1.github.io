@@ -7,7 +7,7 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..').split(path.sep).join('/');
 const args = process.argv.slice(2), SHOW = args.includes('--show'), ALL = args.includes('--all');
-const SKIP = ['node_modules', 'archive', 'scripts', 'tools', 'ai_context', 'assets', 'api', 'demo'];
+const SKIP = ['node_modules', 'archive', 'scripts', 'tools', 'ai_context', 'assets', 'api', 'tyre-erp', 'oneiro-interiors', 'app', 'kit'];
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => {
   if (e.name.startsWith('.') || SKIP.includes(e.name)) return [];
   const p = d + '/' + e.name; return e.isDirectory() ? walk(p) : (e.name.endsWith('.html') ? [p] : []);

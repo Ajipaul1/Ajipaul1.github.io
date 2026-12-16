@@ -46,6 +46,13 @@
 - [Canada](https://techauditpros.com/ca/)
 - [Australia](https://techauditpros.com/au/)
 
+## Live demos
+
+- [All live demos](https://techauditpros.com/demo/): working business software with sample data, open to everyone without an account
+- [Hotel management system](https://techauditpros.com/demo/hotel-management-software/): See which guest is in which room, register a guest in seconds, and hand over a tax invoice while the car is waiting.
+- [Quote desk for sales teams](https://techauditpros.com/demo/quotation-software/): Calls, picture quotes, manager approval and a customer link with a quote number. Send one to yourself and accept it.
+- [Tyre distributor ERP](https://techauditpros.com/demo/tyre-erp/): Sales today, tyres in stock, invoices, money to collect and money to pay, on one screen for the owner of a distribution business.
+
 ## Guides
 
 - [Blog and guides](https://techauditpros.com/blog/): more than 100 plain-English guides on ERP, websites, SEO, AEO and GEO.
