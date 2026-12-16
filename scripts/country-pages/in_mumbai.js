@@ -185,7 +185,7 @@ const ACT_LEDGER = [
 const ACT_STOCK = [
   '<section class="mum dark" id="mum-stock" aria-label="Stock truth">',
   '  <div class="container">',
-  head('03', 'The e-commerce problem', 'The storefront says 40 in stock. The godown has 6.', 'Trading, distribution and D2C brands dominate the enquiries we get from this city, and they share one failure: the shop says one thing and the warehouse says another. Everything called &ldquo;e-commerce SEO&rdquo; sits on top of that, so we fix the number first, then the pages.'),
+  head('03', 'The e-commerce problem', 'The storefront says 40 in stock. The godown has 6.', 'Trading, distribution and D2C brands dominate the enquiries we get from this city, and they share one failure: the shop says one thing and the warehouse says another. Everything called &ldquo;e-commerce SEO&rdquo; sits on top of that, so we fix the number first, then the pages. Our guide to <a href="/blog/ecommerce-website-development-mumbai/">ecommerce website development in Mumbai</a> shows how.'),
   '    <div class="mum-truth">',
   '      <figure class="mum-tphoto" style="--d:0">' + img(STOCK.jewellery, 'A shopkeeper behind a display of necklaces in a Mumbai jewellery shop', '(max-width:860px) 100vw, 33vw') + '<figcaption>The storefront</figcaption></figure>',
   '      <div class="mum-counter" aria-label="Storefront stock counting down from 40 to the true figure of 6"><div class="n"><b class="from" data-from="40" data-to="6">40</b><span>storefront says</span></div><div class="eq" aria-hidden="true"></div><div class="n"><b class="to">6</b><span>godown has</span></div><p>One number, fed from the system that knows.</p></div>',

@@ -65,7 +65,7 @@ const ACTS = [
     n: '05', kind: 'doors', tone: 'dark',
     label: 'Where the work goes',
     title: 'Six cities with their own page, because the search data says they are six markets.',
-    lede: 'Each of these was written from that city&rsquo;s own keyword cluster, not from a template. Kerala&rsquo;s page is about freelancers because that is what Kerala searches for. Lucknow&rsquo;s leads on website development because that is what Lucknow searches for. Open two side by side. In Pune, start with our guide to <a href="/blog/web-design-company-pune/">choosing a web design company</a>.',
+    lede: 'Each of these was written from that city&rsquo;s own keyword cluster, not from a template. Kerala&rsquo;s page is about freelancers because that is what Kerala searches for. Lucknow&rsquo;s leads on website development because that is what Lucknow searches for. Open two side by side. In Pune, start with our guide to <a href="/blog/web-design-company-pune/">choosing a web design company</a>. And if you are looking for a <a href="/blog/website-designer-near-me-india/">website designer near you</a>, six questions show who fits the job.',
     shots: [
       { slug: 'in-mumbai-gateway-of-india', cap: 'Mumbai', sub: 'Trading, D2C and Navi Mumbai. The storefront and the warehouse have to agree.', href: '/in/mumbai/', alt: 'The Gateway of India on the Mumbai waterfront', x: 22, y: 43 },
       { slug: 'inhub-door-kolkata-howrah-sunset', cap: 'Kolkata', sub: 'The one city that searches for a consultant as often as a company.', href: '/in/kolkata/', alt: 'Howrah Bridge over the Hooghly at sunset', x: 78, y: 45 },
