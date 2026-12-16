@@ -78,7 +78,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Which ERP system is best for us?', 'What should we ask in an ERP demo?', 'How do we compare three systems?', 'How do we leave a system later?'],
   llms: 'How to choose ERP software in the UAE by testing it: what an ERP system is, the three kinds and who each suits, an eight-step demo test with exact right answers (a two-night booking that ends at 3,318 dirhams with 158 VAT), the same test rewritten for a trader, contractor, workshop and clinic, an interactive scorecard for three systems with a knock-out rule, five reference-call questions, a checklist for leaving a system, a three-week timetable, and three sample screens for a made-up Ras Al Khaimah desert camp',
 
-  hubPic: { src: IMG + 'esu-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'esu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esu-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a desert camp owner laughing with his older housekeeper on the deck of a tent, a tablet in his hands and red dunes behind them.',
     caption: 'An AI-made picture of what a good system feels like: lighter. The test, sample screens and a short film follow.' },

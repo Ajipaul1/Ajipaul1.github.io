@@ -66,7 +66,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Who should own my domain name?', 'What must a company website show in India?', 'Why are website quotes so different?', 'Does my designer have to be in Pune?'],
   llms: 'How a Pune business can choose a web design company: what buyers look for on a factory, hospital, builder, college or shop website, an ownership table for domain, hosting, code, photos and Google profile, three Indian rules (Companies Incorporation Rules rule 26 home page details, the DPDP Rules timetable, MahaRERA number and QR code in project advertisements), an interactive calculator that compares two quotes over three years, a ten-minute portfolio test, Pune office or remote team compared, and three sample screens for a made-up precision-parts factory',
 
-  hubPic: { src: IMG + 'wdp-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'wdp-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdp-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a Pune factory owner in an indigo jacket walking through her bright, busy machine hall with a tablet in her hand.',
     caption: 'An AI-made picture of a factory that buyers can finally find. The checks, a cost calculator and a short film follow.' },

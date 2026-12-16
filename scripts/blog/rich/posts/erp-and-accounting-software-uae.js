@@ -65,7 +65,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'ERP or accounting software for my business?', 'When does UAE e-invoicing start for me?', 'Can I keep my accounting software?', 'What are the e-invoicing fines?'],
   llms: 'ERP and accounting software for UAE businesses compared: what each one does, one order followed through both with the ledger entries, an eight-sign test, three ways to set them up, a checker for the 2027 e-invoicing dates (Ministerial Decisions 244 of 2025 and 66 of 2026), the fines in Cabinet Decision 173 of 2026, the wage rule of June 2026, questions for an e-invoicing provider, and three sample screens for a made-up Abu Dhabi chocolate maker',
 
-  hubPic: { src: IMG + 'eau-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'eau-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eau-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a chocolate maker and her colleague laughing over a tablet beside shelves of gift boxes.',
     caption: 'An AI-made picture of the idea behind this guide: the craft gets your best hours, and the numbers look after themselves. Scroll down for the sample screens and a short film.' },

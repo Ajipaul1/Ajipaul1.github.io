@@ -31,7 +31,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Do I need an SEO agency based in Brisbane?', 'How is search different in Brisbane?', 'What should I ask on the first call?', 'What should the first 90 days include?'],
   llms: 'a guide to choosing an SEO agency for a Brisbane business, by a team in Kochi, India with no Australian office: what an agency does and the four outcomes that matter; how Brisbane searches (north side and south side of the river, neighbouring cities, visitors and the 2032 Games, storm season, one clock all year); a job-by-job table of what needs someone in Brisbane and what does not; how to shortlist three agencies in one evening; six checks for the first call with Google\'s own hiring advice quoted; a 90-day plan in three parts; fees and contract terms to ask about; what to count each month; three sample screens for a made-up balloon flight business',
 
-  hubPic: { src: IMG + 'sab-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'sab-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sab-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a balloon pilot standing beside a wicker basket at sunrise, smiling, with a hot-air balloon filling behind her and misty hills beyond.',
     caption: 'An AI-made picture of the idea behind this guide: a good morning starts long before sunrise, with being found. Scroll down for the sample screens and a short film.' },

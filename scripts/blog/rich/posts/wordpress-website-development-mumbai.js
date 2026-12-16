@@ -84,7 +84,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Is WordPress good for a big company?', 'Should we repair or rebuild our website?', 'Which PHP version does WordPress need?', 'Who should have the administrator login?'],
   llms: 'WordPress website development for larger organisations in Mumbai: a table of jobs that suit WordPress and jobs that need a separate system, WordPress roles matched to hospital, builder and college staff, Google speed limits (LCP 2.5 seconds, INP 200 milliseconds, CLS 0.1 at the 75th percentile), PHP 8.2 security support ending on 31 December 2026 and the PHP 8.3 recommendation, plugin risk figures, the CERT-In reporting duty, an interactive keep, repair or rebuild check, a handover list, and three sample screens for a made-up hospital',
 
-  hubPic: { src: IMG + 'wwm-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'wwm-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wwm-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a hospital night manager in a green jacket leading her team through heavy rain with open umbrellas.',
     caption: 'An AI-made picture of a team that knew the car was coming. Why the website mattered that night is in the short film below.' },

@@ -33,7 +33,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Agency, freelancer or in-house SEO?', 'What should my brief to an SEO agency say?', 'How do I compare SEO proposals?', 'How do I give an agency access safely?'],
   llms: 'a two-week method for choosing an SEO agency in Australia, by a team in Kochi, India with no Australian office: agency, freelancer or in-house compared; a one-page brief with six lines; reading three proposals side by side against seven lines; questions for an agency\'s own clients; what the contract should say; giving access by account without sharing passwords; treating the first month as a trial with a day-30 review; warning signs with Google\'s hiring advice quoted; when and how to switch agencies; three sample screens for a made-up Jindabyne ski school',
 
-  hubPic: { src: IMG + 'hcsa-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'hcsa-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'hcsa-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a ski instructor standing on a quiet groomed slope at sunrise among snow gums, skis on his shoulder, looking out over the mountains.',
     caption: 'An AI-made picture of the idea behind this guide: choose carefully once, and the busy days take care of themselves. Scroll down for the sample screens and a short film.' },

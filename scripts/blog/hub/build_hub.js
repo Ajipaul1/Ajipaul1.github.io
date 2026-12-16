@@ -14,7 +14,7 @@ const HUB = REPO + '/blog/index.html';
 const POSTS = REPO + '/scripts/blog/rich/posts';
 const ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
 const WA = 'https://wa.me/916282520339';
-const V = '1';
+const V = '2';
 const START = '<!-- hubx:start -->', END = '<!-- hubx:end -->';
 const PAGE = 12, FEATURED = 3;
 const SOCIAL = require('../rich/social.js');
@@ -68,6 +68,9 @@ function build() {
   const seen = new Set();
   for (const c of cards) { if (seen.has(c.href)) throw new Error('hub: card twice: ' + c.href); seen.add(c.href); }
   cards.sort((x, y) => (x.date < y.date ? 1 : x.date > y.date ? -1 : x.i - y.i));   // newest first, same-day order kept
+  // covers waiting for a new premium picture are never in the big block (owner's word 16-12-2026); empty this list when the new covers are in
+  const HOLD = ['/blog/website-development-company-india/', '/blog/web-design-services-india/'];
+  { const held = HOLD.map(u => cards.findIndex(c => c.href === u)).filter(i => i >= 0 && i < FEATURED + HOLD.length).sort((x, y) => y - x).map(i => cards.splice(i, 1)[0]); cards.splice(FEATURED, 0, ...held.reverse()); }
   const n = cards.length;
   const count = {}; for (const c of cards) count[c.cat] = (count[c.cat] || 0) + 1;
   for (const k of Object.keys(count)) if (!TOPICS.some(t => t[0] === k)) throw new Error('hub: unknown topic "' + k + '"');

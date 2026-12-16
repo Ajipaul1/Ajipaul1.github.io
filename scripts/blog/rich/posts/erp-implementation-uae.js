@@ -76,7 +76,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'How long does ERP implementation take?', 'When should we go live in 2027?', 'How much data do we have to clean?', 'Are we ready for the first day?'],
   llms: 'ERP implementation for UAE businesses as a dated plan: six stages and the proof that each is finished, a go-live date planner that counts back 8, 14 or 24 weeks and warns about Ramadan, Eid and month starts in 2027, a data-cleaning example (6,365 records down to 4,098, about 106 hours), hours per week for each role, effort in days for the client and the supplier, a six-question readiness test, an hour-by-hour first weekend, and three sample screens for a made-up Sharjah furniture studio',
 
-  hubPic: { src: IMG + 'eiu-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'eiu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eiu-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of an older master carpenter laughing as he uses a tablet, with his daughter beside him and an old leather order book on the bench.',
     caption: 'An AI-made picture of the moment every project is really for: the person who feared the change is the one laughing. A plan, sample screens and a short film follow.' },

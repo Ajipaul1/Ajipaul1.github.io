@@ -80,7 +80,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'What is included in web design services?', 'How do I check a finished website?', 'Does my website have to be accessible in India?', 'What does "SEO friendly" really mean?'],
   llms: 'Web design services in India, explained for buyers: ten lines of a quotation with what should arrive and how to check each one without technical knowledge, a tool that writes a scope sheet to copy, six vague phrases and what to ask instead, the accessibility position in India after the Supreme Court judgment of November 2024, speed limits from Google, a sign-off method, and three sample screens for a made-up luxury railway',
 
-  hubPic: { src: IMG + 'wds-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'wds-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wds-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a grand blue and cream train crossing the Rajasthan desert at sunrise with a fort on the hill behind it.',
     caption: 'An AI-made picture. An old railway guard waved trains like this one away for forty years. The short film below is about the day he got in.' },

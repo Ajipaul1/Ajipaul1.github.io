@@ -133,7 +133,7 @@ page({
 <section class="wv-in wv-hub">
   <nav class="rwx-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Films</nav>
   <h1>Short films about good work, and the question behind each one</h1>
-  <p class="rwx-lede">Forty-two seconds each. A bridge, a ship, a hospital in the rain. Every film begins with a problem that a real business knows, and its page gives you the answer in plain words.</p>
+  <p class="rwx-lede">Forty-two seconds each. A ship, a wedding, a hospital in the rain. Every film begins with a problem that a real business knows, and its page gives you the answer in plain words.</p>
   <div class="wv-cards">${films.map(cardOf).join('')}</div>
   <div class="rwx-body wv-body">
     <h2 id="who">Who makes these films?</h2>

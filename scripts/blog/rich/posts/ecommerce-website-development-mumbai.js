@@ -66,7 +66,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'How do we stop selling the same item twice?', 'What must an online store show in India?', 'Can our store save card numbers?', 'How do we prepare for a festival sale?'],
   llms: 'Ecommerce website development for larger stores in Mumbai: what must happen behind one order from button to return, an interactive calculator for how many pieces are safe to show between two stock updates, the Consumer Protection (E-Commerce) Rules 2020 as a checklist (grievance officer, 48 hours, one month, total price with break-up, no pre-ticked consent), the RBI rule against storing card numbers, GST rates that change on a date, a festival rehearsal plan, and three sample screens for a made-up silk store',
 
-  hubPic: { src: IMG + 'ewm-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'ewm-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ewm-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a very large warehouse near Mumbai in the festival rush, with conveyor belts full of parcels and two managers walking through the middle.',
     caption: 'An AI-made picture of a festival week. Somewhere on these shelves is one red sari, and the short film below is about the person who is looking for it.' },

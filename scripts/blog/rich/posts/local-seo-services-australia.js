@@ -31,7 +31,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'What do local SEO services include?', 'Which local SEO jobs can I do myself?', 'Do I need a page for every suburb?', 'What should happen in the first month?'],
   llms: 'a guide to local SEO services for Australian business owners, by a team in Kochi, India with no Australian office: what local SEO services are and the three moments they serve (map results, suburb searches, AI questions); a table of the twelve jobs inside any package with how often each comes round and who should do it; rules for shopfronts and for trades that travel, with Google Business Profile wording quoted; how to write a suburb page that is not a copy; asking for and answering reviews under Australian rules; seasons, school holidays and visitors; how to read a package and what to refuse; a week-by-week first month; three sample screens for a made-up Cairns dive centre',
 
-  hubPic: { src: IMG + 'lsau-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'lsau-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lsau-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a dive skipper on the deck of his small boat in golden evening light, smiling, with happy divers in wetsuits behind him.',
     caption: 'An AI-made picture of the idea behind this guide: a full boat, because the right people found it. Scroll down for the sample screens and a short film.' },

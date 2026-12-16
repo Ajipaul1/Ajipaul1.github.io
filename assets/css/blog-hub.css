@@ -26,7 +26,7 @@
 .hubx-featured{ display:grid; gap:44px; }
 @media (min-width:960px){ .hubx-featured{ grid-template-columns:minmax(0, 1.62fr) minmax(0, 1fr); column-gap:52px; align-items:start; } }
 .hubx-featured a{ display:block; color:inherit; }
-.hubx-pic{ border-radius:18px; overflow:hidden; background:var(--paper-alt); aspect-ratio:16 / 9; }
+.hubx-pic{ border-radius:18px; overflow:hidden; background:var(--paper-alt); aspect-ratio:1200 / 630; }
 .hubx-pic img{ display:block; width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
 .hubx-featured a:hover .hubx-pic img{ transform:scale(1.035); }
 .hubx-kicker{ display:flex; align-items:center; gap:10px; font-family:var(--font-mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); margin:22px 0 12px; }
@@ -36,7 +36,7 @@
 .hubx-ex{ font-size:1.02rem; line-height:1.6; max-width:58ch; margin:0 0 16px; }
 .hubx-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; font-size:.84rem; color:var(--ink-faint); margin:0; }
 .hubx-feat-side{ display:grid; gap:38px; }
-.hubx-feat-item .hubx-pic{ border-radius:14px; aspect-ratio:1.9 / 1; }
+.hubx-feat-item .hubx-pic{ border-radius:14px; }
 .hubx-feat-item .hubx-kicker{ margin:16px 0 8px; }
 .hubx-feat-item h3{ font-family:'IBM Plex Serif', Georgia, serif; font-weight:500; font-size:1.22rem; line-height:1.3; color:var(--ink); margin:0 0 10px; transition:color .15s ease; }
 .hubx-featured a:hover h2, .hubx-featured a:hover h3{ color:var(--orange-dark); }
@@ -59,7 +59,7 @@
 @media (min-width:1000px){ .hubx-grid{ grid-template-columns:repeat(3, minmax(0, 1fr)); gap:58px 40px; } }
 .hubx-grid .post-card{ display:block; color:inherit; opacity:1; transform:none; }
 .hubx-js .hubx-grid .post-card[data-first]{ display:none; }   /* first paint: the featured three and everything past the first page */
-.hubx-grid .post-media{ border-radius:14px; overflow:hidden; background:var(--paper-alt); aspect-ratio:1.62 / 1; }
+.hubx-grid .post-media{ border-radius:14px; overflow:hidden; background:var(--paper-alt); aspect-ratio:1200 / 630; }
 .hubx-grid .post-media img{ display:block; width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.7,.2,1); }
 .hubx-grid .post-card:hover .post-media img{ transform:scale(1.04); }
 .hubx-grid .post-card-body{ padding:18px 2px 0; }

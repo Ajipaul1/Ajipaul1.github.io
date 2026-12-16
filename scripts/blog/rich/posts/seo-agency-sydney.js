@@ -30,7 +30,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Why is SEO in Sydney so competitive?', 'Which searches should my business target?', 'Should I target the word Sydney?', 'What should an agency\'s search plan include?'],
   llms: 'a guide to SEO in Sydney for business owners choosing an agency, by a team in Kochi, India with no Australian office: why Sydney is crowded and what that changes; how Sydney people search with region words (Northern Beaches, North Shore, Eastern Suburbs, Inner West, the Shire, the Hills, Parramatta and Western Sydney); three questions to sort winnable searches (close to you, specific, provable); a three-ring plan that starts near the business and widens; red flags in an agency search plan with Google\'s wording quoted; honest ways to become better known; counting enquiries by search group; three sample screens for a made-up Manly sailing school',
 
-  hubPic: { src: IMG + 'sas-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'sas-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sas-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a sailing instructor at the helm of a small white yacht, smiling into the wind, with blue water, sea spray and sandstone headlands behind.',
     caption: 'An AI-made picture of the idea behind this guide: you do not need the whole ocean, only the right stretch of water. Scroll down for the sample screens and a short film.' },

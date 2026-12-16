@@ -203,8 +203,6 @@
 ## Films
 
 - [All films](https://techauditpros.com/videos/): short films, each with one question and a direct answer
-- [What should a construction company website show?](https://techauditpros.com/videos/construction-company-website/): A construction company website should open three doors: one for clients who need something built, one for people who want work, and one for neighbours of the site.
-- [How do you make a website that older people can use?](https://techauditpros.com/videos/website-for-older-people/): Use letters of at least 18 pixels, dark text on a light background, and buttons as wide as a thumb.
 - [What should a shipping company website answer first?](https://techauditpros.com/videos/shipping-company-website/): The first answer is always: where is it now? Put one box at the top that takes a container, booking or ship name and replies with the last known place, the next port and the expected day.
 - [How do you stop an online store from selling the same item twice?](https://techauditpros.com/videos/online-store-stock/): Keep one stock count for the website, the shop and every marketplace, and reduce it at the moment of payment, not at packing.
 - [How can a hospital put an urgent notice on its website quickly?](https://techauditpros.com/videos/hospital-website-emergency-notice/): Prepare the notice before the emergency.
@@ -213,3 +211,5 @@
 - [How do you bring new software into a family business?](https://techauditpros.com/videos/family-business-software/): Start with one person, one task and one order, and leave the old book on the table.
 - [How do you stop double bookings at a camp or small resort?](https://techauditpros.com/videos/camp-booking-system/): Use one board with every tent on one side and every night along the top, and let all bookings land there: phone, website and travel sites.
 - [How does a small brand stop sending the wrong order?](https://techauditpros.com/videos/stop-wrong-orders/): Read the order and the label aloud before the box is closed, and scan or tick every item at packing.
+- [What should a construction company website show?](https://techauditpros.com/videos/construction-company-website/): A construction company website should open three doors: one for clients who need something built, one for people who want work, and one for neighbours of the site.
+- [How do you make a website that older people can use?](https://techauditpros.com/videos/website-for-older-people/): Use letters of at least 18 pixels, dark text on a light background, and buttons as wide as a thumb.

@@ -63,7 +63,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'What is automotive ERP software?', 'What must a UAE repair invoice show?', 'How is VAT worked out on a used car?', 'Garage app or ERP?'],
   llms: 'Buyer\'s guide to automotive ERP software for UAE workshops, parts traders and used-car dealers: four kinds of system compared, one job card worked through with cost and profit, the repair rules and fines in Cabinet Decision 66 of 2023 (consent before repair, parts marked new, used or renovated, 15-day minimum guarantee), a used-car VAT margin scheme calculator from the FTA guide VATGPM1 of January 2026, a 30-minute demo test, a way to compare costs over three years, and three sample screens for a made-up Dubai workshop',
 
-  hubPic: { src: IMG + 'aeu-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'aeu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'aeu-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a classic-car restorer and a technician laughing over a tablet on the bare metal bonnet of a convertible.',
     caption: 'An AI-made picture of the idea behind this guide: hands on the car, and nothing forgotten. The sample screens and a short film are further down.' },

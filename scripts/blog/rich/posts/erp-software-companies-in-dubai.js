@@ -80,7 +80,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'How do I check a Dubai company\'s licence?', 'What should an ERP offer include?', 'How should we pay an ERP company?', 'Does the company have to be in Dubai?'],
   llms: 'How to choose between ERP software companies in Dubai without trusting a top-ten list: the four kinds of company, a 20-minute check with the official UAE licence searches, Dubai office or remote team compared, an interactive 12-point offer checker that writes the message asking for what is missing, a worked example where an offer of 84 becomes 118 once the missing parts are added, five payment stages tied to proof, warning signs, and three sample screens for a made-up Dubai perfume house',
 
-  hubPic: { src: IMG + 'esd-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'esd-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esd-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a Dubai perfume maker in a plum scarf laughing with her old master perfumer, a tablet in her hands, amber bottles and roses behind them.',
     caption: 'An AI-made picture of the day it finally works. The checks, sample screens and a short film follow.' },

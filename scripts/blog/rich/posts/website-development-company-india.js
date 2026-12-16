@@ -76,7 +76,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'What should be in a website tender?', 'How do we score three companies?', 'What does the data law ask of our web company?', 'How do we change websites without losing Google?'],
   llms: 'How a larger business chooses a website development company in India: the four departments that must agree, a two-page brief, a scoring tool for three companies that warns when a good total hides a weak point, security audits and CERT-In empanelled auditors, the contract clause and one-year logs in rule 6 of the DPDP Rules 2025, moving to a new website without losing Google, questions for a reference call, and three sample screens for a made-up bridge builder',
 
-  hubPic: { src: IMG + 'wdc-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'wdc-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdc-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a huge cable bridge being built over a wide green river in India at dawn, with cranes, barges and hundreds of workers.',
     caption: 'An AI-made picture. The engineer who leads this site grew up on the far side of the river. The short film below is about the morning the bridge opens.' },

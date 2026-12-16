@@ -4,7 +4,7 @@ const films = require('./films.js');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const [a, ...rest] = films;
 const PLAY = '<i class="flm__play" aria-hidden="true"></i>';
-const BIG = '/assets/images/videos/home-the-other-side.webp'; // make a new 1400 px picture when the first film changes
+const BIG = '/assets/images/videos/home-near.webp'; // make a new 1400 px picture when the first film changes
 const html = `<!-- films:start -->
 <section class="s8 flm" id="films" aria-labelledby="flm-h">
   <div class="w8">

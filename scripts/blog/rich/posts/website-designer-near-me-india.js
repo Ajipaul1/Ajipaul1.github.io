@@ -73,7 +73,7 @@ module.exports = {
   prompts: ['Search this guide and our blog', 'Should I hire a freelancer or a company?', 'Who owns my website design in India?', 'My website designer is not replying. What now?', 'How do I test a website designer?'],
   llms: 'Website designer near me, for owners and managers in India: what the map results are based on, a six-question tool that suggests a freelancer, a company in your city or a remote team, what the Copyright Act 1957 assumes when a design agreement is silent (the author owns it, five years, India only), a plan for the day a designer stops replying, a two-week trial job, what truly has to be nearby, and three sample screens for a made-up shipping company',
 
-  hubPic: { src: IMG + 'wdn-hub.webp', w: 1400, h: 788 },
+  hubPic: { src: IMG + 'wdn-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdn-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'AI-made picture of a very large container ship passing an Indian lighthouse at dusk, with a small girl on the rocks holding up a lamp.',
     caption: 'An AI-made picture. The captain on that ship is her father. The short film below is about the one evening he was near.' },

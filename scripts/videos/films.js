@@ -2,7 +2,7 @@
 // The watch pages under /videos/. One entry per film; the first entry is shown first on /videos/.
 // Every film gets its OWN question, answer, story and list (owner's rules of 9 and 16 Dec 2026). Nothing is copied from the blog post.
 // marks: [second, label, what happens]. The story films share one edit, so the seconds are the same in all of them.
-module.exports = [
+const FILMS = [
 {
   slug: 'construction-company-website', blog: 'website-development-company-india', film: 'film17', cover: 'wide-span', name: 'The other side',
   title: 'Construction Company Website: What to Show (Film)', desc: 'Watch The other side, a 42-second film about a bridge and the girl who built it, then see what a construction company website should show.',
@@ -144,3 +144,6 @@ module.exports = [
   faq: [['How many wrong orders are normal?', 'We do not know a fair number for every trade. Count your own for one month, halve it, and then halve it again.'], ['Does a small brand need barcode scanners?', 'Not on the first day. Reading aloud and ticking works well for a few dozen orders. Scanners help when several people pack at once.'], ['Is Demo Noor House of Perfume a real brand?', 'No. The perfume house, the family and the sample numbers were made up for this film.']],
 },
 ];
+// Owner's word 16-12-2026: lead with the premium side of business. These two wait for a remake, so they come last.
+const LAST = ['website-for-older-people', 'construction-company-website'];
+module.exports = [...FILMS.filter(f => !LAST.includes(f.slug)), ...FILMS.filter(f => LAST.includes(f.slug))];
