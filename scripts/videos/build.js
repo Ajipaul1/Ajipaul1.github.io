@@ -19,7 +19,8 @@ const read = f => fs.readFileSync(f, 'utf8');
 const write = (f, s, crlf) => { fs.mkdirSync(path.dirname(f), { recursive: true }); s = s.replace(/\r\n/g, '\n'); fs.writeFileSync(f, crlf ? s.replace(/\n/g, '\r\n') : s); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const longDate = iso => new Date(iso.slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-const clock = s => '0:' + String(s).padStart(2, '0');
+const clock = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+const seconds = d => { const m = /^PT(?:(\d+)M)?(?:(\d+)S)?$/.exec(d || ''); if (!m) throw new Error('bad film duration ' + d); return (+m[1] || 0) * 60 + (+m[2] || 0); };
 const ld = o => '<script type="application/ld+json">\n' + JSON.stringify(o, null, 2) + '\n</script>';
 
 function guard(name, text) {
@@ -66,30 +67,31 @@ const crumbs = items => ({ '@context': 'https://schema.org', '@type': 'Breadcrum
 const films = FILMS.map(f => {
   const post = require('../blog/rich/posts/' + f.blog + '.js'), cfg = JSON.parse(read(KIT + f.film + '/film.json'));
   const img = '/assets/images/videos/' + f.slug;
-  return { ...f, url: '/videos/' + f.slug + '/', src: post.video.src, date: post.video.uploadDate, guide: { url: post.url, title: post.h1 }, words: cfg.lines, biz: cfg.biz, img,
+  return { ...f, url: '/videos/' + f.slug + '/', src: post.video.src, date: post.video.uploadDate, sec: seconds(post.video.duration), guide: { url: post.url, title: post.h1 }, words: cfg.lines, biz: cfg.biz, img,
     size: fs.statSync(REPO + post.video.src).size };
 });
 for (const f of films) if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d[+-]\d\d:\d\d$/.test(f.date)) throw new Error(f.slug + ': bad upload date ' + f.date);
 
-const cardOf = f => `<a class="wv-card" href="${f.url}"><span class="wv-pic"><img src="${f.img}-card.webp" alt="${esc(f.name + ': scene from the film')}" width="800" height="450" loading="lazy" decoding="async" /><i aria-hidden="true"></i><small>0:42</small></span><span class="wv-k">${esc(f.topic)} · ${esc(f.place)}</span><strong>${esc(f.name)}</strong><span class="wv-q">${esc(f.q)}</span></a>`;
-const NOTE = 'The pictures in our films are AI-made, and the businesses and people in them are invented. The music is "Emotional Inspiring" by AtlasAudio, used under licence.';
+const cardOf = f => `<a class="wv-card" href="${f.url}"><span class="wv-pic"><img src="${f.img}-card.webp" alt="${esc(f.name + ': scene from the film')}" width="800" height="450" loading="lazy" decoding="async" /><i aria-hidden="true"></i><small>${clock(f.sec)}</small></span><span class="wv-k">${esc(f.topic)} · ${esc(f.place)}</span><strong>${esc(f.name)}</strong><span class="wv-q">${esc(f.q)}</span></a>`;
+const NOTE = 'The pictures in our films are AI-made, and the businesses and people in them are invented. The music in the story films is "Emotional Inspiring" by AtlasAudio, used under licence. Films with speaking people have their own AI-made voices and music.';
+const noteOf = f => f.voices ? 'The scenes, the voices and the music in this film are AI-made, and the business and the people in it are invented.' : NOTE.replace(/ The music in the story films is[\s\S]*$/, ' The music is "Emotional Inspiring" by AtlasAudio, used under licence.');
 const CTA = (t, p) => `<div class="rwx-cta"><div><p class="rwx-cta-tag">Get found. Sell more. Run smarter.</p><h3>${esc(t)}</h3><p>${esc(p)}</p></div><div class="rwx-cta-btns"><a class="rwx-btn" href="${ZOHO}" target="_blank" rel="noopener">Start a Project</a><a class="rwx-btn ghost" href="${WA}" target="_blank" rel="noopener">WhatsApp us</a></div></div>`;
 
 films.forEach((f, n) => {
   guard(f.slug, JSON.stringify(FILMS[n]));
   if (f.title.length > 60) throw new Error(f.slug + ': title too long ' + f.title.length);
   const more = [1, 2, 3].map(k => films[(n + k) % films.length]);
-  const end = i => i + 1 < f.marks.length ? f.marks[i + 1][0] : 42;
+  const end = i => i + 1 < f.marks.length ? f.marks[i + 1][0] : f.sec;
   const main = `
 <main class="rwx wv" id="top">
 <section class="wv-stage" aria-label="The film">
   <div class="wv-in">
     <nav class="rwx-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/videos/">Films</a> / ${esc(f.name)}</nav>
-    <div class="wv-screen"><video id="film" controls playsinline preload="metadata" poster="${f.img}-16x9.jpg" width="1920" height="1080" aria-label="${esc(f.name)}, a 42-second film by TechAuditPros">
+    <div class="wv-screen"><video id="film" controls playsinline preload="metadata" poster="${f.img}-16x9.jpg" width="1920" height="1080" aria-label="${esc(f.name)}, a ${f.sec}-second film by TechAuditPros">
       <source src="${f.src}" type="video/mp4" />
     </video></div>
     <h1>${esc(f.h1)}</h1>
-    <p class="wv-meta"><span>42 seconds</span><span>Music, words on screen</span><span>${esc(f.topic)}, ${esc(f.place)}</span><time datetime="${f.date.slice(0, 10)}">${longDate(f.date)}</time></p>
+    <p class="wv-meta"><span>${f.sec} seconds</span><span>${f.voices ? "Voices, music, words on screen" : "Music, words on screen"}</span><span>${esc(f.topic)}, ${esc(f.place)}</span><time datetime="${f.date.slice(0, 10)}">${longDate(f.date)}</time></p>
   </div>
 </section>
 <div class="wv-in wv-marks"><h2 id="moments">Key moments</h2><ol>${f.marks.map(([s, l, t]) => `<li><a href="?t=${s}" data-t="${s}"><b>${clock(s)}</b><strong>${esc(l)}</strong><span>${esc(t)}</span></a></li>`).join('')}</ol></div>
@@ -98,7 +100,7 @@ films.forEach((f, n) => {
   <div class="rwx-answer"><span class="tag">Short answer</span><p>${esc(f.a)}</p></div>
   <h2 id="story">The story in words</h2>
   ${f.story.map(p => `<p>${esc(p)}</p>`).join('\n  ')}
-  <blockquote class="wv-lines"><span>On the screen you read</span>${f.words.map(w => `<p>${esc(w)}</p>`).join('')}</blockquote>
+  <blockquote class="wv-lines"><span>${f.voices ? "In the film you hear" : "On the screen you read"}</span>${f.words.map(w => `<p>${esc(w)}</p>`).join('')}</blockquote>
   <h2 id="list">${esc(f.h2)}</h2>
   <ul class="wv-list">${f.list.map(([a, b]) => `<li><strong>${esc(a)}</strong>${esc(b)}</li>`).join('')}</ul>
   <figure class="rwx-fig"><img src="${f.img}-screen.webp" alt="${esc('Sample screen from the end of the film, made for ' + f.biz + ', an invented business')}" width="1200" height="675" loading="lazy" decoding="async" /><figcaption>A sample screen from the last part of the film. ${esc(f.biz)} is an invented business.</figcaption></figure>
@@ -106,17 +108,17 @@ films.forEach((f, n) => {
   ${CTA('Does this sound like your day?', 'Tell us what goes wrong today. TechAuditPros is your trusted, authoritative partner for websites, software and search, in Kochi, Kerala, India.')}
   <h2 id="questions">Questions about this film</h2>
   <div class="rwx-faq">${f.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>
-  <p class="rwx-note">${NOTE}</p>
+  <p class="rwx-note">${noteOf(f)}</p>
 </article>
 <section class="wv-in wv-more"><h2>More films</h2><div class="wv-cards">${more.map(cardOf).join('')}</div><p><a class="wv-all" href="/videos/">See all films</a></p></section>
 </main>
 `;
   page({
-    url: f.url, title: f.title, desc: f.desc, img: f.img + '-share.jpg', alt: f.name + ', a 42-second film by TechAuditPros', main, video: f.src,
+    url: f.url, title: f.title, desc: f.desc, img: f.img + '-share.jpg', alt: f.name + ', a ' + f.sec + '-second film by TechAuditPros', main, video: f.src,
     blocks: [{
       '@context': 'https://schema.org', '@type': 'VideoObject', '@id': SITE + f.url + '#video', name: f.name + ': ' + f.title.replace(/ \(Film\)$/, ''), description: f.desc + ' ' + f.a,
-      thumbnailUrl: ['16x9', '4x3', '1x1'].map(k => SITE + f.img + '-' + k + '.jpg'), uploadDate: f.date, duration: 'PT42S', contentUrl: SITE + f.src, url: SITE + f.url, mainEntityOfPage: SITE + f.url,
-      width: 1920, height: 1080, inLanguage: 'en', isFamilyFriendly: true, transcript: 'Words on the screen: ' + f.words.join(' ') + ' Get found. Sell more. Run smarter.',
+      thumbnailUrl: ['16x9', '4x3', '1x1'].map(k => SITE + f.img + '-' + k + '.jpg'), uploadDate: f.date, duration: 'PT' + f.sec + 'S', contentUrl: SITE + f.src, url: SITE + f.url, mainEntityOfPage: SITE + f.url,
+      width: 1920, height: 1080, inLanguage: 'en', isFamilyFriendly: true, transcript: (f.voices ? '' : 'Words on the screen: ') + f.words.join(' ') + ' Get found. Sell more. Run smarter.',
       publisher: { ...ORG, logo: { '@type': 'ImageObject', url: SITE + '/assets/logoonly.svg' } }, about: f.topic,
       hasPart: f.marks.map(([s, l], i) => ({ '@type': 'Clip', name: l, startOffset: s, endOffset: end(i), url: SITE + f.url + '?t=' + s })),
     }, crumbs([['Home', '/'], ['Films', '/videos/'], [f.name, f.url]]),
@@ -125,7 +127,7 @@ films.forEach((f, n) => {
 });
 
 // ---------- the list ----------
-const hubDesc = 'Ten 42-second films about businesses with a problem people know: a lost order, an unread page, a ship at night. Each film comes with a clear answer.';
+const hubDesc = 'Short films about businesses with a problem people know: a lost order, an unread page, a ship at night. Each film comes with a clear answer.';
 page({
   url: '/videos/', title: 'Short Business Films With Clear Answers | TechAuditPros', desc: hubDesc, img: films[0].img + '-share.jpg', alt: 'A scene from a TechAuditPros film',
   main: `
@@ -133,7 +135,7 @@ page({
 <section class="wv-in wv-hub">
   <nav class="rwx-crumb" aria-label="Breadcrumb"><a href="/">Home</a> / Films</nav>
   <h1>Short films about good work, and the question behind each one</h1>
-  <p class="rwx-lede">Forty-two seconds each. A ship, a wedding, a hospital in the rain. Every film begins with a problem that a real business knows, and its page gives you the answer in plain words.</p>
+  <p class="rwx-lede">About a minute each. A ship, a wedding, a hospital in the rain. Every film begins with a problem that a real business knows, and its page gives you the answer in plain words.</p>
   <div class="wv-cards">${films.map(cardOf).join('')}</div>
   <div class="rwx-body wv-body">
     <h2 id="who">Who makes these films?</h2>
@@ -153,7 +155,7 @@ page({
 // ---------- sitemaps, robots, llms.txt ----------
 const x = esc;
 write(REPO + '/video-sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + films.map(f => `  <url><loc>${SITE}${f.url}</loc>
-    <video:video><video:thumbnail_loc>${SITE}${f.img}-16x9.jpg</video:thumbnail_loc><video:title>${x(f.name + ': ' + f.title.replace(/ \(Film\)$/, ''))}</video:title><video:description>${x(f.desc)}</video:description><video:content_loc>${SITE}${f.src}</video:content_loc><video:duration>42</video:duration><video:publication_date>${f.date}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>`).join('\n') + '\n</urlset>\n');
+    <video:video><video:thumbnail_loc>${SITE}${f.img}-16x9.jpg</video:thumbnail_loc><video:title>${x(f.name + ': ' + f.title.replace(/ \(Film\)$/, ''))}</video:title><video:description>${x(f.desc)}</video:description><video:content_loc>${SITE}${f.src}</video:content_loc><video:duration>${f.sec}</video:duration><video:publication_date>${f.date}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>`).join('\n') + '\n</urlset>\n');
 let sm = read(REPO + '/sitemap.xml'); const crlf = /\r\n/.test(sm), today = process.env.DAY || new Date().toISOString().slice(0, 10);
 for (const u of ['/videos/', ...films.map(f => f.url)]) if (!sm.includes('<loc>' + SITE + u + '</loc>')) sm = sm.replace('</urlset>', '  <url><loc>' + SITE + u + '</loc><lastmod>' + today + '</lastmod></url>\n</urlset>');
 write(REPO + '/sitemap.xml', sm, crlf);

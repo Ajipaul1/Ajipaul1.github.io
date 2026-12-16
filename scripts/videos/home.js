@@ -4,7 +4,7 @@ const films = require('./films.js');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const [a, ...rest] = films;
 const PLAY = '<i class="flm__play" aria-hidden="true"></i>';
-const BIG = '/assets/images/videos/home-near.webp'; // make a new 1400 px picture when the first film changes
+const BIG = '/assets/images/videos/home-appointment.webp'; // make a new 1400 px picture when the first film changes
 const html = `<!-- films:start -->
 <section class="s8 flm" id="films" aria-labelledby="flm-h">
   <div class="w8">
@@ -12,7 +12,7 @@ const html = `<!-- films:start -->
       <div>
         <p class="eyebrow">Films</p>
         <h2 class="h8" id="flm-h">Short films about good work.</h2>
-        <p class="sub8">Forty-two seconds each. Every film starts with a problem a business knows, and its page gives the answer in plain words.</p>
+        <p class="sub8">About a minute each. Every film starts with a problem a business knows, and its page gives the answer in plain words.</p>
       </div>
       <a class="btn btn--ghost" href="/videos/">All films <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>

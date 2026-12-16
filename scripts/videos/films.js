@@ -1,8 +1,22 @@
 'use strict';
 // The watch pages under /videos/. One entry per film; the first entry is shown first on /videos/.
 // Every film gets its OWN question, answer, story and list (owner's rules of 9 and 16 Dec 2026). Nothing is copied from the blog post.
-// marks: [second, label, what happens]. The story films share one edit, so the seconds are the same in all of them.
+// marks: [second, label, what happens]. The older story films share one edit, so their seconds are the same. voices: true = a film with speaking people and its own AI-made music.
 const FILMS = [
+{
+  slug: 'financial-services-website', blog: 'web-design-company-uk', film: 'film18', cover: 'wide-appt', name: 'The appointment', voices: true,
+  title: 'Financial Services Website: What to Say First (Film)', desc: 'Watch The appointment, a 76-second film about a bank with twelve empty chairs, then learn what a financial services website should say first.',
+  h1: 'The appointment: a film about twelve empty chairs and one good question', topic: 'Private banking', place: 'London', card: 'Twelve empty chairs.|One honest answer.|A full table.',
+  q: 'What should a financial services website say first?',
+  a: 'Start with the question your best client asks on the worst evening, and answer it in plain words. Put the name of the person who handles it beside the answer. After that, show how the first meeting goes, what to bring, how you charge, and who should not choose you. Awards and history can wait until further down.',
+  story: ['Eleanor runs a private bank behind a black door in London. Everything in it is polished, and nobody sits at the table. She does not blame the market. She walks to her team and asks what families want to know before anything else.',
+    'Far away, over white cliffs, Maya and Leo shout with happiness. They have sold the aircraft company they built with their own hands, and the whole hangar throws its caps into the air. Then comes a Sunday evening with rain on the window. They know how to build a wing. They do not know who should look after the money.',
+    'Leo has met three banks and heard no answer. Maya finds one page, reads it aloud, and the papers fly. In the morning they cross Tower Bridge in an open car. Eleanor opens the door herself.'],
+  marks: [[0, 'London wakes up', 'Sunrise over the Thames, and horses running through a misty park.'], [7, 'Twelve empty chairs', 'Eleanor stands alone in her finest room and asks one question.'], [16, 'We sold it!', 'Maya and Leo fly along the cliffs, and their team cheers in the hangar.'], [24, 'Rain on a Sunday', 'A kitchen at night, closed brochures, and nobody to trust.'], [33, 'Somebody answered', 'Maya reads one page. Eleanor gets the news in the street and laughs.'], [43, 'The door opens', 'Two people arrive, and soon every chair is taken.'], [55, 'Into the sunset', 'The red aircraft turns over the sea.'], [60, 'The work behind the story', 'Sample screens: a homepage that opens with a question, and the first six months.']],
+  h2: 'Five things worried families look for',
+  list: [['A person, not a department', 'A face, a name and a direct way to reach them. People choose people.'], ['How you are paid', 'Explain it in three sentences. Silence about charges sounds like a warning.'], ['What the first hour is like', 'Who is in the room, what to bring, and that nobody has to sign anything that day.'], ['When you say no', 'Write down who you are not right for. It makes every other sentence easier to believe.'], ['Proof that can be checked', 'Your company number, your register entry and your address, written where a careful visitor looks.']],
+  faq: [['Can the website give financial advice?', 'It should explain, not advise. Use general words, say clearly that each case is different, and let your compliance officer read every page before it goes live.'], ['Do wealthy clients really choose on a website?', 'They may hear your name from a friend first. Then they look you up in private, often in the evening, and the page either keeps the good impression or spoils it.'], ['Is Demo Larkmere a real bank?', 'No. The bank, the people and the sample numbers were invented for this film, and the voices belong to nobody.']],
+},
 {
   slug: 'construction-company-website', blog: 'website-development-company-india', film: 'film17', cover: 'wide-span', name: 'The other side',
   title: 'Construction Company Website: What to Show (Film)', desc: 'Watch The other side, a 42-second film about a bridge and the girl who built it, then see what a construction company website should show.',
