@@ -19,6 +19,7 @@
 - [Live ERP demo](https://techauditpros.com/demo/tyre-erp/): a tyre distributor ERP anyone can click through.
 - [Case studies](https://techauditpros.com/results/): the shipyard ERP and client websites.
 - [About TechAuditPros](https://techauditpros.com/why-us/)
+- [Blog feed](https://techauditpros.com/feed.xml): the newest guides, with date and summary.
 - [Contact](https://techauditpros.com/contact/): email, WhatsApp, phone and the enquiry form.
 - [Editorial policy](https://techauditpros.com/editorial-policy/): how the guides are written and checked, and how AI is used.
 

@@ -1,0 +1,4 @@
+Contact: mailto:info@techauditpros.com
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://techauditpros.com/.well-known/security.txt
