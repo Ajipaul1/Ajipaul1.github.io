@@ -1,6 +1,6 @@
 // The company's official profiles, the same on every served page (idempotent). A post-pass: run it again after
 // any generator that rewrites pages.   node scripts/seo/add_profiles.js   (--check changes nothing, it only counts)
-// Owner's list of 7 Dec 2026, eleven live profiles: five social (Facebook, Instagram, LinkedIn, X, YouTube) and six
+// Owner's list of 7 Dec 2026, eleven live profiles, Trustburn added 16 Dec 2026: five social (Facebook, Instagram, LinkedIn, X, YouTube) and six
 // listings (Clutch, GoodFirms, DesignRush, AgencyList, Peerlist, Railway).
 // 1. Page data: every "sameAs" list of ours becomes the full list, in one fixed order (search engines and AI
 //    assistants read it to tie the profiles to the company).
@@ -27,6 +27,7 @@ const LISTINGS = [
   ['Clutch', 'https://clutch.co/profile/techauditpros'],
   ['GoodFirms', 'https://www.goodfirms.co/company/techauditpros-technical-seo-audits'],
   ['DesignRush', 'https://www.designrush.com/agency/profile/techauditpros'],
+  ['Trustburn', 'https://trustburn.com/reviews/techauditpros-com'],
   ['AgencyList', 'https://agencylist.com/agencies/techauditpros/'],
   ['Peerlist', 'https://peerlist.io/techauditpros'],
   ['Railway', 'https://railway.com/u/techauditpros'],
