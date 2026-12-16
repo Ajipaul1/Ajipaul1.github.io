@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://techauditpros.com/sitemap.xml
+Sitemap: https://techauditpros.com/video-sitemap.xml

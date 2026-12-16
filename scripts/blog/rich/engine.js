@@ -202,7 +202,7 @@ const blocks = [
 if (post.video) blocks.push(ld({
   '@context': 'https://schema.org', '@type': 'VideoObject', name: post.video.name, description: post.video.description,
   thumbnailUrl: [SITE + post.video.poster], uploadDate: post.video.uploadDate, duration: post.video.duration,
-  contentUrl: SITE + post.video.src, embedUrl: url,
+  contentUrl: SITE + post.video.src, ...(post.video.watch ? { url: SITE + post.video.watch } : {}), // film page under /videos/, see scripts/videos/
 }));
 
 head += [
