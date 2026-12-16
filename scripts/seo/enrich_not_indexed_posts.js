@@ -71,7 +71,7 @@ ${table(['Your office', 'Time difference with India', 'What it means in practice
 <li>Who will use it, and on which devices.</li>
 <li>Two or three existing sites you like, and what you like about each one.</li>
 <li>What "finished" means, and who on your side approves it.</li>
-<li>The date you need it by, and what depends on that date.</li>
+<li>The date you need it by, and what depends on that date. Larger companies can start from our <a href="/blog/website-development-company-india/#brief">two-page brief</a>.</li>
 </ul>
 <h2>Choose the working model that fits the job</h2>
 ${table(['Model', 'Best when', 'Watch for'], [

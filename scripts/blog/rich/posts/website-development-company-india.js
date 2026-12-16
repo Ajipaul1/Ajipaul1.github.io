@@ -221,7 +221,7 @@ ${TOOL}
     src: '/assets/videos/blog/website-development-company-india.mp4',
     poster: IMG + 'wdc-video-poster.jpg',
     duration: 'PT42S',
-    uploadDate: '2026-12-16T21:00:00+05:30',
+    uploadDate: '2026-12-16T11:45:00+05:30',
   },
 
   related: [

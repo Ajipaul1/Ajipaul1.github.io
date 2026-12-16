@@ -211,7 +211,7 @@ ${TOOL}
     src: '/assets/videos/blog/web-design-services-india.mp4',
     poster: IMG + 'wds-video-poster.jpg',
     duration: 'PT42S',
-    uploadDate: '2026-12-16T19:00:00+05:30',
+    uploadDate: '2026-12-16T11:40:00+05:30',
   },
 
   related: [

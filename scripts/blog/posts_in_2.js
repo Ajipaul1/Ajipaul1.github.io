@@ -64,7 +64,7 @@ module.exports = [
 <li>What is included after launch, for how long, and what an hour costs afterwards.</li>
 <li>A staging URL you can open during the build.</li>
 </ul>
-<div class="article-callout">The staging URL is the tell. A developer who will show you the site as it is built has nothing to hide about how it is built. Have two quotes already? <a href="/blog/web-design-company-pune/#three-year-cost">Compare them over three years</a>.</div>`,
+<div class="article-callout">The staging URL is the tell. A developer who will show you the site as it is built has nothing to hide about how it is built. Have two quotes already? <a href="/blog/web-design-company-pune/#three-year-cost">Compare them over three years</a>. No list to send yet? <a href="/blog/web-design-services-india/#your-sheet">Make one in two minutes</a>.</div>`,
       figure: F('inb-laptop-black-blue', 'A black and blue laptop', 'Eight things stated, and two quotes become comparable. Without them, you are comparing confidence.') },
   ],
   faqs: [
