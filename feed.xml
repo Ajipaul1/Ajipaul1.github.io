@@ -6,8 +6,18 @@
 <atom:link href="https://techauditpros.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Guides from TechAuditPros on ERP software, website design, SEO, AEO and GEO. Get found. Sell more. Run smarter.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
 <image><url>https://techauditpros.com/assets/icons/icon-192.png</url><title>TechAuditPros blog</title><link>https://techauditpros.com/blog/</link></image>
+<item>
+<title>Web design services in the UK: which one do you need first?</title>
+<link>https://techauditpros.com/blog/web-design-services-uk/</link>
+<guid isPermaLink="true">https://techauditpros.com/blog/web-design-services-uk/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+<dc:creator>TechAuditPros</dc:creator>
+<category>United Kingdom</category>
+<description>Web design services in the UK, sorted by the problem they solve: which one to buy first, what you can do yourself, and a sample hotel website.</description>
+<enclosure url="https://techauditpros.com/assets/images/blog/web-design-services-uk/share-1200x630.jpg" length="312173" type="image/jpeg"/>
+</item>
 <item>
 <title>How to choose a website development company in India: a guide for larger businesses</title>
 <link>https://techauditpros.com/blog/website-development-company-india/</link>
@@ -495,16 +505,6 @@
 <category>India</category>
 <description>Why SEO prices in India differ so much for the same word: what packages contain, what moves the price and how to compare quotes.</description>
 <enclosure url="https://techauditpros.com/assets/images/library/inb-rupee-notes-closeup.jpg" length="721165" type="image/jpeg"/>
-</item>
-<item>
-<title>Manufacturing ERP in India: MRP, GST, E-Invoicing and E-Way Bills in One System</title>
-<link>https://techauditpros.com/blog/manufacturing-erp-india-mrp-gst-einvoicing-eway-bills.html</link>
-<guid isPermaLink="true">https://techauditpros.com/blog/manufacturing-erp-india-mrp-gst-einvoicing-eway-bills.html</guid>
-<pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
-<dc:creator>TechAuditPros</dc:creator>
-<category>India</category>
-<description>What a manufacturing ERP in India must do: bills of materials, MRP, job work, GST, e-invoicing and e-way bills in one flow.</description>
-<enclosure url="https://techauditpros.com/assets/images/library/inb-factory-behind-field.jpg" length="478706" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
