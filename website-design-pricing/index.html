@@ -294,8 +294,9 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
   var c=/Kolkata|Calcutta/.test(tz)?'in':/Dubai|Muscat/.test(tz)?'ae':/London|Belfast/.test(tz)?'uk':/Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Montreal|Moncton|Whitehorse/.test(tz)?'ca':/^America\//.test(tz)?'us':/^Australia\//.test(tz)?'au':'in';
   function show(k){ document.querySelectorAll('.ptabs button').forEach(function(b){ b.setAttribute('aria-selected', b.dataset.c===k?'true':'false'); });
     document.querySelectorAll('.pc').forEach(function(p){ p.hidden = p.id!=='pc-'+k; });
-    document.querySelectorAll('.pimg img').forEach(function(i){ i.hidden = i.dataset.c!==k; }); }
-  document.querySelectorAll('.ptabs button').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.c); }); });
+    document.querySelectorAll('.pimg img').forEach(function(i){ i.hidden = i.dataset.c!==k; if(!i.hidden) i.loading='eager'; }); }
+  document.querySelectorAll('.ptabs button').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.c); });
+    ['pointerenter','focus'].forEach(function(ev){ b.addEventListener(ev, function(){ var i=document.querySelector('.pimg img[data-c="'+b.dataset.c+'"]'); if(i) i.loading='eager'; }); }); });
   show(c);
 })();
 </script>
