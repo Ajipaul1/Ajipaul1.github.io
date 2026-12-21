@@ -29,7 +29,7 @@
 
 var w=window.innerWidth,d=window.devicePixelRatio||1,l=document.createElement('link');l.rel='preload';l.as='image';l.fetchPriority='high';
 l.href='/assets/images/home9/hf-people.webp';l.imageSrcset='/assets/images/home9/hf-people-m.webp 960w, /assets/images/home9/hf-people.webp 1920w';l.imageSizes='100vw';document.head.appendChild(l);})();</script>
-<link rel="stylesheet" href="/assets/css/p/bdfdfae85b.css"/>
+<link rel="stylesheet" href="/assets/css/p/28f7960c14.css"/>
 <style>
 /* ---------- main service pages ---------- */
 .svc{ position:relative; background:radial-gradient(55% 90% at 88% 0%,rgba(46,92,158,.38),transparent 70%),radial-gradient(50% 70% at 0% 100%,rgba(240,103,43,.16),transparent 70%),linear-gradient(180deg,#0A1B2A,#07141F); }
@@ -102,6 +102,11 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
 .pol li{ counter-increment:p; position:relative; padding:1.2rem 0 1.2rem 3.4rem; border-top:1px solid rgba(7,20,31,.08); font:300 1.1rem/1.6 'Outfit',sans-serif; color:#0B1722; }
 .pol li::before{ content:counter(p); position:absolute; left:0; top:1.05rem; width:2.2rem; height:2.2rem; border-radius:50%; background:#FFF1EA; color:#C24E17; font:600 1rem/2.2rem 'Outfit',sans-serif; text-align:center; }
 .nlw{ max-width:44rem; }
+.nlcard{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:2rem; align-items:center; margin-top:2.4rem; padding:1.4rem; border-radius:1.3rem; background:#fff; box-shadow:0 24px 60px rgba(10,27,42,.10); text-decoration:none; color:#0B1722; }
+.nlcard img{ width:100%; height:auto; border-radius:1rem; display:block; }
+.nlcard h3{ font:600 1.6rem/1.25 'Outfit',sans-serif; margin:.4rem 0 .6rem; color:#0B1722; }
+.nlcard p{ font:300 1.05rem/1.55 'Outfit',sans-serif; color:#33475B; margin:0 0 1.1rem; }
+@media (max-width:760px){ .nlcard{ grid-template-columns:1fr; } }
 .road.road--4{ grid-template-columns:repeat(2,minmax(0,1fr)); }
 @media (max-width:860px){ .road.road--4{ grid-template-columns:1fr; } }
 @media (max-width:860px){ .cph__g,.loc{ grid-template-columns:1fr; } .cph__img{ max-width:22rem; } .mkt th,.mkt td{ padding:.8rem .9rem; font-size:.95rem; } }
@@ -157,6 +162,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
       <a href="/results/">Case Studies</a>
       <a href="/why-us/">About</a>
       <a href="/blog/">Insights</a>
+      <a href="/newsletter/">Newsletter</a>
       <a href="#enquiry">Contact</a>
     </nav>
     <div class="nav__side">
@@ -167,7 +173,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
     <details class="mnav">
       <summary>Menu</summary>
       <div class="mnav__panel">
-        <a href="/">Home</a><a href="/website-design/">Website Development</a><a href="/seo-aeo-geo/">SEO, AEO &amp; GEO</a><a href="/erp-software/">Custom ERP</a><a href="/website-design-pricing/">Pricing</a><a href="/demo/">Live Demos</a><a href="/results/">Case Studies</a><a href="/why-us/">About</a><a href="/blog/">Insights</a><a href="#enquiry">Contact</a>
+        <a href="/">Home</a><a href="/website-design/">Website Development</a><a href="/seo-aeo-geo/">SEO, AEO &amp; GEO</a><a href="/erp-software/">Custom ERP</a><a href="/website-design-pricing/">Pricing</a><a href="/demo/">Live Demos</a><a href="/results/">Case Studies</a><a href="/why-us/">About</a><a href="/blog/">Insights</a><a href="/newsletter/">Newsletter</a><a href="#enquiry">Contact</a>
         <a class="btn btn--pri btn--sm" href="#enquiry">Start a Project</a>
       </div>
     </details>
@@ -177,7 +183,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
   <p class="eyebrow">The TechAuditPros newsletter</p>
   <h1 id="svc-h">One useful SEO email a month. <b>First access to trial places.</b></h1>
   <p class="svc__answer">The TechAuditPros newsletter is one email a month for business owners in the USA, UK, Canada, UAE and Australia: one SEO task you can do in 30 minutes, one change in Google or AI search explained simply, and the new month's free trial places before anyone else hears about them.</p>
-  <div class="cta"><a class="btn btn--pri" href="#join">Join the Newsletter <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  <div class="cta"><a class="btn btn--pri" href="#join">Join the Newsletter <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost" href="/newsletter/issue-1-seo-free-trial/">Read Issue 1</a></div>
 </div></div></section>
 </div>
 <main id="main">
@@ -188,7 +194,8 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
     <div class="road__c rv"><b>2</b><small>What changed</small><h3>Google and AI search, explained</h3><p>One change in Google, ChatGPT or other AI answers, in plain words.</p></div>
     <div class="road__c rv"><b>3</b><small>First access</small><h3>New trial places</h3><p>The month's 10 free trial places, before we announce them anywhere else.</p></div>
   </div>
-  <p class="road__note">Results stories from finished trials are added when business owners give permission. The first issue goes out in January 2027.</p>
+  <p class="road__note">Results stories from finished trials are added when business owners give permission.</p>
+  <a class="nlcard rv" href="/newsletter/issue-1-seo-free-trial/"><img src="/assets/images/seo-trial/trial-hero.webp" width="1536" height="1024" loading="lazy" alt="AI-made picture: customers walk towards a shop at sunrise"><div><p class="eyebrow">Latest issue &middot; No. 1 &middot; December 2026</p><h3>Try our SEO for 2 weeks, free. Real work, not a report.</h3><p>Our new trial, what SEO costs in five countries, and a 30-minute Google profile task for the holidays.</p><span class="btn btn--pri">Read Issue 1 <svg class="arr" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a>
 </div></section>
 <section class="s8 tap" id="join" aria-labelledby="join-h"><div class="w8"><div class="loc">
   <div class="rv"><p class="eyebrow">Join</p><h2 class="h8" id="join-h">Join the newsletter.</h2><p>One email a month. We never share or sell your email address, and you can unsubscribe from any email.</p></div>
@@ -224,7 +231,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
   <div class="w8">
     <span>&copy; 2026 TechAuditPros</span>
     <a href="mailto:info@techauditpros.com">info@techauditpros.com</a>
-    <nav aria-label="Footer"><a href="/erp-software/">Custom ERP</a><a href="/website-design/">Website Development</a><a href="/seo-aeo-geo/">SEO, AEO &amp; GEO</a><a href="/results/">Case Studies</a><a href="/why-us/">About</a><a href="/blog/">Insights</a><a href="/videos/">Films</a><a href="/demo/">Live demos</a></nav>
+    <nav aria-label="Footer"><a href="/erp-software/">Custom ERP</a><a href="/website-design/">Website Development</a><a href="/seo-aeo-geo/">SEO, AEO &amp; GEO</a><a href="/results/">Case Studies</a><a href="/why-us/">About</a><a href="/blog/">Insights</a><a href="/newsletter/">Newsletter</a><a href="/videos/">Films</a><a href="/demo/">Live demos</a></nav>
   </div>
   <nav class="w8 tap-legal" aria-label="Company"><a href="/contact/">Contact</a><a href="/why-us/#about">About us</a><a href="/editorial-policy/">How we write</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav>
 </footer>

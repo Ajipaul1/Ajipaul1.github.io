@@ -339,7 +339,7 @@ html:has(.pop[open]){ overflow:hidden; }
 .work p b{ font-weight:500; color:var(--acc-2); }
 @media (hover:hover){ .work:hover .frame{ transform:translateY(-6px); box-shadow:0 2.4rem 3.6rem -1.6rem rgba(20,50,90,.6),0 0 0 1px rgba(11,23,34,.1); } }
 
-.posters{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; }
+.posters{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem; }
 .post{ position:relative; display:flex; flex-direction:column; min-height:34rem; padding:1.6rem 1.5rem 1.5rem; border-radius:1.2rem; overflow:hidden; isolation:isolate; color:#fff; box-shadow:0 2rem 3.5rem -2rem rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.3); transition:transform .5s cubic-bezier(.16,1,.3,1); }
 .post--a{ background:linear-gradient(160deg,#FF7B42 0%,#D9531E 72%); }
 .post--b{ background:linear-gradient(160deg,#2F6FFF 0%,#1238B0 72%); }
@@ -758,5 +758,6 @@ html:has(.pop[open]){ overflow:hidden; }
 }
 
 /* tap-nav-fit: room for the Pricing menu on laptop screens */
-@media (min-width:1101px) and (max-width:1680px){ .nav{ padding:0 2rem 0 2.4rem; } .links{ gap:1.15rem; } .nav__side{ gap:1rem; padding-left:1rem; } }
+@media (min-width:1101px) and (max-width:1800px){ .nav{ padding:0 2rem 0 2.4rem; } .links{ gap:1.15rem; } .nav__side{ gap:1rem; padding-left:1rem; } }
+@media (min-width:1320px) and (max-width:1640px){ .links{ gap:.7rem; } .links > a,.links > .dd > button{ font-size:.94rem; } .nav__side{ gap:.7rem; padding-left:.7rem; } }
 @media (min-width:1101px) and (max-width:1319px){ .links,.nav__side > .dd,.nav__side > .btn{ display:none; } .nav{ padding:0 2rem; } .mnav{ display:block; position:relative; margin-left:auto; } .mnav summary{ display:inline-flex; align-items:center; height:2.85rem; padding:0 1.15rem; border-radius:.7rem; border:1px solid rgba(255,255,255,.3); background:color-mix(in srgb,var(--bg) 55%,transparent); font:500 1rem/1 'Outfit',sans-serif; list-style:none; cursor:pointer; } .mnav summary::-webkit-details-marker{ display:none; } .mnav__panel{ position:absolute; right:0; top:calc(100% + .6rem); z-index:10; display:grid; min-width:16rem; padding:.6rem; border-radius:1rem; border:1px solid var(--line); background:var(--menu); box-shadow:0 1.8rem 3.4rem rgba(0,0,0,.55); white-space:normal; } .mnav__panel a{ padding:.75rem .9rem; border-radius:.6rem; font-size:1.05rem; } .mnav__panel a.btn{ margin-top:.5rem; } }
