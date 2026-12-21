@@ -12,7 +12,7 @@ const SITE = 'https://techauditpros.com';
 const FILMS = require('./films.js');
 const V = '1';
 const WA = 'https://wa.me/916282520339';
-const ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
+const ZOHO = '/contact/#enquiry';
 const KIT = 'D:/Projects/_tools/tap-blog-kit/films-done/';
 
 const read = f => fs.readFileSync(f, 'utf8');

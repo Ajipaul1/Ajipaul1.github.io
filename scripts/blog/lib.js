@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('fs'); const path = require('path');
 const REPO = path.resolve(__dirname, '..', '..').split(String.fromCharCode(92)).join('/');
-const FORM = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
+const FORM = '/contact/#enquiry';
 function read(rel) { return fs.readFileSync(path.join(REPO, rel), 'utf8'); }
 function write(rel, s) {
   const p = path.join(REPO, rel); fs.mkdirSync(path.dirname(p), { recursive: true });

@@ -1,0 +1,123 @@
+/* TechAuditPros enquiry pop-up: one premium form on every page (21 Dec 2026).
+   Loaded by /assets/js/tap-enquiry.js. Sizes are in px on purpose: old and new pages use different root sizes. */
+dialog#enquiry.tq,dialog#enquiry.tq *,dialog#enquiry.tq *::before,dialog#enquiry.tq *::after{ box-sizing:border-box; margin:0; padding:0; border:0; font:inherit; color:inherit; background:none; text-transform:none; letter-spacing:normal; text-decoration:none; text-shadow:none; box-shadow:none; min-width:0; max-width:none; float:none; outline:0; transform:none; }
+dialog#enquiry.tq{ position:fixed; inset:0; margin:auto; width:min(1080px,calc(100vw - 32px)); height:fit-content; max-height:min(760px,calc(100dvh - 32px)); border-radius:28px; background:#fff; color:#0B1722; overflow:hidden; font:400 16px/1.5 'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif; text-align:left; -webkit-font-smoothing:antialiased; box-shadow:0 40px 120px rgba(11,23,34,.38),0 0 0 1px rgba(11,23,34,.06); z-index:2147483000; }
+dialog#enquiry.tq:not([open]){ display:none; }
+dialog#enquiry.tq[open]{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1fr); animation:tq-in .38s cubic-bezier(.16,1,.3,1); }
+dialog#enquiry.tq::backdrop{ background:rgba(11,23,34,.62); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+dialog#enquiry.tq [hidden]{ display:none !important; }
+@keyframes tq-in{ from{ opacity:0; transform:translateY(14px) scale(.985); } to{ opacity:1; transform:none; } }
+
+/* left side: film and the free trials */
+dialog#enquiry.tq .tq__side{ display:flex; flex-direction:column; background:radial-gradient(120% 70% at 0% 100%,#FBE9DD 0%,rgba(251,233,221,0) 60%),#FAF6F1; border-right:1px solid #EFE8DF; overflow:hidden; }
+dialog#enquiry.tq .tq__film{ position:relative; aspect-ratio:1920/860; background:#0B1722; flex:none; }
+dialog#enquiry.tq .tq__film video{ display:block; width:100%; height:100%; object-fit:cover; }
+dialog#enquiry.tq .tq__film span{ position:absolute; top:12px; right:12px; padding:3px 9px; border-radius:99px; background:rgba(11,23,34,.62); color:#fff; font-size:11px; font-weight:500; letter-spacing:.02em; }
+dialog#enquiry.tq .tq__pitch{ padding:26px 34px 0; }
+dialog#enquiry.tq .tq__pill{ display:inline-flex; align-items:center; gap:7px; padding:6px 13px; border-radius:99px; background:#D9531E; color:#fff; font-size:11.5px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; }
+.x-xmas dialog#enquiry.tq .tq__pill{ background:linear-gradient(135deg,#D8262F,#A9141F); }
+dialog#enquiry.tq .tq__pill svg{ width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+dialog#enquiry.tq .tq__big{ margin:14px 0 18px; font:400 34px/1.08 'Outfit',sans-serif; letter-spacing:-.02em; color:#0B1722; }
+dialog#enquiry.tq .tq__big em,dialog#enquiry.tq .tq__form h2 em,dialog#enquiry.tq .tq__done h3 em{ font-family:'Instrument Serif',Georgia,serif; font-style:italic; font-weight:400; color:#D9531E; letter-spacing:-.01em; }
+dialog#enquiry.tq .tq__offer{ position:relative; display:block; padding:13px 44px 13px 16px; margin-top:10px; border-radius:14px; border:1px solid #EADFD3; background:#fff; color:#0B1722; cursor:pointer; transition:border-color .2s,box-shadow .2s,transform .2s; }
+dialog#enquiry.tq .tq__offer b{ display:block; font-size:15.5px; font-weight:600; }
+dialog#enquiry.tq .tq__offer span{ display:block; font-size:13.5px; font-weight:400; color:#5E6975; }
+dialog#enquiry.tq .tq__offer svg{ position:absolute; right:16px; top:50%; width:18px; height:18px; margin-top:-9px; fill:none; stroke:#D9531E; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .2s; }
+dialog#enquiry.tq .tq__wa{ display:inline-flex; align-items:center; gap:8px; margin-top:16px; font-size:14.5px; font-weight:500; color:#0B1722; border-bottom:1px solid #D9C9BB; padding-bottom:2px; cursor:pointer; }
+dialog#enquiry.tq .tq__wa svg{ width:17px; height:17px; fill:#1FA855; }
+dialog#enquiry.tq .tq__wa:hover{ color:#D9531E; border-color:#D9531E; }
+dialog#enquiry.tq .tq__offer:hover{ border-color:#D9531E; box-shadow:0 10px 26px rgba(217,83,30,.13); }
+dialog#enquiry.tq .tq__offer:hover svg{ transform:translateX(3px); }
+dialog#enquiry.tq .tq__clients{ margin-top:auto; padding:22px 34px 26px; }
+dialog#enquiry.tq .tq__clients span{ display:block; margin-bottom:10px; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#8A8178; }
+dialog#enquiry.tq .tq__clients div{ display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
+dialog#enquiry.tq .tq__clients img{ display:block; width:auto; height:26px; max-width:96px; object-fit:contain; filter:brightness(0); opacity:.46; }
+
+/* right side: the form */
+dialog#enquiry.tq .tq__main{ position:relative; padding:34px 40px 30px; overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#DCD4CA transparent; }
+dialog#enquiry.tq .tq__main::-webkit-scrollbar{ width:8px; }
+dialog#enquiry.tq .tq__main::-webkit-scrollbar-thumb{ background:#DCD4CA; border-radius:8px; }
+dialog#enquiry.tq .tq__x{ position:absolute; top:22px; right:24px; display:grid; place-items:center; width:40px; height:40px; border-radius:50%; border:1px solid #E7E1D9; background:#fff; color:#0B1722; cursor:pointer; transition:background .2s,border-color .2s,transform .25s; z-index:2; }
+dialog#enquiry.tq .tq__x:hover{ background:#0B1722; border-color:#0B1722; color:#fff; transform:rotate(90deg); }
+dialog#enquiry.tq .tq__x svg{ width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; }
+dialog#enquiry.tq .tq__eye{ display:flex; align-items:center; gap:10px; font-size:12px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:#D9531E; }
+dialog#enquiry.tq .tq__eye::before{ content:''; width:28px; height:1px; background:#D9531E; }
+dialog#enquiry.tq .tq__form h2{ margin:6px 56px 20px 0; font:500 34px/1.1 'Outfit',sans-serif; letter-spacing:-.025em; color:#0B1722; }
+dialog#enquiry.tq .tq__form h2 em{ font-size:1.12em; }
+dialog#enquiry.tq fieldset{ display:block; }
+dialog#enquiry.tq legend,dialog#enquiry.tq .tq__fld>span{ display:block; margin-bottom:7px; font-size:13.5px; font-weight:600; color:#0B1722; }
+dialog#enquiry.tq legend small,dialog#enquiry.tq .tq__fld>span small{ margin-left:6px; font-size:12.5px; font-weight:400; color:#7A848E; }
+dialog#enquiry.tq .tq__chips{ display:flex; flex-wrap:wrap; gap:8px; }
+dialog#enquiry.tq .tq__chip{ position:relative; display:inline-block; cursor:pointer; }
+dialog#enquiry.tq .tq__chip input{ position:absolute; opacity:0; width:1px; height:1px; }
+dialog#enquiry.tq .tq__chip span{ display:inline-flex; align-items:center; height:38px; padding:0 15px; border-radius:99px; border:1px solid #E1DAD0; background:#fff; font-size:14.5px; font-weight:500; color:#24303B; transition:background .18s,border-color .18s,color .18s,box-shadow .18s; }
+dialog#enquiry.tq .tq__chip:hover span{ border-color:#D9531E; color:#D9531E; }
+dialog#enquiry.tq .tq__chip input:checked+span{ background:#D9531E; border-color:#D9531E; color:#fff; box-shadow:0 6px 16px rgba(217,83,30,.26); }
+dialog#enquiry.tq .tq__chip input:focus-visible+span,dialog#enquiry.tq .tq__seg input:focus-visible+span{ outline:2px solid #0B1722; outline-offset:2px; }
+dialog#enquiry.tq .tq__row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+dialog#enquiry.tq .tq__row,dialog#enquiry.tq .tq__one,dialog#enquiry.tq .tq__extra{ margin-top:16px; }
+dialog#enquiry.tq .tq__fld{ display:block; }
+dialog#enquiry.tq .tq__fld input,dialog#enquiry.tq .tq__fld select,dialog#enquiry.tq .tq__fld textarea{ display:block; width:100%; height:48px; padding:0 14px; border-radius:12px; border:1px solid #DDD6CC; background:#fff; font-size:15.5px; font-weight:400; line-height:1.3; color:#0B1722; -webkit-appearance:none; appearance:none; transition:border-color .18s,box-shadow .18s; }
+dialog#enquiry.tq .tq__fld textarea{ height:76px; min-height:60px; padding:11px 14px; resize:vertical; }
+dialog#enquiry.tq .tq__fld select{ padding-right:38px; cursor:pointer; background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1722' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/16px; }
+dialog#enquiry.tq .tq__fld input:hover,dialog#enquiry.tq .tq__fld select:hover,dialog#enquiry.tq .tq__fld textarea:hover{ border-color:#BDB3A6; }
+dialog#enquiry.tq .tq__fld input:focus,dialog#enquiry.tq .tq__fld select:focus,dialog#enquiry.tq .tq__fld textarea:focus{ border-color:#D9531E; box-shadow:0 0 0 4px rgba(217,83,30,.14); }
+dialog#enquiry.tq .tq__seg{ display:grid; grid-template-columns:1.05fr .8fr 1.3fr; height:48px; padding:4px; border-radius:12px; border:1px solid #DDD6CC; background:#FAF6F1; }
+dialog#enquiry.tq .tq__seg label{ position:relative; display:block; cursor:pointer; }
+dialog#enquiry.tq .tq__seg input{ position:absolute; opacity:0; width:1px; height:1px; }
+dialog#enquiry.tq .tq__seg span{ display:grid; place-items:center; height:100%; border-radius:9px; font-size:13.5px; font-weight:500; color:#4A5560; white-space:nowrap; transition:background .18s,color .18s,box-shadow .18s; }
+dialog#enquiry.tq .tq__seg input:checked+span{ background:#fff; color:#D9531E; font-weight:600; box-shadow:0 1px 2px rgba(11,23,34,.12),0 0 0 1px rgba(217,83,30,.35); }
+dialog#enquiry.tq .tq__note{ margin-top:8px; font-size:13px; color:#66717D; }
+dialog#enquiry.tq .tq__hp{ position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+dialog#enquiry.tq .tq__send{ display:flex; align-items:center; justify-content:center; gap:10px; width:100%; height:54px; margin-top:20px; border-radius:14px; background:#D9531E; color:#fff; font-size:16.5px; font-weight:600; letter-spacing:.01em; cursor:pointer; box-shadow:0 14px 30px rgba(217,83,30,.3); transition:background .2s,box-shadow .2s,transform .2s; }
+dialog#enquiry.tq .tq__send:hover{ background:#C24716; box-shadow:0 18px 36px rgba(217,83,30,.36); transform:translateY(-1px); }
+dialog#enquiry.tq .tq__send:disabled{ opacity:.65; cursor:progress; transform:none; }
+dialog#enquiry.tq .tq__send svg{ width:19px; height:19px; fill:none; stroke:currentColor; stroke-width:2.1; stroke-linecap:round; stroke-linejoin:round; transition:transform .2s; }
+dialog#enquiry.tq .tq__send:hover svg{ transform:translateX(4px); }
+dialog#enquiry.tq .tq__err{ min-height:0; margin-top:6px; font-size:13.5px; font-weight:500; color:#C0392B; }
+dialog#enquiry.tq .tq__err:empty{ display:none; }
+dialog#enquiry.tq .tq__fine{ margin-top:10px; font-size:13px; color:#7A848E; text-align:center; }
+
+/* after sending */
+dialog#enquiry.tq .tq__done{ display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100%; padding:30px 8px; text-align:center; }
+dialog#enquiry.tq .tq__tick{ display:grid; place-items:center; width:68px; height:68px; border-radius:50%; background:#FCEEE6; color:#D9531E; }
+dialog#enquiry.tq .tq__tick svg{ width:30px; height:30px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+dialog#enquiry.tq .tq__done h3{ margin-top:18px; font:500 32px/1.12 'Outfit',sans-serif; letter-spacing:-.02em; color:#0B1722; }
+dialog#enquiry.tq .tq__done>p{ margin-top:8px; max-width:420px; font-size:16px; color:#4A5560; }
+dialog#enquiry.tq .tq__ticket{ position:relative; width:100%; max-width:420px; margin-top:22px; padding:18px 20px; border-radius:16px; border:1px dashed #E3B79F; background:#FFF8F3; }
+dialog#enquiry.tq .tq__ticket span{ display:block; font-size:11.5px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:#A5552F; }
+dialog#enquiry.tq .tq__ticket b{ display:block; margin-top:4px; font-size:26px; font-weight:600; letter-spacing:.04em; color:#0B1722; font-variant-numeric:tabular-nums; }
+dialog#enquiry.tq .tq__ticket button{ margin-top:10px; padding:6px 14px; border-radius:99px; border:1px solid #E3B79F; background:#fff; font-size:13px; font-weight:600; color:#A5552F; cursor:pointer; }
+dialog#enquiry.tq .tq__ticket button:hover{ background:#D9531E; border-color:#D9531E; color:#fff; }
+dialog#enquiry.tq .tq__done .tq__fine{ max-width:420px; }
+dialog#enquiry.tq .tq__after{ display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:22px; }
+dialog#enquiry.tq .tq__ghost{ height:44px; padding:0 18px; border-radius:12px; border:1px solid #DDD6CC; background:#fff; font-size:14.5px; font-weight:500; color:#0B1722; cursor:pointer; transition:border-color .18s,color .18s; }
+dialog#enquiry.tq .tq__ghost:hover{ border-color:#D9531E; color:#D9531E; }
+
+@media (max-width:980px){
+  dialog#enquiry.tq{ width:min(600px,calc(100vw - 20px)); max-height:calc(100dvh - 20px); border-radius:22px; }
+  dialog#enquiry.tq[open]{ grid-template-columns:minmax(0,1fr); }
+  dialog#enquiry.tq .tq__side{ display:none; }
+  dialog#enquiry.tq .tq__main{ padding:26px 22px 24px; }
+}
+@media (max-width:560px){
+  dialog#enquiry.tq{ width:100vw; height:100dvh; max-height:100dvh; border-radius:0; }
+  dialog#enquiry.tq .tq__main{ padding:22px 18px 26px; }
+  dialog#enquiry.tq .tq__form h2{ font-size:28px; margin-bottom:16px; }
+  dialog#enquiry.tq .tq__row{ grid-template-columns:1fr; }
+  dialog#enquiry.tq .tq__chip span{ height:36px; padding:0 13px; font-size:14px; }
+  dialog#enquiry.tq .tq__x{ top:16px; right:14px; }
+  dialog#enquiry.tq .tq__ticket b{ font-size:22px; }
+}
+@media (prefers-reduced-motion:reduce){ dialog#enquiry.tq[open]{ animation:none; } dialog#enquiry.tq *{ transition:none !important; } }
+
+/* last step of the SEO and ERP trial forms, and the newsletter box (these sit in the page, not in the pop-up) */
+.tfl{ margin-top:1.1rem; }
+.tfl .af__row{ margin-bottom:0; }
+.tfl__hp{ position:absolute; left:-9999px; opacity:0; pointer-events:none; }
+.tfl__go{ display:flex; gap:.7rem; flex-wrap:wrap; align-items:center; }
+.tfl__ref{ display:inline-block; margin:.5rem 0 .2rem; padding:.55rem 1rem; border-radius:.8rem; border:1px dashed currentColor; font:600 1.25rem/1.2 'Outfit',sans-serif; letter-spacing:.04em; }
+.nl input[type=email]::placeholder{ color:rgba(255,255,255,.6); }
+.nl__ok{ margin:0; font:500 1.05rem/1.5 'Outfit',sans-serif; color:#fff; }
+.tfl .btn--pri{ color:#fff; }
+.af__msg:focus{ outline:0; }

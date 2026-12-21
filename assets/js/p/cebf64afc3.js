@@ -1,5 +1,5 @@
 (function(){
-  var Z='https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg', WA='https://wa.me/916282520339?text=';
+  var WA='https://wa.me/916282520339?text=';
   var f=document.getElementById('ef'); if(!f) return;
   var sets=[].slice.call(f.querySelectorAll('fieldset')), dots=[].slice.call(f.querySelectorAll('.ef__steps li')), err=document.getElementById('eferr');
   function txt(n){ var o=f[n]; return o.options[o.selectedIndex].text; }
@@ -24,7 +24,7 @@
     if(f.questions.value.trim()) L.push('Questions: '+f.questions.value.trim());
     L.push('Feedback: agreed | Monthly email: '+(f.news.checked?'yes':'no'));
     document.getElementById('efwa').href=WA+encodeURIComponent(L.join('\n'));
-    var sum='ERP TRIAL | '+co+' | '+txt('country')+' | '+txt('industry')+' | '+txt('users')+' users | '+txt('role')+' | Need: '+picks('need').join(', ')+' | When: '+txt('when')+' | Budget: '+txt('budget')+' | Contact: '+txt('contact')+' | Problem: '+f.problem.value.trim();
-    document.getElementById('efzb').onclick=function(){ var z=document.getElementById('efz'); z.hidden=false; z.querySelector('iframe').src=Z+'?SingleLine='+encodeURIComponent(sum.slice(0,250))+(site?'&Website='+encodeURIComponent(site):''); z.scrollIntoView({block:'start'}); window.scrollBy(0,-110); };
+    window.TAPForms.last(document.getElementById('efok'), function(){ return { kind:'ERP', form:'ERP free trial request', subject:'ERP free trial: '+co+' ('+txt('country')+')', thanks:'We reply by email within 1 working day.',
+      fields:L.slice(1).map(function(x){ var i=x.indexOf(': '); return [x.slice(0,i), x.slice(i+2)]; }) }; });
     var ok=document.getElementById('efok'); ok.style.display='block'; ok.focus(); });
 })();

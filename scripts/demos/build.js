@@ -6,7 +6,7 @@
 const fs = require('fs'), path = require('path');
 const REPO = path.resolve(__dirname, '..', '..').split('\\').join('/');
 const SITE = 'https://techauditpros.com', DEMOS = require('./demos.js'), V = '1', IMG = '/assets/images/demo/';
-const WA = 'https://wa.me/916282520339', ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
+const WA = 'https://wa.me/916282520339', ZOHO = '/contact/#enquiry';
 const read = f => fs.readFileSync(f, 'utf8');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ld = o => '<script type="application/ld+json">\n' + JSON.stringify(o, null, 2) + '\n</script>';

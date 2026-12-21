@@ -70,7 +70,7 @@ const asideHtml = `        </div>
         <aside class="article-toc" aria-label="On this page">
             <h4>On this page</h4>
             <nav id="tocLinks"></nav>
-            <div class="toc-cta"><a href="https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg" target="_blank">Book a Free Strategy Call &rarr;</a></div>
+            <div class="toc-cta"><a href="/contact/#enquiry" target="_blank">Book a Free Strategy Call &rarr;</a></div>
         </aside>
     </div>
 </section>`;

@@ -18,7 +18,10 @@
 
 (function () {
   var form = document.querySelector('.enq__form'); if (!form) return;
-  var KEY = '';
+  var KEY = '93de5e8f-0951-41ac-a19f-079fd88aa3c5'; // Web3Forms public key (his, 21-12-2026)
+  // own form is live: the old Zoho block goes away wherever a page still carries it
+  (function () { var d = document.getElementById('enquiry'), z = document.querySelector('.enq__zoho');
+    if (z) z.parentNode.removeChild(z); if (d) d.classList.remove('pop--zoho'); form.hidden = false; })();
   var ENDPOINT = KEY ? 'https://api.web3forms.com/submit' : '';
   var $ = function (q) { return form.querySelector(q); }, all = function (q, el) { return [].slice.call((el || form).querySelectorAll(q)); };
 
@@ -91,6 +94,7 @@
     e.preventDefault(); if (!pop.open) pop.showModal();
   });
   pop.addEventListener('click', function (e) { if (e.target === pop || e.target.closest('[data-close]')) pop.close(); });
+  if (location.hash === '#enquiry' && pop.showModal && !pop.open) pop.showModal();
 
   var menu = document.querySelector('.mnav');
   if (menu) menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });

@@ -7,7 +7,7 @@ const path = require('path');
 const REPO = path.resolve(__dirname, '..', '..', '..').split('\\').join('/');
 const SITE = 'https://techauditpros.com';
 const SHELL = REPO + '/blog/what-is-erp-software-plain-english.html';
-const ZOHO = 'https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg';
+const ZOHO = '/contact/#enquiry';
 const WA = 'https://wa.me/916282520339';
 const V = '4';
 

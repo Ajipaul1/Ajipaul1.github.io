@@ -443,7 +443,7 @@ const ctaHtml = `
     <div class="final-cta">
         <h2>Prefer answers about your own site?</h2>
         <div class="final-cta-actions">
-            <a href="https://forms.zohopublic.in/infotechau1/form/ContactUs/formperma/dbhRozkUnAh8YL0_CF5nUiAKfUFzPOL3FKmZnW6D0Fg" target="_blank" class="primary-btn-large">Book a Free Strategy Call</a>
+            <a href="/contact/#enquiry" target="_blank" class="primary-btn-large">Book a Free Strategy Call</a>
             <span class="final-cta-note">Takes 60 seconds &middot; No contracts</span>
         </div>
     </div>
