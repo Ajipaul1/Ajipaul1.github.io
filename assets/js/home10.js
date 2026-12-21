@@ -120,3 +120,19 @@
     d.querySelectorAll('[data-n]').forEach(function (el) { co.observe(el); });
   }
 })();
+
+/* pop-up film (21-12): the two free-trial films play in turn beside the enquiry form; desktop only, loaded when the pop-up opens */
+(function () {
+  var d = document.getElementById('enquiry'), v = d && d.querySelector('.enq__film video');
+  if (!v) return;
+  var list = (v.getAttribute('data-films') || '').split(','), i = 0, wide = window.matchMedia('(min-width:1080px)');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go() {
+    if (!wide.matches || !d.open) return;
+    if (!v.getAttribute('src')) v.src = list[i];
+    if (calm) { v.controls = true; return; }
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  }
+  v.addEventListener('ended', function () { i = (i + 1) % list.length; v.src = list[i]; go(); });
+  new MutationObserver(function () { if (d.open) go(); else v.pause(); }).observe(d, { attributes: true, attributeFilter: ['open'] });
+})();
