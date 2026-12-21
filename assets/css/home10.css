@@ -485,3 +485,80 @@ body.x .x-ft .x-ft__soc a:hover{ background:#D9531E; border-color:#D9531E !impor
 .x-ft__badges>a{ zoom:.56; border-radius:12px; overflow:hidden; outline:1.5px solid rgba(11,23,34,.14); opacity:.94; transition:opacity .25s,translate .4s var(--x-ease); }
 .x-ft__badges>a:hover{ opacity:1; translate:0 -.25rem; }
 @media (max-width:860px){ .x-ft__badges b{ flex:0 0 100%; } }
+
+/* Q. free trials shown clearly (21-12): pill in the first screen, a chip in the SEO and ERP chapters, a line in the ending */
+.x-free{ display:inline-flex; align-items:center; gap:.7rem; max-width:100%; padding:.4rem 1rem .4rem .42rem; border:1px solid rgba(255,255,255,.3); border-radius:99px; background:rgba(7,20,31,.55); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); font:500 .95rem/1.2 'Outfit',sans-serif; color:#fff !important; transition:border-color .3s,background .3s; }
+.x-free i,.x-try i{ flex:none; padding:.42rem .72rem; border-radius:99px; background:#D9531E; font:600 .7rem/1 'Outfit',sans-serif; font-style:normal; letter-spacing:.14em; text-transform:uppercase; color:#fff; }
+.x-free .arr,.x-try .arr{ flex:none; width:1rem; height:1rem; transition:transform .4s var(--x-ease); }
+.x-free:hover{ border-color:#fff; background:rgba(7,20,31,.75); }
+.x-free:hover .arr,.x-try:hover .arr{ transform:translateX(.3rem); }
+.x-hero--ad .x-free+h1{ margin-top:.85rem; }
+.x-try{ display:inline-flex; align-items:center; gap:.65rem; padding:.42rem 1.05rem .42rem .42rem; border:1px solid color-mix(in srgb,var(--c) 34%,#fff); border-radius:99px; background:color-mix(in srgb,var(--c) 6%,#fff); font:500 1rem/1.2 'Outfit',sans-serif; color:#0B1722; transition:background .3s,border-color .3s; }
+.x-try i{ background:var(--c); }
+.x-try:hover{ border-color:var(--c); background:color-mix(in srgb,var(--c) 13%,#fff); }
+.x-fin__in>p.x-fin__free{ display:flex; flex-wrap:wrap; align-items:baseline; gap:.5rem 1.5rem; max-width:none; margin-top:2.2rem; padding-top:1.3rem; border-top:1px solid rgba(255,255,255,.22); font-size:1.05rem; color:#fff; }
+.x-fin__free b{ font-weight:500; color:rgba(255,255,255,.75); }
+.x-fin__free a{ padding-bottom:.15rem; border-bottom:1px solid rgba(255,255,255,.55); }
+.x-fin__free a:hover{ border-color:#fff; }
+@media (max-width:860px){
+  .x-free{ align-items:flex-start; border-radius:1.1rem; font-size:.92rem; }
+  .x-free .arr{ display:none; }
+  .x-try{ font-size:.96rem; }
+}
+
+/* R. Christmas gift offer (21-12-2026). Seasonal: everything here hangs on body.x-xmas and the .gft/.hat/.x-gift bits. */
+.gft{ flex:none; width:1.3em; height:1.3em; margin-right:.5em; vertical-align:-.22em; fill:currentColor; }
+.gft__r{ fill:#C8202B; }
+.hat{ display:none; }
+.x-xmas .x-free{ position:relative; }
+.x-xmas .x-free i{ display:inline-flex; align-items:center; background:linear-gradient(180deg,#D8262F,#A9141F); font-size:.72rem; }
+.x-free span b{ font-weight:600; color:#FFD9A8; }
+.x-xmas .x-free .hat{ display:block; position:absolute; left:-.75rem; top:-1.05rem; width:2.1rem; height:auto; rotate:-24deg; filter:drop-shadow(0 2px 3px rgba(0,0,0,.35)); pointer-events:none; }
+.x-xmas .x-try i{ display:inline-flex; align-items:center; }
+.x-try .gft__r{ fill:var(--c); }
+.x-xm{ display:inline-flex; align-items:center; padding:.5rem .95rem .5rem .8rem; border-radius:99px; background:linear-gradient(180deg,#D8262F,#A9141F); color:#fff !important; }
+.x-xm::before{ display:none !important; }
+.x-tk__top .x-gift{ display:inline-flex; align-items:center; padding:.55rem .95rem .55rem .8rem; border-radius:99px; background:linear-gradient(180deg,#D8262F,#A9141F); box-shadow:0 6px 14px rgba(169,20,31,.22); font:600 .72rem/1 'Outfit',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#fff; }
+@media (max-width:860px){
+  .x-free{ flex-direction:column; gap:.55rem; padding:.75rem .95rem .8rem; }
+  .x-xmas .x-free .hat{ left:-.5rem; top:-.95rem; }
+  .x-tk__top .x-gift{ letter-spacing:.1em; padding:.5rem .8rem .5rem .65rem; }
+}
+@media (min-width:861px){ .x-free span{ white-space:nowrap; } }
+
+/* S. client hall (21-12): the most precious area of the page. White logos on a deep ink wall, fine copper frame, one place kept open. */
+.x-hall{ padding:clamp(1.5rem,3vw,3rem) clamp(.5rem,1.6vw,1.6rem) clamp(2rem,5vw,5rem); }
+.x-hall__in{ position:relative; overflow:hidden; max-width:calc(var(--x-max) + 6rem); margin:0 auto; padding:clamp(3.4rem,6.5vw,6.5rem) clamp(1.5rem,5vw,5rem) clamp(3rem,6vw,6rem); border-radius:clamp(1.4rem,2.6vw,2.6rem); background:radial-gradient(120% 90% at 50% -10%,#1D2E40 0%,#0B1722 46%,#060D14 100%); color:#fff; box-shadow:0 60px 90px -60px rgba(11,23,34,.8); }
+.x-hall__in::before{ content:""; position:absolute; inset:.7rem; border:1px solid rgba(233,167,122,.34); border-radius:calc(clamp(1.4rem,2.6vw,2.6rem) - .5rem); pointer-events:none; }
+.x-hall__head{ position:relative; max-width:46rem; margin:0 auto; text-align:center; }
+body.x main .x-hall .eyebrow{ display:inline-flex; color:#E9A77A; }
+.x-hall h2{ margin:1rem 0 0; font:300 clamp(2.8rem,6vw,5.6rem)/1 'Outfit',sans-serif; letter-spacing:-.035em; color:#fff; }
+.x-hall h2 em{ font-family:var(--x-serif); font-style:italic; font-weight:400; color:#E9A77A; }
+.x-hall__head>p:last-child{ margin:1.4rem auto 0; max-width:34rem; font-size:1.08rem; line-height:1.55; color:rgba(255,255,255,.72); }
+.x-hall__wall{ position:relative; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:1rem; margin:clamp(2.6rem,5vw,4.6rem) 0 0; padding:0; list-style:none; }
+body.x main .x-hall__wall a{ position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.5rem; height:100%; min-height:17rem; padding:3.4rem 1.3rem 2rem; border:1px solid rgba(255,255,255,.14); border-radius:1.2rem; background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02)); text-align:center; color:#fff; transition:translate .5s var(--x-ease),border-color .4s,background .4s; }
+body.x main .x-hall__wall a:hover{ translate:0 -.45rem; border-color:rgba(233,167,122,.8); background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.03)); }
+.x-hall__no{ position:absolute; left:1.2rem; top:1rem; font:italic 400 1.15rem/1 var(--x-serif); color:#E9A77A; }
+.x-hall__wall img{ width:auto; max-width:88%; height:auto; max-height:3.7rem; object-fit:contain; }
+.x-hall__wall b{ font:500 .72rem/1.35 'Outfit',sans-serif; letter-spacing:.2em; text-transform:uppercase; color:rgba(255,255,255,.62); }
+body.x main .x-hall__you a{ gap:1.05rem; border-style:dashed; border-color:rgba(233,167,122,.6); background:none; }
+.x-hall__plus{ position:relative; width:3.2rem; height:3.2rem; border:1px solid rgba(233,167,122,.75); border-radius:50%; }
+.x-hall__plus::before,.x-hall__plus::after{ content:""; position:absolute; left:50%; top:50%; width:1.1rem; height:1px; background:#E9A77A; translate:-50% -50%; }
+.x-hall__plus::after{ rotate:90deg; }
+.x-hall__you b{ font:400 1.12rem/1.3 'Outfit',sans-serif; letter-spacing:0; text-transform:none; color:#fff; }
+.x-hall__go{ display:inline-flex; align-items:center; gap:.5rem; font:600 .95rem/1 'Outfit',sans-serif; color:#E9A77A; }
+.x-hall__go .arr{ width:1rem; height:1rem; transition:transform .4s var(--x-ease); }
+.x-hall__you a:hover .arr{ transform:translateX(.3rem); }
+@media (max-width:1100px){
+  .x-hall__wall{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .x-hall__you{ grid-column:1/-1; }
+  body.x main .x-hall__wall a{ min-height:13rem; }
+}
+@media (max-width:560px){
+  .x-hall__wall{ gap:.7rem; }
+  body.x main .x-hall__wall a{ min-height:10.5rem; padding:2.7rem .8rem 1.3rem; gap:1.1rem; }
+  .x-hall__wall img{ max-height:2.5rem; }
+  .x-hall__wall b{ font-size:.64rem; letter-spacing:.14em; }
+  body.x main .x-hall__you a{ min-height:12rem; }
+  .x-hall__you b{ font-size:1.08rem; letter-spacing:0; }
+}
