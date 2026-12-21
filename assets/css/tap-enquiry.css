@@ -54,6 +54,8 @@ dialog#enquiry.tq .tq__chip span{ display:inline-flex; align-items:center; heigh
 dialog#enquiry.tq .tq__chip:hover span{ border-color:#D9531E; color:#D9531E; }
 dialog#enquiry.tq .tq__chip input:checked+span{ background:#D9531E; border-color:#D9531E; color:#fff; box-shadow:0 6px 16px rgba(217,83,30,.26); }
 dialog#enquiry.tq .tq__chip input:focus-visible+span,dialog#enquiry.tq .tq__seg input:focus-visible+span{ outline:2px solid #0B1722; outline-offset:2px; }
+dialog#enquiry.tq .tq__more{ margin-top:9px; font-size:13px; color:#66717D; }
+dialog#enquiry.tq .tq__more a{ margin-left:10px; color:#D9531E; font-weight:600; border-bottom:1px solid rgba(217,83,30,.4); cursor:pointer; }
 dialog#enquiry.tq .tq__row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
 dialog#enquiry.tq .tq__row,dialog#enquiry.tq .tq__one,dialog#enquiry.tq .tq__extra{ margin-top:16px; }
 dialog#enquiry.tq .tq__fld{ display:block; }

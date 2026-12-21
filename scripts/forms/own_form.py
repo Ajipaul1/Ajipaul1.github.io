@@ -19,7 +19,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 CHECK = '--check' in sys.argv
 SKIP_DIRS = {'.git', 'node_modules', 'archive', 'scripts', 'api'}
 LABEL = 'Grow My Business'          # his word 21-12: a button name tied to the service, to draw more clicks
-VER = '2'
+VER = '3'
 TAG = '<script src="/assets/js/tap-enquiry.js?v=%s" defer></script>' % VER
 Z = r'https://forms\.zohopublic\.in/[^"\']*'
 ZHREF = re.compile(r'href="%s"' % Z)
