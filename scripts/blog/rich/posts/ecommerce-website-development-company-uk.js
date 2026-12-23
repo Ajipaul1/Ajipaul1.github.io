@@ -196,7 +196,7 @@ ${TOOL}
     { tag: 'Guide', url: '/blog/ecommerce-website-development-uk.html' },
     { tag: 'Guide', url: '/blog/web-design-company-uk/' },
     { tag: 'Guide', url: '/blog/web-design-services-uk/' },
-    { tag: 'Guide', url: '/blog/ecommerce-website-development-canada/' },
+    { tag: 'Guide', url: '/blog/ecommerce-seo-agency-uk/' },
     { tag: 'Service', url: '/uk/website-development/', title: 'Website development for UK businesses' },
     { tag: 'Live demo', url: '/demo/', title: 'Open our live demos' },
   ],
