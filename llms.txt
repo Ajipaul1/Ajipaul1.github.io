@@ -128,6 +128,45 @@
 - [ERP system for a UK business: what it is, and the rules it must handle](https://techauditpros.com/blog/erp-system-uk/): What an ERP system is for a UK business in plain words, and the seven UK rules it must handle, each read at GOV.UK on 23 December 2026: digital VAT records and digital links under Making Tax Digital for VAT, six years of VAT and company records, personal information rules, Making Tax Digital for Income Tax for sole traders and landlords (over 30,000 pounds from 6 April 2027, over 20,000 from 6 April 2028), company accounts filed by commercial software only from 1 April 2028 (Companies House), and VAT e-invoices from 1 April 2029 (roadmap of 28 October 2026). With a rule finder, seven questions to ask a supplier and three sample screens for a made-up Harrogate plant wholesaler
 - [Manufacturing ERP software in the UK: the records behind every job](https://techauditpros.com/blog/erp-software-for-manufacturing-uk/): What ERP software for manufacturing has to record at seven jobs on a UK factory floor (bill of materials, purchasing and goods in, stock and batches, production orders, quality checks, costing, despatch and invoice) and the UK rule behind each record, read at gov.uk on 23 December 2026: technical documentation for UKCA or CE marked products kept typically 10 years after each individual product is placed on the Great Britain market, the batch reference and complaints register for consumer products under the General Product Safety Regulations 2005, the Food Standards Agency duty to identify suppliers and food business customers, company stock and stocktake records kept 6 years, invoices as VAT records kept at least 6 years with a digital link to the accounts package, the UKCA label date of 31 December 2027, and Made Smarter Adoption for small manufacturers in England; with a which-module-first tool, questions for suppliers and three sample screens for a made-up Tavistock lamp works
 - [ERP software for small business in the UK: spreadsheet or ERP?](https://techauditpros.com/blog/erp-software-for-small-business-uk/): When a small UK firm is ready for ERP software and when a spreadsheet is still enough (a six-line table and a three-question check with three next steps), the three parts to start with (orders, stock, money in and out), what drives the cost described in words, the UK rules a small firm's software must meet as read at GOV.UK on 23 December 2026 (VAT registration above 90,000 pounds of taxable turnover in 12 months, Making Tax Digital for VAT with digital links and no copy and paste, Making Tax Digital for Income Tax from 6 April 2026, 2027 and 2028 at 50,000, 30,000 and 20,000 pounds of qualifying income, records kept for 6 years or 5 years after the 31 January deadline, and data protection for customer records), questions to ask a supplier, and three sample screens for a made-up Whitby enamelware firm
+- [ERP implementation in the UK: the stages, the data move and the go-live day](https://techauditpros.com/blog/erp-implementation-uk/): ERP implementation for UK businesses as a plan built on the UK filing calendar, each rule read at GOV.UK on 23 December 2026: six stages with who does what, the dates that decide the go-live day (VAT return usually due one calendar month and 7 days after a period ends, Full Payment Submission on or before payday, PAYE tax month from the 6th and payment by the 22nd, tax year end on 5 April, accounts due 9 months after the year end, 2027 bank holidays, 18-month authority for VAT software), a go-live day picker for 2027 by VAT periods and payroll, a safe data move (record counts, three control totals, CSV import as a digital link under VAT Notice 700/22, two backups, old records kept six years, the payroll ID changed indicator), the data protection principles applied to a data move, seven questions for an implementation partner and three sample screens for a made-up Hebden Bridge tea wholesaler that goes live on Thursday 1 April 2027
+- [ERP software development company in the UK: what to settle before you sign](https://techauditpros.com/blog/erp-software-development-company-uk/): How a UK firm should choose and contract an ERP software development company for a custom build, each rule read at GOV.UK on 23 December 2026: the government's own build-or-buy test (Technology Code of Practice, point 11: build when the need is unique or rare, buy when a product meets most needs, and even small modifications to off-the-shelf software can remove most of its benefits); who owns commissioned code (Intellectual Property Office: the maker is the first legal owner unless agreed otherwise in writing, and a transfer needs a written, signed assignment); the data protection contract a processor needs under Article 28 of the UK GDPR and the legal gateway for personal data leaving the UK, such as the International Data Transfer Agreement (Cabinet Office PPN 020, April 2025); a hand-over list (source code, database, documents, accounts and keys in the client's name); payment by five stages seen working; and the VAT reverse charge when the developer is abroad (HMRC VAT Notice 741A). With a four-question custom-or-packaged check, a six-line contract table, five questions to ask and three sample screens for a made-up Cirencester stone yard
+
+## Regional service and city pages
+
+- [SEO services in Abu Dhabi](https://techauditpros.com/ae/abu-dhabi/): SEO services, websites and ERP for Abu Dhabi businesses, built online from Kochi.
+- [SEO expert in Dubai](https://techauditpros.com/ae/dubai/): local SEO, technical SEO, websites and ERP for Dubai businesses.
+- [Ecommerce website development in Dubai & UAE](https://techauditpros.com/ae/ecommerce-website-development/): online stores for Dubai and the UAE with VAT invoices, local payments and courier flows.
+- [ERP software in the UAE](https://techauditpros.com/ae/erp/): custom ERP for UAE traders, contractors and manufacturers covering VAT, Corporate Tax, WPS and e-invoicing.
+- [Automotive ERP software UAE](https://techauditpros.com/ae/erp/automotive/): custom ERP for UAE workshops, parts traders and vehicle dealers.
+- [Construction ERP software UAE](https://techauditpros.com/ae/erp/construction/): custom ERP for UAE contractors with BOQ costing, variations, retention and progress billing.
+- [ERP software in Australia](https://techauditpros.com/au/erp/): custom ERP software for Australian businesses covering GST, stock, orders and reporting.
+- [Website development in Australia](https://techauditpros.com/au/website-development/): fast, mobile-first custom websites and web apps for Australian businesses.
+- [ERP software in Canada](https://techauditpros.com/ca/erp/): custom ERP software for Canadian businesses: stock, orders, finance and daily workflows.
+- [SEO services in Canada](https://techauditpros.com/ca/seo-services/): local SEO, technical SEO, AEO and GEO for Canadian businesses.
+- [ERP, web development & SEO in Toronto](https://techauditpros.com/ca/toronto/): custom ERP, websites and search growth for Toronto businesses.
+- [Website development in Canada](https://techauditpros.com/ca/website-development/): custom websites and online stores for Canadian businesses.
+- [SEO agency & web development in Calicut](https://techauditpros.com/in/calicut/): search and website development for Calicut (Kozhikode) businesses.
+- [SEO services in Kerala](https://techauditpros.com/in/kerala/): technical SEO, local SEO, AEO and GEO for Kerala businesses from our Kochi team.
+- [SEO consultant & company in Kolkata](https://techauditpros.com/in/kolkata/): SEO, technical fixes, websites and ERP for Kolkata businesses.
+- [Website development & SEO in Lucknow](https://techauditpros.com/in/lucknow/): custom-coded websites and search growth for Lucknow businesses.
+- [SEO agency in Mumbai](https://techauditpros.com/in/mumbai/): SEO, ecommerce websites and custom ERP for Mumbai, Navi Mumbai and Thane.
+- [SEO agency & web development in Vadodara](https://techauditpros.com/in/vadodara/): search and website development for Vadodara industrial and service businesses.
+- [ERP software in the UK](https://techauditpros.com/uk/erp/): custom ERP and manufacturing ERP software for UK businesses.
+- [ERP, web & SEO in London](https://techauditpros.com/uk/london/): custom ERP systems, websites and search growth for London businesses.
+- [ERP software in Manchester](https://techauditpros.com/uk/manchester/): custom manufacturing and cloud ERP for Greater Manchester.
+- [Web design & development in Reading](https://techauditpros.com/uk/reading/): fast, mobile-first websites and web apps for Reading and Thames Valley businesses.
+- [ERP software in Scotland](https://techauditpros.com/uk/scotland/): custom ERP for Edinburgh, Aberdeen and Scotland businesses.
+- [SEO services in the UK](https://techauditpros.com/uk/seo-services/): technical SEO, content, local SEO, AEO and GEO for UK businesses.
+- [Website development in the UK](https://techauditpros.com/uk/website-development/): custom websites and online stores for UK businesses.
+- [ERP software in the USA](https://techauditpros.com/us/erp/): custom ERP software for US businesses covering inventory, orders, purchasing and production.
+- [Website development in the USA](https://techauditpros.com/us/website-development/): custom website design and development for US businesses.
+- [SEO services in the USA](https://techauditpros.com/us/seo-services/): technical, local and content SEO plus AEO and GEO for US businesses.
+
+## Case studies and policies
+
+- [Viraat Marine shipyard ERP case study](https://techauditpros.com/results/viraat-marine-erp/): a live shipyard ERP case study with redacted real screens and architecture details.
+- [Privacy policy](https://techauditpros.com/privacy/): how TechAuditPros handles enquiry data and privacy.
+- [Terms of service](https://techauditpros.com/terms/): service guidelines and terms for using techauditpros.com.
 
 ## More guides
 
@@ -233,43 +272,6 @@
 - [WordPress Website Development in India: Done Properly](https://techauditpros.com/blog/wordpress-website-development-india-done-properly.html)
 - [How to Build a WordPress Website Properly](https://techauditpros.com/blog/wordpress-website-done-properly.html)
 
-## Regional service and city pages
-
-- [SEO services in Abu Dhabi](https://techauditpros.com/ae/abu-dhabi/): SEO services, websites and ERP for Abu Dhabi businesses, built online from Kochi.
-- [SEO expert in Dubai](https://techauditpros.com/ae/dubai/): local SEO, technical SEO, websites and ERP for Dubai businesses.
-- [Ecommerce website development in Dubai & UAE](https://techauditpros.com/ae/ecommerce-website-development/): online stores for Dubai and the UAE with VAT invoices, local payments and courier flows.
-- [ERP software in the UAE](https://techauditpros.com/ae/erp/): custom ERP for UAE traders, contractors and manufacturers covering VAT, Corporate Tax, WPS and e-invoicing.
-- [Automotive ERP software UAE](https://techauditpros.com/ae/erp/automotive/): custom ERP for UAE workshops, parts traders and vehicle dealers.
-- [Construction ERP software UAE](https://techauditpros.com/ae/erp/construction/): custom ERP for UAE contractors with BOQ costing, variations, retention and progress billing.
-- [ERP software in Australia](https://techauditpros.com/au/erp/): custom ERP software for Australian businesses covering GST, stock, orders and reporting.
-- [Website development in Australia](https://techauditpros.com/au/website-development/): fast, mobile-first custom websites and web apps for Australian businesses.
-- [ERP software in Canada](https://techauditpros.com/ca/erp/): custom ERP software for Canadian businesses: stock, orders, finance and daily workflows.
-- [SEO services in Canada](https://techauditpros.com/ca/seo-services/): local SEO, technical SEO, AEO and GEO for Canadian businesses.
-- [ERP, web development & SEO in Toronto](https://techauditpros.com/ca/toronto/): custom ERP, websites and search growth for Toronto businesses.
-- [Website development in Canada](https://techauditpros.com/ca/website-development/): custom websites and online stores for Canadian businesses.
-- [SEO agency & web development in Calicut](https://techauditpros.com/in/calicut/): search and website development for Calicut (Kozhikode) businesses.
-- [SEO services in Kerala](https://techauditpros.com/in/kerala/): technical SEO, local SEO, AEO and GEO for Kerala businesses from our Kochi team.
-- [SEO consultant & company in Kolkata](https://techauditpros.com/in/kolkata/): SEO, technical fixes, websites and ERP for Kolkata businesses.
-- [Website development & SEO in Lucknow](https://techauditpros.com/in/lucknow/): custom-coded websites and search growth for Lucknow businesses.
-- [SEO agency in Mumbai](https://techauditpros.com/in/mumbai/): SEO, ecommerce websites and custom ERP for Mumbai, Navi Mumbai and Thane.
-- [SEO agency & web development in Vadodara](https://techauditpros.com/in/vadodara/): search and website development for Vadodara industrial and service businesses.
-- [ERP software in the UK](https://techauditpros.com/uk/erp/): custom ERP and manufacturing ERP software for UK businesses.
-- [ERP, web & SEO in London](https://techauditpros.com/uk/london/): custom ERP systems, websites and search growth for London businesses.
-- [ERP software in Manchester](https://techauditpros.com/uk/manchester/): custom manufacturing and cloud ERP for Greater Manchester.
-- [Web design & development in Reading](https://techauditpros.com/uk/reading/): fast, mobile-first websites and web apps for Reading and Thames Valley businesses.
-- [ERP software in Scotland](https://techauditpros.com/uk/scotland/): custom ERP for Edinburgh, Aberdeen and Scotland businesses.
-- [SEO services in the UK](https://techauditpros.com/uk/seo-services/): technical SEO, content, local SEO, AEO and GEO for UK businesses.
-- [Website development in the UK](https://techauditpros.com/uk/website-development/): custom websites and online stores for UK businesses.
-- [ERP software in the USA](https://techauditpros.com/us/erp/): custom ERP software for US businesses covering inventory, orders, purchasing and production.
-- [Website development in the USA](https://techauditpros.com/us/website-development/): custom website design and development for US businesses.
-- [SEO services in the USA](https://techauditpros.com/us/seo-services/): technical, local and content SEO plus AEO and GEO for US businesses.
-
-## Case studies and policies
-
-- [Viraat Marine shipyard ERP case study](https://techauditpros.com/results/viraat-marine-erp/): a live shipyard ERP case study with redacted real screens and architecture details.
-- [Privacy policy](https://techauditpros.com/privacy/): how TechAuditPros handles enquiry data and privacy.
-- [Terms of service](https://techauditpros.com/terms/): service guidelines and terms for using techauditpros.com.
-
 ## Contact
 
 - Email: info@techauditpros.com
@@ -279,6 +281,8 @@
 ## Films
 
 - [All films](https://techauditpros.com/videos/): short films, each with one question and a direct answer
+- [What should a UK firm agree with an ERP developer before the build starts?](https://techauditpros.com/videos/four-checks-before-a-custom-erp-build/): Four points, all on paper.
+- [Which UK dates matter most when a business goes live on a new ERP system?](https://techauditpros.com/videos/four-uk-dates-for-an-erp-go-live/): Four do most of the work.
 - [What should a small UK firm know before it buys ERP software?](https://techauditpros.com/videos/four-erp-facts-small-uk-firms/): Four things.
 - [Which records does a UK manufacturer have to keep?](https://techauditpros.com/videos/uk-factory-record-rules/): Four kinds come up again and again.
 - [Which UK rules does an ERP system have to handle?](https://techauditpros.com/videos/four-uk-rules-for-an-erp-system/): Four matter most to a limited company that charges VAT.
