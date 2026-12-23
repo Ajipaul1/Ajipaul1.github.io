@@ -93,14 +93,14 @@ for f in files:
     s2 = re.sub(r'\b(Mumbai|Bangalore|Edinburgh|Vadodara|Pune|Delhi|Chennai|Calicut) Office\b', r'\1', s)
     if s2 != s: s = s2; bump('"Office" labels removed')
     # byline
-    if f.startswith('blog/') and f != 'blog/index.html' and 'By TechAuditPros' not in s and 'class="tap-by"' not in s:
+    if f.startswith('blog/') and f != 'blog/index.html' and 'By Basil Varghese' not in s and 'By TechAuditPros' not in s and 'class="tap-by"' not in s:
         a = s
-        s = s.replace('<div class="rwx-by">', '<div class="rwx-by tap-by">', 1).replace('<strong>TechAuditPros</strong><span>Software', '<strong>By TechAuditPros</strong><span>Software', 1) if 'class="rwx-by"' in s else s
-        s = s.replace('<div class="article-author-name">TechAuditPros</div>', '<div class="article-author-name">By TechAuditPros</div>', 1)
+        s = s.replace('<div class="rwx-by">', '<div class="rwx-by tap-by">', 1).replace('<strong>TechAuditPros</strong><span>Software', '<strong>By Basil Varghese</strong><span>Software', 1) if 'class="rwx-by"' in s else s
+        s = s.replace('<div class="article-author-name">TechAuditPros</div>', '<div class="article-author-name">By Basil Varghese</div>', 1)
         if s == a:
             m = re.search(r'</h1>', s); day = re.search(r'"datePublished"\s*:\s*"(\d{4})-(\d\d)-(\d\d)', s)
             when = f' &middot; <time datetime="{"-".join(day.groups())}">{int(day[3])} {"January February March April May June July August September October November December".split()[int(day[2])-1]} {day[1]}</time>' if day else ''
-            s = s[:m.end()] + f'\n<p class="tap-by">By TechAuditPros{when} &middot; <a href="/editorial-policy/">How we write our guides</a></p>' + s[m.end():]
+            s = s[:m.end()] + f'\n<p class="tap-by">By Basil Varghese{when} &middot; <a href="/editorial-policy/">How we write our guides</a></p>' + s[m.end():]
         bump('byline')
     # older guides had no article data for search engines
     if f.startswith('blog/') and f != 'blog/index.html' and 'datePublished' not in s:

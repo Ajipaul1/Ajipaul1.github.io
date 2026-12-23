@@ -12,6 +12,8 @@ const CLUSTERS = {
   erp: { 'x-default': '/us/erp/', 'en-us': '/us/erp/', 'en-ca': '/ca/erp/', 'en-au': '/au/erp/', 'en-ae': '/ae/erp/', 'en-gb': '/uk/erp/' },
   seo: { 'x-default': '/us/seo-services/', 'en-us': '/us/seo-services/', 'en-ca': '/ca/seo-services/', 'en-ae': '/ae/dubai/', 'en-gb': '/uk/seo-services/' },
   web: { 'x-default': '/us/website-development/', 'en-us': '/us/website-development/', 'en-ca': '/ca/website-development/', 'en-au': '/au/website-development/', 'en-gb': '/uk/website-development/' },
+  'seo-pricing': { 'x-default': '/us/seo-pricing/', 'en-us': '/us/seo-pricing/', 'en-gb': '/uk/seo-pricing/', 'en-ca': '/ca/seo-pricing/', 'en-ae': '/ae/seo-pricing/', 'en-au': '/au/seo-pricing/' },
+  'website-cost': { 'x-default': '/website-design-pricing/', 'en-in': '/in/website-design-cost/', 'en-us': '/us/website-design-cost/', 'en-gb': '/uk/website-design-cost/', 'en-ca': '/ca/website-design-cost/', 'en-ae': '/ae/website-design-cost/', 'en-au': '/au/website-design-cost/' },
 };
 const fileOf = u => (u === '/' ? 'index.html' : u.slice(1) + 'index.html');
 const member = {};

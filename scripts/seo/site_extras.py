@@ -80,7 +80,7 @@ for pub, u, t, d, img in posts[:50]:
     cat = [k for k, v in PLACES.items() if re.search(v, u)]; path = R + img.replace(SITE + '/', '').split('?')[0]; size = os.path.getsize(path) if img and os.path.exists(path) else 0
     if not size: warn.append('feed: no picture ' + u)
     kind = 'image/png' if img.endswith('.png') else 'image/webp' if img.endswith('.webp') else 'image/jpeg'
-    out.append(f'<item>\n<title>{x(t)}</title>\n<link>{SITE}{u}</link>\n<guid isPermaLink="true">{SITE}{u}</guid>\n<pubDate>{when(pub)}</pubDate>\n<dc:creator>TechAuditPros</dc:creator>\n'
+    out.append(f'<item>\n<title>{x(t)}</title>\n<link>{SITE}{u}</link>\n<guid isPermaLink="true">{SITE}{u}</guid>\n<pubDate>{when(pub)}</pubDate>\n<dc:creator>Basil Varghese</dc:creator>\n'
         + ''.join(f'<category>{c}</category>\n' for c in cat) + f'<description>{x(d)}</description>\n' + (f'<enclosure url="{x(img)}" length="{size}" type="{kind}"/>\n' if size else '') + '</item>')
 open(R + 'feed.xml', 'w', encoding='utf8', newline='\n').write(f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
