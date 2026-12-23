@@ -6,8 +6,28 @@
 <atom:link href="https://techauditpros.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Guides from TechAuditPros on ERP software, website design, SEO, AEO and GEO. Get found. Sell more. Run smarter.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
 <image><url>https://techauditpros.com/assets/icons/icon-192.png</url><title>TechAuditPros blog</title><link>https://techauditpros.com/blog/</link></image>
+<item>
+<title>Web development company in the UK: do you need a website or a web app?</title>
+<link>https://techauditpros.com/blog/web-development-company-uk/</link>
+<guid isPermaLink="true">https://techauditpros.com/blog/web-development-company-uk/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<dc:creator>TechAuditPros</dc:creator>
+<category>United Kingdom</category>
+<description>Hiring a web development company in the UK? See if you need a website or a web app, what a safe login needs, and what to sign first.</description>
+<enclosure url="https://techauditpros.com/assets/images/blog/web-development-company-uk/share-1200x630.jpg" length="301796" type="image/jpeg"/>
+</item>
+<item>
+<title>Ecommerce website development in the UK: start at the pay button</title>
+<link>https://techauditpros.com/blog/ecommerce-website-development-company-uk/</link>
+<guid isPermaLink="true">https://techauditpros.com/blog/ecommerce-website-development-company-uk/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+<dc:creator>TechAuditPros</dc:creator>
+<category>United Kingdom</category>
+<description>Ecommerce website development in the UK, planned back from the pay button: the rules, a ten-point checkout check and a sample shop.</description>
+<enclosure url="https://techauditpros.com/assets/images/blog/ecommerce-website-development-company-uk/share-1200x630.jpg" length="293520" type="image/jpeg"/>
+</item>
 <item>
 <title>Web design services in the UK: which one do you need first?</title>
 <link>https://techauditpros.com/blog/web-design-services-uk/</link>
@@ -485,26 +505,6 @@
 <category>India</category>
 <description>Shopify SEO for Indian stores: fix duplicate collection pages, missing schema, slow themes on 4G and wrong stock counts.</description>
 <enclosure url="https://techauditpros.com/assets/images/library/inb-bicycle-laden-parcels.jpg" length="484886" type="image/jpeg"/>
-</item>
-<item>
-<title>SEO Freelancer or Agency in India? An Honest Comparison</title>
-<link>https://techauditpros.com/blog/seo-freelancer-or-agency-india-honest-comparison.html</link>
-<guid isPermaLink="true">https://techauditpros.com/blog/seo-freelancer-or-agency-india-honest-comparison.html</guid>
-<pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
-<dc:creator>TechAuditPros</dc:creator>
-<category>India</category>
-<description>SEO freelancer, consultant or agency in India? What each gives you, where each fails, and a fair rule for choosing.</description>
-<enclosure url="https://techauditpros.com/assets/images/library/inb-one-man-one-laptop.jpg" length="264870" type="image/jpeg"/>
-</item>
-<item>
-<title>SEO Cost in India: What the Price Actually Depends On</title>
-<link>https://techauditpros.com/blog/seo-cost-in-india-what-drives-the-price.html</link>
-<guid isPermaLink="true">https://techauditpros.com/blog/seo-cost-in-india-what-drives-the-price.html</guid>
-<pubDate>Mon, 07 Sep 2026 00:00:00 GMT</pubDate>
-<dc:creator>TechAuditPros</dc:creator>
-<category>India</category>
-<description>Why SEO prices in India differ so much for the same word: what packages contain, what moves the price and how to compare quotes.</description>
-<enclosure url="https://techauditpros.com/assets/images/library/inb-rupee-notes-closeup.jpg" length="721165" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

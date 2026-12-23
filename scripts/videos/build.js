@@ -74,7 +74,7 @@ for (const f of films) if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d[+-]\d\d:\d\d$/.test
 
 const cardOf = f => `<a class="wv-card" href="${f.url}"><span class="wv-pic"><img src="${f.img}-card.webp" alt="${esc(f.name + ': scene from the film')}" width="800" height="450" loading="lazy" decoding="async" /><i aria-hidden="true"></i><small>${clock(f.sec)}</small></span><span class="wv-k">${esc(f.topic)} · ${esc(f.place)}</span><strong>${esc(f.name)}</strong><span class="wv-q">${esc(f.q)}</span></a>`;
 const NOTE = 'The pictures in our films are AI-made, and the businesses and people in them are invented. The music in the story films is "Emotional Inspiring" by AtlasAudio, used under licence. Films with speaking people have their own AI-made voices and music.';
-const noteOf = f => f.voices ? 'The scenes, the voices and the music in this film are AI-made, and the business and the people in it are invented.' : NOTE.replace(/ The music in the story films is[\s\S]*$/, ' The music is "Emotional Inspiring" by AtlasAudio, used under licence.');
+const noteOf = f => f.tips ? 'The scenes and the music in this film are AI-made, and the people in it are invented. The words on the film were written by TechAuditPros.' : f.voices ? 'The scenes, the voices and the music in this film are AI-made, and the business and the people in it are invented.' : NOTE.replace(/ The music in the story films is[\s\S]*$/, ' The music is "Emotional Inspiring" by AtlasAudio, used under licence.');
 const CTA = (t, p) => `<div class="rwx-cta"><div><p class="rwx-cta-tag">Get found. Sell more. Run smarter.</p><h3>${esc(t)}</h3><p>${esc(p)}</p></div><div class="rwx-cta-btns"><a class="rwx-btn" href="${ZOHO}" target="_blank" rel="noopener">Start a Project</a><a class="rwx-btn ghost" href="${WA}" target="_blank" rel="noopener">WhatsApp us</a></div></div>`;
 
 films.forEach((f, n) => {
@@ -98,12 +98,12 @@ films.forEach((f, n) => {
 <article class="rwx-body wv-body">
   <h2 id="answer">${esc(f.q)}</h2>
   <div class="rwx-answer"><span class="tag">Short answer</span><p>${esc(f.a)}</p></div>
-  <h2 id="story">The story in words</h2>
+  <h2 id="story">${f.tips ? "The film in words" : "The story in words"}</h2>
   ${f.story.map(p => `<p>${esc(p)}</p>`).join('\n  ')}
   <blockquote class="wv-lines"><span>${f.voices ? "In the film you hear" : "On the screen you read"}</span>${f.words.map(w => `<p>${esc(w)}</p>`).join('')}</blockquote>
   <h2 id="list">${esc(f.h2)}</h2>
   <ul class="wv-list">${f.list.map(([a, b]) => `<li><strong>${esc(a)}</strong>${esc(b)}</li>`).join('')}</ul>
-  <figure class="rwx-fig"><img src="${f.img}-screen.webp" alt="${esc('Sample screen from the end of the film, made for ' + f.biz + ', an invented business')}" width="1200" height="675" loading="lazy" decoding="async" /><figcaption>A sample screen from the last part of the film. ${esc(f.biz)} is an invented business.</figcaption></figure>
+  <figure class="rwx-fig"><img src="${f.img}-screen.webp" alt="${esc((f.tips ? 'Sample screen from our guide, made for ' : 'Sample screen from the end of the film, made for ') + f.biz + ', an invented business')}" width="1200" height="675" loading="lazy" decoding="async" /><figcaption>${f.tips ? 'A sample screen from our guide.' : 'A sample screen from the last part of the film.'} ${esc(f.biz)} is an invented business.</figcaption></figure>
   <p class="wv-guide">Want the details? Our guide goes further: <a href="${f.guide.url}">${esc(f.guide.title)}</a>.</p>
   ${CTA('Does this sound like your day?', 'Tell us what goes wrong today. TechAuditPros is your trusted, authoritative partner for websites, software and search, in Kochi, Kerala, India.')}
   <h2 id="questions">Questions about this film</h2>

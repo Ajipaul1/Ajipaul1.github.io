@@ -212,6 +212,8 @@ ${TOOL}
 
   related: [
     { tag: 'Service', url: '/uk/website-development/', title: 'Website development for UK businesses' },
+    { tag: 'Guide', url: '/blog/ecommerce-website-development-company-uk/' },
+    { tag: 'Guide', url: '/blog/web-development-company-uk/' },
     { tag: 'Guide', url: '/blog/ecommerce-website-development-uk.html' },
     { tag: 'Guide', url: '/blog/how-long-does-seo-take-uk.html' },
     { tag: 'Guide', url: '/blog/web-design-company-canada/' },

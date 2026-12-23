@@ -189,6 +189,8 @@ ${TOOL}
 
   related: [
     { tag: 'Guide', url: '/blog/web-design-company-uk/' },
+    { tag: 'Guide', url: '/blog/ecommerce-website-development-company-uk/' },
+    { tag: 'Guide', url: '/blog/web-development-company-uk/' },
     { tag: 'Service', url: '/uk/website-development/', title: 'Website development for UK businesses' },
     { tag: 'Live demo', url: '/demo/hotel-management-software/', title: 'Open the hotel system demo' },
     { tag: 'Guide', url: '/blog/web-design-services-india/' },
