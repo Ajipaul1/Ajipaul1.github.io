@@ -2,6 +2,10 @@
 
 > TechAuditPros is an AI-first tech consultancy based in Kochi, Kerala, India. It builds custom ERP software, designs and develops websites, and grows businesses in search with SEO, AEO and GEO. It works with businesses in India and worldwide. Tagline: Get found. Sell more. Run smarter.
 
+## Facts
+
+- [Company facts](https://techauditpros.com/facts/): who TechAuditPros is, where it is based, the SEO free trial and ERP free trial terms, the monthly SEO plan prices in 5 countries and the starter website prices in 6 countries, on one page.
+
 ## Services
 
 - [ERP software](https://techauditpros.com/erp-software/): custom ERP software (TAP ERP) that puts stock, orders, jobs and billing in one system, with a login for every role.
