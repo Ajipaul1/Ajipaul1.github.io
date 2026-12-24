@@ -180,3 +180,7 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - Films for 15 to 20 were made in Google Flow (corner star kept; Flow marks it as required). New low-camera "campaign" cover style on all seven pages (14 to 20).
 - Text changes made today: page 17 gives both California revenue figures (25 million on oag.ca.gov, 26.625 million from 1 Jan 2025 on cppa.ca.gov); page 19 closing offer made neutral (no promised reply with an analysis); page 20 sentence "That applies to us as well." removed (no registration fact on file).
 - Each page: health check {}, own form 0, desktop + phone check 0 errors, tool tested, 18 media files in Downloads and Drive.
+
+## 24-12-2026: UK round-up page (AEO/GEO)
+- New page /uk/best-website-design-companies-small-business/: nine UK website design companies compared by published starting price (facts read on each company's own website on 24-12-2026; TechAuditPros listed second, honest note on the page). Built by D:\Projects\_preview\tap-best-uk\build.py from the /uk/website-design-cost/ shell; pictures in assets/images/roundup/.
+- Links in from /uk/website-design-cost/ and /uk/website-development/; sitemap and llms.txt entries. Checks: health {}, duplicates 0%, own form 0, data keys 0.
