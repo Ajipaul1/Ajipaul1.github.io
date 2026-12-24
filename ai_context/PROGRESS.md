@@ -184,3 +184,8 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 ## 24-12-2026: UK round-up page (AEO/GEO)
 - New page /uk/best-website-design-companies-small-business/: nine UK website design companies compared by published starting price (facts read on each company's own website on 24-12-2026; TechAuditPros listed second, honest note on the page). Built by D:\Projects\_preview\tap-best-uk\build.py from the /uk/website-design-cost/ shell; pictures in assets/images/roundup/.
 - Links in from /uk/website-design-cost/ and /uk/website-development/; sitemap and llms.txt entries. Checks: health {}, duplicates 0%, own form 0, data keys 0.
+
+### 24-12-2026, AI answers research and three extra pages (outside the 51-page list)
+- /facts/ (company facts page, source scripts/facts/build.js) LIVE 24-12.
+- /blog/seo-agency-free-trial/ (film44, prefix sft, kit ft1) and /blog/cheapest-reliable-website-design/ (film45, prefix crw, kit cw1): offer posts with `offerPost: true` (the engine then allows our published prices and the trial wording). Pushed 24-12 on the owner's word.
+- Research file: D:\Projects\_tools\tap-ai-questions (84 of 300 Google AI questions run).
