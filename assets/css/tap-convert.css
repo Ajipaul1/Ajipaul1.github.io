@@ -1,0 +1,163 @@
+/* TechAuditPros conversion layer (24 Dec 2026). Hand-written, pairs with assets/js/tap-convert.js.
+   Put on the pages by scripts/convert/convert_layer.py. Every class starts with "cv".
+   Why it exists: Clarity (11 to 24 Dec 2026) showed 8 in 10 visitors never scroll past the first screen,
+   so the offer, the proof and one clear action now sit on the first screen, and the offer follows the reader.
+   Parts: quick-start box (.cvq) · client row (.cv-trust) · strip under the homepage film (.cv-fold)
+          real-work panel (.cv-shots) · check-us card (.cv-check) · price chip (.cv-chip) · offer card (.cv-dock) */
+
+:root{ --cv-acc:#D9531E; --cv-acc2:#F0672B; --cv-ink:#07141F; --cv-font:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; }
+
+/* ---------- 1. quick-start box ---------- */
+.cvq{ margin:0; font-family:var(--cv-font); text-align:left; }
+.cvq__l{ display:block; margin:0 0 .5rem; font:500 .95rem/1.3 var(--cv-font); color:rgba(255,255,255,.92); }
+.cvq__box{ display:flex; align-items:stretch; height:3.6rem; padding:.3rem; border:1px solid rgba(255,255,255,.36); border-radius:.95rem; background:rgba(7,20,31,.58); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); transition:border-color .25s,box-shadow .25s; }
+.cvq__box:focus-within{ border-color:#fff; box-shadow:0 0 0 3px rgba(240,103,43,.38); }
+.cvq input{ flex:1 1 auto; min-width:0; width:100%; height:auto; margin:0; padding:0 .9rem; border:0; border-radius:.6rem; outline:0; background:transparent; box-shadow:none; font:400 1rem/1 var(--cv-font); color:#fff; }
+.cvq input::placeholder{ color:rgba(255,255,255,.64); opacity:1; }
+.cvq button{ flex:0 0 auto; display:inline-flex; align-items:center; gap:.55rem; margin:0; padding:0 1.25rem; border:0; border-radius:.7rem; background:linear-gradient(135deg,var(--cv-acc2),var(--cv-acc)); box-shadow:inset 0 1px 0 rgba(255,255,255,.28); font:600 .98rem/1 var(--cv-font); color:#fff; white-space:nowrap; cursor:pointer; transition:transform .25s,box-shadow .25s; }
+.cvq button:hover{ transform:translateY(-1px); box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 .7rem 1.6rem -.6rem rgba(217,83,30,.95); }
+.cvq button:focus-visible{ outline:2px solid #fff; outline-offset:2px; }
+.cvq button svg{ flex:none; width:1.05rem; height:1.05rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.cvq__fine{ margin:.55rem 0 0; font:400 .82rem/1.4 var(--cv-font); color:rgba(255,255,255,.74); }
+@media (max-width:520px){
+  .cvq__box{ flex-direction:column; height:auto; gap:.3rem; }
+  .cvq input{ height:3rem; }
+  .cvq button{ justify-content:center; height:3rem; }
+}
+
+/* ---------- 2. client row ---------- */
+.cv-trust{ display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.7rem; margin:0; font:500 .72rem/1.2 var(--cv-font); letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.66); }
+.cv-trust span{ flex:none; }
+.cv-trust img{ display:block; flex:none; width:auto; height:1.55rem; max-width:none; opacity:.86; }
+.svc__hero .cv-trust{ margin-top:1.7rem; }
+.cv-trust--ink{ color:rgba(7,20,31,.58); }
+.cv-trust--ink img{ filter:brightness(0); opacity:.66; }
+
+/* ---------- 3. homepage: the offer on the first screen, and a strip that shows there is more below ---------- */
+.cv-fold{ background:#fff; border-bottom:1px solid rgba(7,20,31,.08); }
+.cv-fold__in{ display:flex; align-items:center; justify-content:space-between; gap:.8rem 2rem; max-width:var(--x-max,98rem); min-height:4.5rem; margin:0 auto; padding:.7rem var(--x-pad,3.5rem); }
+.cv-fold__go{ display:inline-flex; align-items:center; gap:.5rem; flex:none; font:500 .95rem/1 var(--cv-font); color:var(--cv-ink) !important; text-decoration:none !important; white-space:nowrap; }
+.cv-fold__go svg{ width:1.15rem; height:1.15rem; fill:none; stroke:var(--cv-acc); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; animation:cv-nudge 1.8s ease-in-out infinite; }
+.cv-fold__go:hover{ color:var(--cv-acc) !important; }
+@keyframes cv-nudge{ 0%,100%{ transform:translateY(-2px); } 50%{ transform:translateY(3px); } }
+.cv-hero .cta--cv .x-free ~ .cvq .cvq__l{ display:none; }            /* while the gift pill is there, it is the label */
+@media (min-width:861px) and (min-aspect-ratio:13/10){
+  .x-hero.x-hero--ad.cv-hero{ height:calc(100vh - 4.5rem); height:calc(100svh - 4.5rem); min-height:34rem; }
+  .cv-hero .x-hero__say{ align-items:flex-end; gap:1rem 2.2rem; }
+  .x-hero--ad.cv-hero h1{ max-width:27em; font:400 clamp(1.2rem,1.75vw,1.9rem)/1.2 'Outfit',sans-serif; text-wrap:balance; }
+  .x-hero--ad.cv-hero .x-hero__lede{ display:block; margin:.55rem 0 0; max-width:40rem; font:400 clamp(.9rem,1.02vw,1.06rem)/1.45 'Outfit',sans-serif; color:rgba(255,255,255,.88); }
+  .x-hero--ad.cv-hero .cta--cv{ flex-direction:column; flex-wrap:nowrap; align-items:stretch; gap:.6rem; width:min(31rem,37vw); }
+  .cv-hero .cta--cv > .btn{ display:none; }                           /* the box is the one action here; the header keeps Grow My Business */
+  .cv-hero .cta--cv .x-free{ align-self:flex-start; max-width:100%; }
+  .cv-hero .cta--cv .x-free span{ white-space:normal; }
+  .cv-hero .cta--cv .x-free + .cvq, .cv-hero .cta--cv .x-free ~ .cvq{ margin-top:0; }
+  .cv-hero .x-turns,.cv-hero .x-pause{ margin-bottom:1.9rem; }
+}
+@media (max-width:860px),(max-aspect-ratio:13/10){
+  .cv-hero .cta--cv{ display:flex; flex-direction:column; align-items:stretch; gap:.8rem; }
+  .cv-hero .cta--cv .x-free{ align-self:flex-start; }
+  .cv-hero .cta--cv .btn--ghost{ display:none; }                      /* the box does the same job */
+  .cv-hero .cta--cv .btn--pri{ align-self:flex-start; }
+  .cv-fold__in{ justify-content:flex-start; min-height:0; padding-top:1rem; padding-bottom:1rem; }
+  .cv-fold__go{ display:none; }
+  .cv-fold .cv-trust img{ height:1.3rem; }
+}
+@media (prefers-reduced-motion:reduce){ .cv-fold__go svg{ animation:none; } }
+
+/* ---------- 4. real-work panel beside a headline ---------- */
+.cv-has-shots{ position:relative; }
+.cv-shots{ position:absolute; z-index:2; right:max(2rem,calc((100% - 92rem)/2 + 3.5rem)); top:50%; width:min(36vw,34rem); aspect-ratio:1/.9; transform:translateY(-47%); font-family:var(--cv-font); }
+.tap-new-hero .cv-shots{ right:max(2rem,5%); width:min(34vw,35rem); transform:translateY(-50%); }
+.cv-shot{ position:absolute; display:block; width:72%; margin:0; overflow:hidden; border:1px solid rgba(255,255,255,.18); border-radius:.75rem; background:#0B1C2B; box-shadow:0 1.8rem 3.6rem -1.2rem rgba(0,0,0,.7); opacity:0; animation:cv-in .9s cubic-bezier(.16,1,.3,1) forwards; }
+.cv-shot__bar{ display:flex; align-items:center; gap:.3rem; height:1.55rem; padding:0 .65rem; background:#10263A; }
+.cv-shot__bar i{ flex:none; width:.42rem; height:.42rem; border-radius:50%; background:rgba(255,255,255,.3); }
+.cv-shot__bar b{ margin-left:.5rem; overflow:hidden; font:400 .68rem/1 var(--cv-font); letter-spacing:.02em; white-space:nowrap; text-overflow:ellipsis; color:rgba(255,255,255,.66); }
+.cv-shot img{ display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:50% 0; }
+.cv-shot:nth-of-type(1){ left:0; top:0; z-index:1; animation-delay:.15s; }
+.cv-shot:nth-of-type(2){ right:0; top:22%; z-index:2; animation-delay:.3s; }
+.cv-shot:nth-of-type(3){ left:8%; top:47%; z-index:3; animation-delay:.45s; }
+.cv-shots__cap{ position:absolute; left:8%; right:0; bottom:-.4rem; margin:0; font:400 .86rem/1.4 var(--cv-font); color:rgba(255,255,255,.74); }
+.cv-shots__cap a{ color:#fff !important; text-decoration:underline; text-underline-offset:3px; }
+.cv-shots__tag{ position:absolute; z-index:4; right:0; top:-.2rem; display:inline-flex; align-items:center; gap:.5rem; padding:.6rem 1rem; border-radius:99px; background:#fff; box-shadow:0 .9rem 2rem -.7rem rgba(0,0,0,.6); font:500 .9rem/1.15 var(--cv-font); color:var(--cv-ink) !important; text-decoration:none !important; white-space:nowrap; }
+.cv-shots__tag b{ font-weight:700; color:var(--cv-acc); }
+.cv-shots__tag svg{ width:.95rem; height:.95rem; fill:none; stroke:var(--cv-acc); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; transition:transform .3s; }
+.cv-shots__tag:hover svg{ transform:translateX(.25rem); }
+@keyframes cv-in{ from{ opacity:0; transform:translateY(1.4rem); } to{ opacity:1; transform:none; } }
+@media (max-width:1180px){ .cv-shots{ display:none; } }
+@media (min-width:1181px){
+  .tap-new-hero.cv-has-shots .hero-side-text{ display:none; }                       /* the real work takes the place of the decorative words */
+  .svc__hero.cv-has-shots .w8 > *{ max-width:calc(100% - min(36vw,34rem) - 2.5rem); } /* the words keep clear of the panel */
+  .svc__hero.cv-has-shots h1{ font-size:clamp(2.6rem,3.1vw,3.75rem); }
+}
+@media (prefers-reduced-motion:reduce){ .cv-shot{ opacity:1; animation:none; } }
+
+/* ---------- 5. price chip under the buttons ---------- */
+.cv-chip{ display:inline-flex; align-items:center; gap:.6rem; margin:1.1rem 0 0; padding:.6rem 1.05rem; border:1px solid rgba(255,255,255,.3); border-radius:99px; background:rgba(255,255,255,.07); font:400 .96rem/1.25 var(--cv-font); color:#fff !important; text-decoration:none !important; transition:border-color .25s,background .25s; }
+.cv-chip b{ font-weight:600; color:#FFD9A8; }
+.cv-chip svg{ flex:none; width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .3s; }
+.cv-chip:hover{ border-color:#fff; background:rgba(255,255,255,.13); }
+.cv-chip:hover svg{ transform:translateX(.25rem); }
+.hero-main-content .cv-chip{ margin:4px 0 20px; }
+
+/* ---------- 6. "check us yourself" card ---------- */
+.cv-check{ margin:2.2rem 0 0; padding:1.3rem 1.5rem .6rem; border:1px solid rgba(255,255,255,.16); border-radius:1.1rem; background:linear-gradient(160deg,rgba(18,42,62,.82),rgba(8,24,38,.92)); box-shadow:0 2rem 4rem -1.6rem rgba(0,0,0,.65); font-family:var(--cv-font); color:#fff; text-align:left; }
+.cv-check__h{ margin:0 0 .2rem; font:600 1.15rem/1.25 var(--cv-font); color:#fff; }
+.cv-check__p{ margin:0 0 .8rem; font:400 .9rem/1.45 var(--cv-font); color:rgba(255,255,255,.74); }
+.cv-check a{ display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.74rem 0; border-top:1px solid rgba(255,255,255,.13); font:500 .98rem/1.25 var(--cv-font); color:#fff !important; text-decoration:none !important; }
+.cv-check a small{ display:block; margin-top:.18rem; font:400 .8rem/1.3 var(--cv-font); color:rgba(255,255,255,.64); }
+.cv-check a svg{ flex:none; width:1.05rem; height:1.05rem; fill:none; stroke:var(--cv-acc2); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .3s; }
+.cv-check a:hover svg{ transform:translateX(.3rem); }
+@media (min-width:1181px){
+  .cv-has-check{ position:relative; }
+  .cv-has-check .cv-check{ position:absolute; z-index:2; right:max(2rem,5%); top:50%; width:min(31vw,25rem); margin:0; transform:translateY(-50%); }
+  .cv-has-check .wu-hero-inner{ max-width:min(56%,46rem); }
+}
+
+/* ---------- 7. trial page: the application starts on the first screen ---------- */
+.svc__hero .cvq{ max-width:34rem; margin-top:1.9rem; }
+.svc__hero .cta--cvq{ margin-top:1rem; }
+.svc__hero .cta--cvq .btn--pri{ display:none; }
+.svc__hero .cta--cvq .btn--ghost{ height:2.9rem; padding:0 1.2rem; font-size:.98rem; }
+
+/* ---------- 8. WhatsApp line under a price ---------- */
+.cv-wa{ display:flex; align-items:center; gap:.5rem; width:fit-content; margin:1rem 0 0; font:500 .95rem/1.3 var(--cv-font); color:#0E7A40 !important; text-decoration:underline; text-underline-offset:3px; }
+.cv-wa svg{ flex:none; width:1.25rem; height:1.25rem; fill:#25D366; }
+
+/* ---------- 9. words people tapped that were not links ---------- */
+.cv-tap{ cursor:pointer; }
+.cv-tap:focus-visible{ outline:2px solid var(--cv-acc); outline-offset:4px; }
+
+/* ---------- 10. the offer card that follows the reader ---------- */
+.cv-dock{ position:fixed; z-index:940; left:1.25rem; bottom:1.25rem; box-sizing:border-box; width:min(23.5rem,calc(100vw - 2.5rem)); padding:1.05rem 1.15rem 1.1rem; border:1px solid rgba(7,20,31,.1); border-radius:1.1rem; background:#fff; box-shadow:0 1.4rem 3.2rem -1rem rgba(7,20,31,.4),0 .2rem .6rem rgba(7,20,31,.08); font-family:var(--cv-font); color:var(--cv-ink); text-align:left; opacity:0; visibility:hidden; transform:translateY(1.2rem); transition:opacity .45s ease,transform .55s cubic-bezier(.16,1,.3,1),visibility 0s .55s; }
+.cv-dock.is-on{ opacity:1; visibility:visible; transform:none; transition:opacity .45s ease,transform .55s cubic-bezier(.16,1,.3,1),visibility 0s; }
+.cv-dock__tag{ display:inline-flex; align-items:center; gap:.4rem; padding:.38rem .72rem; border-radius:99px; background:var(--cv-acc); font:600 .68rem/1 var(--cv-font); letter-spacing:.14em; text-transform:uppercase; color:#fff; }
+.cv-dock__tag svg{ width:.85rem; height:.85rem; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.cv-dock--xmas .cv-dock__tag{ background:linear-gradient(180deg,#D8262F,#A9141F); }
+.cv-dock__t{ margin:.7rem 1.4rem .9rem 0; font:500 1.03rem/1.36 var(--cv-font); color:var(--cv-ink); }
+.cv-dock__row{ display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1rem; }
+.cv-dock__go{ display:inline-flex; align-items:center; gap:.5rem; height:2.8rem; padding:0 1.15rem; border-radius:.7rem; background:linear-gradient(135deg,var(--cv-acc2),var(--cv-acc)); box-shadow:inset 0 1px 0 rgba(255,255,255,.28); font:600 .96rem/1 var(--cv-font); color:#fff !important; text-decoration:none !important; white-space:nowrap; transition:transform .25s,box-shadow .25s; }
+.cv-dock__go:hover{ transform:translateY(-1px); box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 .7rem 1.5rem -.6rem rgba(217,83,30,.9); }
+.cv-dock__go svg{ width:1rem; height:1rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.cv-dock__go .cv-s{ display:none; }
+.cv-dock__wa{ display:inline-flex; align-items:center; gap:.42rem; font:500 .92rem/1 var(--cv-font); color:#0E7A40 !important; text-decoration:none !important; white-space:nowrap; }
+.cv-dock__wa svg{ width:1.3rem; height:1.3rem; fill:#25D366; }
+.cv-dock__wa:hover{ text-decoration:underline !important; text-underline-offset:3px; }
+.cv-dock__x{ position:absolute; top:.5rem; right:.5rem; display:grid; place-items:center; width:2.1rem; height:2.1rem; margin:0; padding:0; border:0; border-radius:50%; background:transparent; color:rgba(7,20,31,.55); cursor:pointer; }
+.cv-dock__x:hover{ background:rgba(7,20,31,.07); color:var(--cv-ink); }
+.cv-dock__x svg{ width:.9rem; height:.9rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; }
+@media (max-width:760px){
+  .cv-dock{ left:0; right:0; bottom:0; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.3rem .8rem; width:auto; padding:.75rem .9rem calc(.75rem + env(safe-area-inset-bottom,0px)); border-width:1px 0 0; border-radius:1rem 1rem 0 0; box-shadow:0 -.6rem 1.8rem -.6rem rgba(7,20,31,.32); transform:translateY(100%); }
+  .cv-dock__tag{ grid-column:1; justify-self:start; }
+  .cv-dock__t{ grid-column:1; margin:0; font:500 .86rem/1.3 var(--cv-font); }
+  .cv-dock__row{ grid-column:2; grid-row:1 / span 2; flex-wrap:nowrap; gap:.6rem; }
+  .cv-dock__go{ height:2.9rem; padding:0 1rem; }
+  .cv-dock__go .cv-l{ display:none; } .cv-dock__go .cv-s{ display:inline; }
+  .cv-dock__wa{ display:grid; place-items:center; width:2.9rem; height:2.9rem; border:1px solid rgba(14,122,64,.3); border-radius:.7rem; }
+  .cv-dock__wa span{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  .cv-dock__x{ top:-1.05rem; right:.6rem; width:2rem; height:2rem; border:1px solid rgba(7,20,31,.1); background:#fff; box-shadow:0 .2rem .6rem rgba(7,20,31,.16); }
+  html.cv-dock-on .mobile-sticky-cta{ display:none !important; }     /* old pages: our bar takes the place of the old orange bar */
+  html.cv-dock-on .whatsapp-float,html.cv-dock-on .gmail-float,html.cv-dock-on .tidio-custom-float,html.cv-dock-on .back-to-top{ translate:0 -5.4rem; }
+  html.cv-dock-on .tapchat,html.cv-dock-on .tc-fab,html.cv-dock-on [class*="tapchat__tab"]{ translate:0 -4.6rem; }
+}
+@media (prefers-reduced-motion:reduce){ .cv-dock{ transition:opacity .2s; transform:none; } }
+@media print{ .cv-dock,.cv-fold__go,.cv-shots{ display:none !important; } }
