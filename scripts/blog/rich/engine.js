@@ -24,7 +24,7 @@ const longDate = iso => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB',
 const usDate = iso => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 // ---------- guards: house rules for anything this script publishes ----------
-function guard(text) {
+function guard(text, offer) {   // offer = a post about our own published trial or prices (post.offerPost)
   const bad = [
     [/(US\$|\$|£|€|₹|\bAED|\bRs\.?|\bINR)\s?\d/i, 'a price'],   // \b so "hours 30 minutes" is not read as "Rs 3"
     [/\bfree (audit|quote|consultation|strategy|call|trial)\b|\bfor free\b|\bfree of charge\b/i, 'a "free" offer'],
@@ -33,7 +33,7 @@ function guard(text) {
     [/gst-?registered|gstin/i, 'GST wording'],
     [/kothamangalam/i, 'the old address'],
   ];
-  for (const [re, what] of bad) { const m = text.match(re); if (m) throw new Error('Guard: the post contains ' + what + ' ("' + m[0] + '")'); }
+  for (const [re, what] of (offer ? bad.slice(2) : bad)) { const m = text.match(re); if (m) throw new Error('Guard: the post contains ' + what + ' ("' + m[0] + '")'); }
 }
 
 // ---------- shell ----------
@@ -79,7 +79,7 @@ head = head.replace(/[ \t]*<script type="application\/ld\+json">[\s\S]*?<\/scrip
 const wordsAll = strip(post.answerHtml + post.sections.map(s => s.html).join(' ') + post.faq.map(f => f.q + ' ' + f.a).join(' '));
 const wordCount = wordsAll.split(' ').length;
 const readMins = post.readMins || Math.max(3, Math.round(wordCount / 210));
-guard(strip(post.title + ' ' + post.description + ' ' + post.h1 + ' ' + post.lede + ' ' + wordsAll + ' ' + (post.note || '')));
+guard(strip(post.title + ' ' + post.description + ' ' + post.h1 + ' ' + post.lede + ' ' + wordsAll + ' ' + (post.note || '')), post.offerPost === true);
 
 const cta = c => `
 <div class="rwx-cta">

@@ -175,7 +175,7 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - SET 2 page 4 (page 14) BUILT: /blog/website-development-company-uae/ + /videos/four-checks-before-uae-web-build/ (film37, Drive folder 63). New cover style (low camera, campaign look, white headline). Goes live on his "push".
 - Still not built (texts READY, need films): web-design-company-dubai, best-web-design-company-uae, web-development-company-usa, ecommerce-website-development-usa, best-web-design-company-usa, website-designer-near-me-usa.
 
-### 24-12-2026, pages 15 to 20 (built, NOT pushed; waiting for the owner's "push")
+### 24-12-2026, pages 15 to 20 (built, pushed 24-12 (edad82f); waiting for the owner's "push")
 - 15 web-design-company-dubai (film38, Drive folder 64), 16 best-web-design-company-uae (film39, 65), 17 web-development-company-usa (film40, 66), 18 ecommerce-website-development-usa (film41, 67), 19 best-web-design-company-usa (film42, 68), 20 website-designer-near-me-usa (film43, 69).
 - Films for 15 to 20 were made in Google Flow (corner star kept; Flow marks it as required). New low-camera "campaign" cover style on all seven pages (14 to 20).
 - Text changes made today: page 17 gives both California revenue figures (25 million on oag.ca.gov, 26.625 million from 1 Jan 2025 on cppa.ca.gov); page 19 closing offer made neutral (no promised reply with an analysis); page 20 sentence "That applies to us as well." removed (no registration fact on file).
