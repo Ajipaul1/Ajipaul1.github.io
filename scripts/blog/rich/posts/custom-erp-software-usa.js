@@ -109,6 +109,7 @@ ${fig(3, 'AI-made picture of the same woman laughing at the open wooden door of 
     {
       id: 'in-writing', toc: 'Seven points in writing', h2: 'What should a custom ERP contract say?',
       html: `
+${fig(5, 'AI-made picture of the same woman at a wooden table in her beach shop handing a signed paper agreement to a software developer, an open laptop on the table, surfboards and shelves of shop stock behind them and the ocean through the open door.', 'The agreement comes before the code. Seven points, signed, on the table.')}
 <p>Seven points. Ask every developer for them, in writing, before any work begins. A good developer will not be surprised by any of them.</p>
 <div class="rwx-tablewrap">
 <table class="rwx-table">
@@ -134,7 +135,6 @@ ${TOOL}
       html: `
 <p>Two things are particular to the United States, and both should be on the first page of the plan.</p>
 <p><strong>Sales tax, state by state.</strong> The Streamlined Sales Tax Governing Board, the body behind a sales tax agreement that twenty-four states have adopted, explains that many states have laws that require a seller with no physical presence in the state to collect sales tax once its sales pass a threshold. The thresholds are not the same everywhere. Many states count sales or the number of transactions, and some count both. A custom system should total your sales for each state, warn you before you reach a threshold, and work out tax from the delivery address.</p>
-${fig(4, 'AI-made picture of the same woman dancing hula on a beach at sunset in a red top, a long ti-leaf skirt, a flower crown and a flower lei, arms in a graceful movement, with tiki torches, palm trees and the golden sun over the ocean behind her.', 'Every island has its own steps. Every state has its own sales tax rules, and the system must know them.')}
 <p><strong>Records, for years.</strong> The Internal Revenue Service sets out how long records should be kept, and the system must be able to open an old invoice for that long.</p>
 <div class="rwx-tablewrap">
 <table class="rwx-table">

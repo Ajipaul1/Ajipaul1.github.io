@@ -126,7 +126,7 @@ ${fig(3, 'AI-made picture of the same woman sitting in a red leather booth of he
 <li><strong>Keep what works.</strong> If your accountant is happy with the accounting software, keep it and connect the new part to it.</li>
 <li><strong>Run both for one month.</strong> Old way and new way side by side, until the totals agree.</li>
 </ol>
-${fig(4, 'AI-made picture of the same woman at the diner counter serving a slice of cherry pie to a smiling couple seated on red stools, sunlight through the windows and the desert outside.', 'Time back for the people at the counter. That is the point of the software.')}
+${fig(5, 'AI-made picture of the same woman at the chrome counter of her diner taking an order on a tablet, a small receipt printer and a card reader beside her, a smiling customer on a red stool and the desert outside the windows.', 'One order, typed once, on a tablet. No slips to copy at night.')}
 <p>After that month you will know two things: whether the system fits the way you work, and which part to add next.</p>`,
     },
     {
