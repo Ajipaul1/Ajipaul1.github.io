@@ -173,6 +173,7 @@ ${fig(4, 'AI-made picture of the same woman dancing hula on a beach at sunset in
   related: [
     { tag: 'Service', url: '/us/erp/', title: 'Custom ERP software development for US businesses' },
     { tag: 'Guide', url: '/blog/cloud-erp-software-usa/' },
+    { tag: 'Guide', url: '/blog/erp-software-for-small-business-usa/' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Try the tire distributor ERP demo' },
     { tag: 'Offer', url: '/erp-free-trial/', title: 'A two-week trial of the software' },
     { tag: 'Guide', url: '/blog/how-to-choose-erp-software.html' },
