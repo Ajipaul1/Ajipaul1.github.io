@@ -153,7 +153,7 @@ const CITIES = [
     hreflangName: 'Calicut',
     title: 'SEO Agency in Calicut (Kozhikode) &amp; Website Development | TechAuditPros',
     desc: 'Search and website development for Calicut and Kozhikode businesses, from a team based in Kochi &mdash; close enough to meet, with weekly progress you can click through.',
-    h1: 'SEO and Websites for <span>Calicut Businesses.</span>',
+    h1: 'SEO Agency for <span>Calicut and Kozhikode Businesses.</span>',
     sub: 'Calicut has real search demand and unusually little serious competition for it &mdash; the terms here are among the least contested anywhere in our India data. For a local business that is an opening that will not stay open.',
     eyebrow: 'Calicut &amp; Kozhikode',
     lead: 'in-kerala-tall-building-street',
@@ -162,10 +162,10 @@ const CITIES = [
       { h: 'An opening that is genuinely open', p: 'Most local search markets are crowded. This one is not yet. The businesses currently ranking for the terms that matter here are largely doing so on the strength of a directory listing and an incomplete profile rather than on a page anybody built deliberately. That is a low bar, and clearing it is mostly work you can do without paying anyone.', kind: 'lead' },
       { h: 'Start with the free things, in this order', p: 'A complete Google Business Profile with the right categories, real photographs and current hours. The same business details everywhere they appear. A steady habit of asking for a review after every completed job. And written answers to the questions your customers already ask you on the phone. That is the whole starting playbook, it costs nothing but attention, and in this market it moves more than paid work does.', kind: 'free' },
       { h: 'Then a page that answers rather than boasts', p: 'Once the profile is right, the differentiator is a page that actually says what you do, for whom, where and what it involves. Specific beats polished. It is also what gets you quoted by AI answers, which increasingly decide what a buyer sees before they reach any list of results.', kind: 'page' },
-      { h: 'And we are two hours away', p: 'We are in Kochi. For a Calicut business that means the people building your system can come and see how you actually work. Not essential, and genuinely useful for the first conversation about something that will run your business.', kind: 'near' },
+      { h: 'We are in Kochi, and we say so', p: 'We are in Kochi, in the same state. For a Calicut business that means the people building your system can come and see how you actually work. Not essential, and genuinely useful for the first conversation about something that will run your business.', kind: 'near' },
     ],
     faqs: [
-      { q: 'Do you work with businesses in Calicut and Kozhikode?', a: 'Yes. We are based in Kochi, roughly two hours away, so we can meet in person &mdash; which is the part a Bangalore or Mumbai supplier cannot offer a Calicut business. Day-to-day work runs the same way as for every client: a weekly staging URL and a written monthly report.' },
+      { q: 'Do you work with businesses in Calicut and Kozhikode?', a: 'Yes. We are based in Kochi, in the same state, so we can meet in person &mdash; which is the part a Bangalore or Mumbai supplier cannot offer a Calicut business. Day-to-day work runs the same way as for every client: a weekly staging URL and a written monthly report.' },
       { q: 'What should a Calicut business do first?', a: 'The free things, in order: a complete Google Business Profile with correct categories, real photographs and current hours; identical business details everywhere they appear; a habit of asking for a review after every job; and written answers to the questions customers already ask you. In this market that moves more than paid work does.' },
       { q: 'Is SEO in Calicut competitive?', a: 'Less than almost anywhere else in our India data. The businesses currently ranking here are mostly doing so on a directory listing and an incomplete profile rather than on a page anyone built deliberately. That is a low bar, and it will not stay low.' },
       { q: 'Do you build websites and ERP too, or only search?', a: 'All three. Websites on Next.js and React, custom ERP for stock, orders and job costing, and search including AI-answer visibility. Most Calicut businesses start with whichever is costing them most and add the others later.' },
@@ -272,4 +272,6 @@ for (const c of CITIES) {
   L.write('in/' + c.slug + '/index.html', s);
   console.log('  /in/' + c.slug + '/  ' + c.name);
 }
+// the Calicut page carries a richer body (tables, check tool, 10 questions): put it back after every rewrite
+require('./calicut_upgrade.js').run();
 console.log(CITIES.length + ' India city pages written from their own keyword clusters');

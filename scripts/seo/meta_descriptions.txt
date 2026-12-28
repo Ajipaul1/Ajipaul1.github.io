@@ -115,7 +115,7 @@ blog/why-your-website-is-slow-on-indian-mobile-data-five-fixes.html | Why your w
 blog/wordpress-website-done-properly.html | When WordPress is a good choice, how to keep it fast and secure, how many plugins is too many, and when to use something else.
 ca/erp/index.html | Custom ERP software for Canadian businesses: stock, orders, finance and daily work in one system, designed around how you run.
 ca/seo-services/index.html | Local SEO, technical SEO, AEO and GEO for Canadian businesses: show up on Google and get cited by AI assistants.
-in/calicut/index.html | Search and website development for Calicut and Kozhikode businesses, from a team in Kochi, with weekly progress you can open.
+in/calicut/index.html | SEO agency for Calicut and Kozhikode businesses, based in Kochi: how Google ranks local firms, a 30-day plan and a 10-point check.
 in/kerala/index.html | Looking for a freelance SEO expert in Kerala? Meet a Kochi team with a developer, a search specialist and a systems engineer.
 in/lucknow/index.html | Website development and search for Lucknow businesses, built in code and handed over to you, with weekly progress you can open.
 in/mumbai/index.html | SEO, online stores, websites and custom ERP for Mumbai, Navi Mumbai and Thane, from a Kochi team that tells you when to hire locally.

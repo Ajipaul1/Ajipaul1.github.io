@@ -204,3 +204,10 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - /blog/best-seo-agency-abu-dhabi/ (bsa, kit ae5, film46), /blog/best-seo-agency-dubai/ (bsd, ae6, film47), /blog/seo-services-uae/ (sua, ae7, film48), /blog/digital-marketing-agency-uae/ (dma, ae8, film49), /blog/seo-agency-dubai/ (sad, ae9, film50); each with a tool, three sample screens, a 15-second tips film and a film page under /videos/.
 - Films and cover pictures were made in Google Flow (films 65 credits each, pictures 0 credits); the five pages link to each other, and four older UAE web guides link to them.
 - Closing offers use the saved reply wording (within 1 working day, 30-minute call). 26 pages left: India ERP 6, India SEO 5, US ERP 5, Canada ERP 5, Canada SEO 5.
+
+### 28-12-2026, /in/calicut/ made stronger (no new blog page for "seo agency in calicut")
+- Why: Search Console showed /in/calicut/ already appears for "seo agency in calicut" (position 37.6, 0 clicks). A second page on the same keyword would compete with it.
+- What: scripts/country-pages/calicut_upgrade.js rewrites the body of the built page: AI-made picture (labelled), short-version box, three tables, 10-point check tool, 10 questions with FAQPage data, Google sources, new h1 and description, own share picture. in_city.js calls it at its end. Description also changed in scripts/seo/meta_descriptions.txt.
+- Fact fix: "two hours away" removed (not true); now "in the same state".
+- After any rewrite of the India city pages: calicut_upgrade.js, then convert_layer.py, then page_health.py.
+- Checks: h1 1, 5 data blocks valid, no overflow on phone, tool and questions tested, duplicate check 3%, page_health clean, convert layer 0 changes.
