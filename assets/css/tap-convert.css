@@ -195,3 +195,12 @@
   dialog#enquiry.tq .tq__send{ position:sticky !important; bottom:6px; z-index:3; height:50px !important; margin-top:14px !important; box-shadow:0 -16px 14px 2px #fff,0 10px 24px rgba(217,83,30,.3) !important; }
 }
 
+/* the "found on Google" line above the footer of every page (28 Dec 2026) */
+.cv-found{ margin:0; padding:30px 22px; background:#FFF4EE; border-top:3px solid #D9531E; font-family:inherit; }
+.cv-found__in{ max-width:1120px; margin:0 auto; display:flex; flex-wrap:wrap; gap:16px 28px; align-items:center; justify-content:space-between; }
+.cv-found p{ margin:0; flex:1 1 440px; font-size:19px; line-height:1.55; color:#0B2036; }
+.cv-found p b{ font-weight:800; font-size:21px; background:linear-gradient(transparent 58%,#FFC9AE 58%); padding:0 2px; }
+.cv-found a{ display:inline-flex; align-items:center; gap:10px; min-height:50px; padding:12px 24px; border-radius:11px; background:#D9531E; color:#fff !important; font-size:19px; font-weight:800; text-decoration:none !important; white-space:nowrap; box-shadow:0 10px 24px rgba(217,83,30,.25); }
+.cv-found a:hover{ background:#BF4516; } .cv-found a:focus-visible{ outline:3px solid #0B2036; outline-offset:3px; }
+.cv-found a svg{ width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+@media (max-width:640px){ .cv-found{ padding:24px 18px; } .cv-found p{ font-size:17.5px; flex-basis:100%; } .cv-found p b{ font-size:19px; } .cv-found a{ width:100%; justify-content:center; } }

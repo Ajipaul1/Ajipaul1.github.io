@@ -32,7 +32,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 CHECK = '--check' in sys.argv
 GUARD = '--no-clarity-guard' not in sys.argv   # on since 28 Dec 2026 (his yes); scripts/seo/add_clarity.js carries the same guard
 SKIP_DIRS = {'.git', 'node_modules', 'archive', 'scripts', 'api', 'quote'}
-VER = '2'
+VER = '3'
 CSS = '<link rel="stylesheet" href="/assets/css/tap-convert.css?v=%s">' % VER
 JS = '<script src="/assets/js/tap-convert.js?v=%s" defer></script>' % VER
 CSS_RE = re.compile(r'<link rel="stylesheet" href="/assets/css/tap-convert\.css\?v=[^"]*">\r?\n?')
@@ -180,6 +180,15 @@ def seotrial(s, notes):
 
 PAGES = {'index.html': home, 'in/index.html': india, 'website-design/index.html': webdesign,
          'why-us/index.html': whyus, 'seo-free-trial/index.html': seotrial}
+# 8. the "found on Google" line, on every page that has the site footer (owner's words of 28 Dec 2026:
+#    "if Google suggested this page, this is a sign we do good work ... highlight that too"). tap-convert.js changes the
+#    word Google to the visitor's real source when that is Bing or an AI assistant.
+FOUND = ('<section class="cv-found" aria-label="Found on Google"><div class="cv-found__in">'
+         '<p><b>Did <span data-cv-src>Google</span> suggest this page to you?</b> That is a sign that we do good work. '
+         'We can do the same for your business.</p>'
+         '<a href="/contact/#enquiry">Grow My Business' + ARR + '</a></div></section>')
+FOUND_AT = re.compile(r'<footer\b')
+FOUND_SKIP = {'404.html'}
 EMPTY_TS = re.compile(r'<div class="trust-strip">\s*</div>')
 TS_BLOCK = re.compile(r'<!--cv:trust-->.*?<!--/cv:trust-->', re.S)
 
@@ -218,6 +227,9 @@ def run():
             block = '<!--cv:trust-->' + trust() + '<!--/cv:trust-->'
             s = TS_BLOCK.sub(lambda m: block, s)
             s = EMPTY_TS.sub(lambda m: '<div class="trust-strip">' + block + '</div>', s)
+            # 8. the found-on-Google line
+            if rel not in FOUND_SKIP and FOUND_AT.search(s):
+                s = put(s, 'found', FOUND, FOUND_AT, 'before')
             anchors += [rel + ': ' + n for n in notes]
             if s != src:
                 changed.append(rel)

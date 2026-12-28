@@ -143,3 +143,15 @@
   }
   if (d.readyState === 'complete') dock(); else w.addEventListener('load', dock);
 })();
+
+/* the "found on Google" line: name the visitor's real source when it is Bing or an AI assistant (28 Dec 2026) */
+(function () {
+  try {
+    var h = (document.referrer.match(/^https?:\/\/([^\/]+)/i) || [])[1] || '', n = '';
+    if (/(^|\.)bing\.com$/i.test(h)) n = 'Bing';
+    else if (/chatgpt\.com|openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai/i.test(h)) n = 'an AI assistant';
+    if (!n) return;
+    var set = function () { var e = document.querySelectorAll('[data-cv-src]'); for (var i = 0; i < e.length; i++) e[i].textContent = n; };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', set); else set();
+  } catch (e) {}
+})();
