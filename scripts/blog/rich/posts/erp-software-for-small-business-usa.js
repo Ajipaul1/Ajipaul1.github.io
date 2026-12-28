@@ -152,6 +152,7 @@ ${fig(4, 'AI-made picture of the same woman at the diner counter serving a slice
   related: [
     { tag: 'Service', url: '/us/erp/', title: 'ERP software for US businesses' },
     { tag: 'Guide', url: '/blog/custom-erp-software-usa/' },
+    { tag: 'Guide', url: '/blog/erp-software-for-manufacturing-usa/' },
     { tag: 'Guide', url: '/blog/cloud-erp-software-usa/' },
     { tag: 'Live demo', url: '/demo/quotation-software/', title: 'Try the quotation software demo' },
     { tag: 'Offer', url: '/erp-free-trial/', title: 'A two-week trial of the software' },
