@@ -15,8 +15,8 @@ The look and the behaviour are two hand-written files: assets/css/tap-convert.cs
 This script only puts them on the pages. Safe to run again: every block it writes sits between
 <!--cv:NAME--> and <!--/cv:NAME--> and is replaced, never doubled.
 
- 1. Every public page: the stylesheet and the script. Only with --clarity-guard (off for now): a guard
-    in the Clarity tag so local previews and our own visits (?tap_internal=1) are no longer counted.
+ 1. Every public page: the stylesheet and the script, and a guard in the Clarity tag so local previews,
+    our own visits (?tap_internal=1) and automated browsers are not counted (--no-clarity-guard leaves it out).
  2. Homepage: the gift pill and a one-box "Get My Free 2 Weeks" form become the one action of the first
     screen; a white strip with the client names under the film shows there is more below.
  3. /in/ : real client websites beside the headline, the starter price, client names.
@@ -30,7 +30,7 @@ import io, os, re, struct, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 CHECK = '--check' in sys.argv
-GUARD = '--clarity-guard' in sys.argv
+GUARD = '--no-clarity-guard' not in sys.argv   # on since 28 Dec 2026 (his yes); scripts/seo/add_clarity.js carries the same guard
 SKIP_DIRS = {'.git', 'node_modules', 'archive', 'scripts', 'api', 'quote'}
 VER = '2'
 CSS = '<link rel="stylesheet" href="/assets/css/tap-convert.css?v=%s">' % VER
@@ -47,11 +47,11 @@ SHOTS = [('oneiro', 'oneirointeriors.in', 'Oneiro Interiors website, designed an
 
 # the guard that goes into the Clarity tag (kept the same in scripts/seo/add_clarity.js)
 CL_FIND = re.compile(r'(\(function\(c,l,a,r,i,t,y\)\{\s*)(c\[a\]=c\[a\]\|\|function\(\)\{\(c\[a\]\.q=c\[a\]\.q\|\|\[\]\)\.push\(arguments\)\};)')
-CL_GUARD = ('/* local previews and our own visits are not counted: open any page once with ?tap_internal=1 (0 to undo) */'
-            'try{var h=l.location.hostname,q=l.location.search,S=c.localStorage;'
+CL_GUARD = ('/* local previews, our own visits and automated browsers are not counted: open any page once with ?tap_internal=1 (0 to undo) */'
+            'try{var h=l.location.hostname,q=l.location.search,S=c.localStorage,n=c.navigator||{};'
             'if(/[?&]tap_internal=1/.test(q))S.setItem("tap_internal","1");'
             'if(/[?&]tap_internal=0/.test(q))S.removeItem("tap_internal");'
-            'if(h==="localhost"||h==="127.0.0.1"||h==="[::1]"||S.getItem("tap_internal")==="1"){c[a]=function(){};return;}}catch(e){}\n ')
+            'if(h==="localhost"||h==="127.0.0.1"||h==="[::1]"||S.getItem("tap_internal")==="1"||n.webdriver||/bot[/]|crawl|spider|headless|lighthouse|pagespeed|gtmetrix|pingdom|phantomjs|slurp/i.test(n.userAgent||"")){c[a]=function(){};return;}}catch(e){}\n ')
 
 
 def png_size(rel):
@@ -204,7 +204,7 @@ def run():
             i = s.rfind('</head>'); s = s[:i] + CSS + '\n' + s[i:]
             j = s.rfind('</body>'); s = s[:j] + JS + '\n' + s[j:]
             # 1b. Clarity guard
-            if GUARD and 'clarity.ms/tag' in s:      # off by default: scripts/seo/add_clarity.js must carry the same tag first
+            if GUARD and 'clarity.ms/tag' in s:      # the same guard is in scripts/seo/add_clarity.js for new pages
                 if 'tap_internal' not in s:
                     s2 = CL_FIND.sub(lambda m: m.group(1) + CL_GUARD + m.group(2), s, 1)
                     if s2 == s:

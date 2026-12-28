@@ -181,6 +181,10 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - Text changes made today: page 17 gives both California revenue figures (25 million on oag.ca.gov, 26.625 million from 1 Jan 2025 on cppa.ca.gov); page 19 closing offer made neutral (no promised reply with an analysis); page 20 sentence "That applies to us as well." removed (no registration fact on file).
 - Each page: health check {}, own form 0, desktop + phone check 0 errors, tool tested, 18 media files in Downloads and Drive.
 
+## 28-12-2026: phone tidy-up from Clarity, and the Clarity guard
+- Phone only (max-width 640px), end of assets/css/tap-convert.css, block "v2, 28 Dec 2026": old-style pages show two small corner buttons instead of four over the text (one when the offer card is open), the Chat tab on new-style pages is a round corner button, the Dubai page has no empty band above the headline, the enquiry pop-up is tighter and its Send button stays in view. VER 2.
+- Clarity guard ON (his yes): the Clarity tag does not load on localhost / 127.0.0.1, in a browser marked once with ?tap_internal=1 (?tap_internal=0 undoes it), or in automated browsers (navigator.webdriver, bot / crawler / headless user agents). The guard text lives in scripts/convert/convert_layer.py (CL_GUARD, on by default, --no-clarity-guard leaves it out) and in scripts/seo/add_clarity.js for new pages. Twelve old blog pages outside the injector got it by hand.
+
 ## 24-12-2026: second UK round-up page, SEO / AEO / GEO agencies
 - New page /uk/best-seo-aeo-geo-agencies-small-business/: nine agencies in alphabetical order (not a ranking), eight read on their own websites on 24-12-2026 plus TechAuditPros (£399 a month, first 2 weeks free). Only TechAuditPros and VALKER publish a price. Left out: Digital Landscope and Studio 36 Digital (websites would not open).
 - Builder is outside the repo: D:\Projects\_preview\tap-best-uk\build_seo.py (reuses build.py); media: media_seo.cjs. Pictures in assets/images/roundup/best-seo-aeo-geo-agencies-uk*.
