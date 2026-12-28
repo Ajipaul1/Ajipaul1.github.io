@@ -205,6 +205,7 @@ module.exports = {
     { tag: 'Service', url: '/us/erp/', title: 'Custom ERP for US businesses' },
     { tag: 'Service', url: '/erp-software/', title: 'ERP software by TechAuditPros' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Try the tire distributor ERP demo' },
+    { tag: 'Guide', url: '/blog/custom-erp-software-usa/' },
     { tag: 'Guide', url: '/blog/what-is-cloud-erp.html' },
     { tag: 'Guide', url: '/blog/how-to-choose-erp-software.html' },
     { tag: 'Our work', url: '/results/viraat-marine-erp/', title: 'An ERP for a shipyard' },
