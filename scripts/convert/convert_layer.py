@@ -32,7 +32,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 CHECK = '--check' in sys.argv
 GUARD = '--clarity-guard' in sys.argv
 SKIP_DIRS = {'.git', 'node_modules', 'archive', 'scripts', 'api', 'quote'}
-VER = '1'
+VER = '2'
 CSS = '<link rel="stylesheet" href="/assets/css/tap-convert.css?v=%s">' % VER
 JS = '<script src="/assets/js/tap-convert.js?v=%s" defer></script>' % VER
 CSS_RE = re.compile(r'<link rel="stylesheet" href="/assets/css/tap-convert\.css\?v=[^"]*">\r?\n?')

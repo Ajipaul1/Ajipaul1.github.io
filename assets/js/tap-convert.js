@@ -122,6 +122,7 @@
     function paint() {
       var on = shown && !rest && !closed;
       el.classList.toggle('is-on', on); root.classList.toggle('cv-dock-on', on);
+      root.style.setProperty('--cv-dock-h', (on ? el.offsetHeight : 0) + 'px'); // v2: the phone chat button sits just above the card
       el.inert = !on;
     }
     function show() { if (shown || closed) return; var pop = d.getElementById('enquiry'); if (pop && pop.open) return; shown = true; paint(); ev('dock_shown', v.id); }

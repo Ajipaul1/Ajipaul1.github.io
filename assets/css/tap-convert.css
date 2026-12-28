@@ -161,3 +161,37 @@
 }
 @media (prefers-reduced-motion:reduce){ .cv-dock{ transition:opacity .2s; transform:none; } }
 @media print{ .cv-dock,.cv-fold__go,.cv-shots{ display:none !important; } }
+
+/* ---- v2, 28 Dec 2026: phone tidy-up, from the Clarity recordings of 24 to 28 Dec 2026. On phones four round buttons plus the offer
+   card sat on top of the text of the pages Google sends people to (/in/, /ae/dubai/), the Chat tab cut the ends of the first lines,
+   and the one visitor who opened the enquiry pop-up closed it after two seconds: its Send button was below the screen. ---- */
+@media (max-width:640px){
+  /* old-style pages: two small buttons in the corner, not four over the text. Email stays in the top bar. */
+  .gmail-float,.back-to-top{ display:none !important; }
+  .whatsapp-float{ right:12px !important; bottom:14px !important; width:46px !important; height:46px !important; }
+  .tidio-custom-float{ right:66px !important; bottom:14px !important; width:46px !important; height:46px !important; }
+  .tidio-custom-float img{ width:32px !important; height:32px !important; }
+  .tidio-custom-float .tap-chat-tip{ display:none !important; }
+  /* new-style pages: the Chat tab leaves the middle of the reading column and becomes a round button in the corner */
+  .tap-chat-fab{ top:auto !important; right:12px !important; bottom:14px !important; display:grid !important; place-items:center; width:46px; height:46px; padding:0 !important; border-radius:50% !important; transform:none !important; box-shadow:0 6px 18px rgba(7,20,31,.3) !important; }
+  .tap-chat-fab span{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  .tap-chat-fab svg{ width:22px !important; height:22px !important; transform:none !important; }
+  /* offer card open: it carries WhatsApp itself, so one chat button sits just above it */
+  html.cv-dock-on .whatsapp-float{ display:none !important; }
+  html.cv-dock-on .tidio-custom-float,html.cv-dock-on .tap-chat-fab{ translate:none !important; right:12px !important; bottom:calc(var(--cv-dock-h,7.4rem) + 26px) !important; }
+  /* Dubai page: no empty band above the headline, so the button is on the first screen */
+  section.dxh{ min-height:0 !important; align-items:start !important; padding-top:1rem !important; }
+  section.dxh .dxh-text{ padding-top:.6rem !important; }
+  /* enquiry pop-up: tighter, and Send stays in view */
+  dialog#enquiry.tq .tq__main{ padding-top:18px !important; padding-bottom:14px !important; }
+  dialog#enquiry.tq .tq__form h2{ margin-bottom:12px !important; font-size:27px !important; }
+  dialog#enquiry.tq .tq__chips{ gap:6px !important; }
+  dialog#enquiry.tq .tq__chip span{ height:32px !important; padding:0 11px !important; font-size:13.5px !important; }
+  dialog#enquiry.tq .tq__row,dialog#enquiry.tq .tq__one,dialog#enquiry.tq .tq__extra{ margin-top:11px !important; }
+  dialog#enquiry.tq .tq__row{ gap:10px !important; }
+  dialog#enquiry.tq legend,dialog#enquiry.tq .tq__fld>span{ margin-bottom:5px !important; }
+  dialog#enquiry.tq .tq__fld input,dialog#enquiry.tq .tq__fld select{ height:44px !important; }
+  dialog#enquiry.tq .tq__fld textarea{ height:58px !important; min-height:52px !important; }
+  dialog#enquiry.tq .tq__send{ position:sticky !important; bottom:6px; z-index:3; height:50px !important; margin-top:14px !important; box-shadow:0 -16px 14px 2px #fff,0 10px 24px rgba(217,83,30,.3) !important; }
+}
+
