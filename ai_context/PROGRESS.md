@@ -225,3 +225,10 @@ Each page has its own shape and its own Canadian facts read at the official sour
 | /blog/local-seo-canada/ | Google's three local factors + Canadian details; feeds /ca/seo-services/, does not compete with it | 2027 holiday-hours table with a Quebec filter |
 
 Kit helpers added (D:\Projects\_tools\tap-blog-kit): `pagebuild-nofilm.sh` (routine for a page without a film), `inpics.sh` (inside pictures to webp), `media-nofilm.py` (media folder without a film).
+
+## 28-12-2026: the name with spaces, and the tagline, for AI answers
+
+- Checked first: Google AI Mode and ChatGPT already name TechAuditPros for "tech audit pros" and for the tagline in its exact form; Google AI Mode does NOT for the loose wording "get found sell more and run smarter whose tagline" (it says no single company uses it). The site wrote "Tech Audit Pros" 0 times.
+- /facts/ (scripts/facts/build.js): new row "Also written", a fuller "Tagline" row, and two new questions (same company as Tech Audit Pros; whose tagline). Nine questions, each equal to the page text.
+- scripts/seo/add_profiles.js step 1b: the company node that carries the tagline and the WebSite node now list alternateName "Tech Audit Pros", "TechAudit Pros", "Tech Audit Pro", "TechAuditPro" (248 nodes on 245 pages). Safe to repeat; `--check` counts what is missing.
+- llms.txt: the header line says what each part of the tagline means and how the name is also written.

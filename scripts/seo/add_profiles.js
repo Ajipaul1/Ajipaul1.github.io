@@ -61,6 +61,26 @@ function fullSameAs(html, problems, name) {
   return [out, lists];
 }
 
+// ---- 1b. the ways people write the name (added 28 Dec 2026) ----
+// The company node (the one that carries the tagline) and the WebSite node also list "Tech Audit Pros" and the other
+// spellings, so search engines and AI assistants tie a name typed with spaces to this company. Safe to repeat.
+const ALT_NAMES = ['Tech Audit Pros', 'TechAudit Pros', 'Tech Audit Pro', 'TechAuditPro'];
+function brandNames(html, problems, name) {
+  let nodes = 0;
+  const out = html.replace(/(<script[^>]*application\/ld\+json[^>]*>)([\s\S]*?)(<\/script>)/gi, (all, open, block, close) => {
+    const pretty = /\n/.test(block.trim());
+    const entry = pretty ? '"alternateName": [' + ALT_NAMES.map((n) => JSON.stringify(n)).join(', ') + ']' : '"alternateName":' + JSON.stringify(ALT_NAMES);
+    const add = (all2, head, lead) => { nodes++; return head + ',' + (lead || '') + entry; };
+    let next = block.replace(/((\r?\n[ \t]*)?"slogan"\s*:\s*"Get found\. Sell more\. Run smarter\.")(?!\s*,\s*"alternateName")/g, add);
+    next = next.replace(/("@type"\s*:\s*"WebSite"[^{}\[\]]*?(\r?\n[ \t]*)?"name"\s*:\s*"TechAuditPros")(?!\s*,\s*"alternateName")/g, add);
+    if (next !== block) {
+      try { JSON.parse(next); } catch (error) { problems.push(`${name}: page data would not parse after the names (${error.message})`); return all; }
+    }
+    return open + next + close;
+  });
+  return [out, nodes];
+}
+
 // ---- 2 to 4. the visible rows ----
 const ROW_STYLE = 'style="display: flex; gap: 14px; margin-top: 10px; flex-wrap: wrap;"';
 function sharedRows(indent, eol, withSocial, linkClass) {
@@ -81,7 +101,7 @@ const FOOT_ROWS = (indent, eol) => [
   `${indent}<div class="w8 foot__regions foot__profiles"><span>Find us on</span>${LISTINGS.map((item) => link(item)).join('')}</div>`,
 ].join(eol);
 
-const count = { pages: pages.length, dataLists: 0, dataPages: 0, alsoOn: 0, bothRows: 0, footRows: 0, alreadyVisible: 0, ownFooter: [] };
+const count = { pages: pages.length, names: 0, namePages: 0, dataLists: 0, dataPages: 0, alsoOn: 0, bothRows: 0, footRows: 0, alreadyVisible: 0, ownFooter: [] };
 const problems = [];
 for (const f of pages) {
   const file = path.join(ROOT, f);
@@ -89,6 +109,9 @@ for (const f of pages) {
   const eol = before.includes('\r\n') ? '\r\n' : '\n';
   let [html, lists] = fullSameAs(before, problems, f);
   if (lists) { count.dataLists += lists; count.dataPages++; }
+  const named = brandNames(html, problems, f);
+  html = named[0];
+  if (named[1]) { count.names += named[1]; count.namePages++; }
 
   if (html.includes('footer-profile-links') || html.includes('foot__profiles')) {
     count.alreadyVisible++;
@@ -125,5 +148,6 @@ if (!llms.includes('## Official profiles')) {
 }
 
 console.log(`${CHECK ? 'CHECK ONLY, nothing written. ' : ''}pages ${count.pages} · page data: ${count.dataLists} lists on ${count.dataPages} pages · "Also on" row added ${count.alsoOn} · both rows added ${count.bothRows} · new-look footer rows ${count.footRows} · already there ${count.alreadyVisible} · llms.txt ${llmsChanged ? 'updated' : 'already has the profiles'}`);
+console.log(`other spellings of the name: added to ${count.names} nodes on ${count.namePages} pages`);
 console.log(`own footer, visible rows not added (${count.ownFooter.length}): ${count.ownFooter.join(' ')}`);
 if (problems.length) { console.log('PROBLEMS:\n' + problems.join('\n')); process.exitCode = 1; }

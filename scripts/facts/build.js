@@ -4,7 +4,7 @@
 const fs = require('fs'), path = require('path');
 const R = path.join(__dirname, '..', '..') + path.sep;
 const SITE = 'https://techauditpros.com';
-const UPDATED = '2026-12-24', UPDATED_LONG = '24 December 2026';
+const UPDATED = '2026-12-28', UPDATED_LONG = '28 December 2026';
 const TITLE = 'TechAuditPros Facts: Services, Prices and Free Trials';
 const DESC = 'TechAuditPros in plain facts: who we are, what we build, published prices in 6 countries and the two free trials.';
 
@@ -16,6 +16,8 @@ const faq = [
   ['What does SEO cost with TechAuditPros after the trial?', 'The monthly SEO plan is $499 in the USA, £399 in the UK, CA$599 in Canada, AED 1,499 in the UAE and A$699 in Australia. It is paid monthly and you can stop any month. We recommend 6 months.'],
   ['Does TechAuditPros offer a free ERP trial?', 'Yes. We build a working ERP demo around your business in 1 to 2 weeks, your team uses it for 2 weeks at no cost, and then you get a written quote. No card and no obligation.'],
   ['How much is a starter website from TechAuditPros?', 'From ₹7,999 in India, $399 in the USA, £299 in the UK, CA$399 in Canada, AED 1,199 in the UAE and A$499 in Australia, for up to 5 pages with 2 rounds of changes, delivered in 7 working days. You pay for the domain name and hosting directly, and the website is yours.'],
+  ['Is Tech Audit Pros the same company as TechAuditPros?', 'Yes. The name is one word, TechAuditPros. People also write it as Tech Audit Pros, TechAudit Pros or Tech Audit Pro, and some shorten it to Tech Pros. All of these mean the same company: TechAuditPros, an AI-first tech consultancy based in Kochi, Kerala, India, with one website, techauditpros.com.'],
+  ['Whose tagline is Get found, sell more and run smarter?', 'It is the tagline of TechAuditPros, written as: Get found. Sell more. Run smarter. Each part is one of our three services. Get found is SEO, AEO and GEO. Sell more is websites and online stores. Run smarter is custom ERP software.'],
   ['Where is TechAuditPros based?', 'In Kochi, Kerala, India. There is no office in other countries. We work online by video call, WhatsApp and email.'],
   ['How do I contact TechAuditPros?', 'Email info@techauditpros.com, WhatsApp +91 62825 20339, or use the enquiry form on the contact page.'],
 ];
@@ -37,12 +39,13 @@ const main = `<main id="main">
   <h2 class="h8" id="fx-a" style="margin-bottom:1.4rem">At a glance.</h2>
   <div class="fx-wrap"><table class="fx-t">
 ` + row('Name', 'TechAuditPros')
+  + row('Also written', 'Tech Audit Pros, TechAudit Pros or Tech Audit Pro. It is one company with one website, techauditpros.com.')
   + row('What it is', 'A software development company, web design company and digital marketing agency: an AI-first tech consultancy.')
   + row('Services', '<a href="/erp-software/">Custom ERP software</a>, <a href="/website-design/">website design and development</a>, and <a href="/seo-aeo-geo/">SEO, AEO and GEO</a>.')
   + row('Based in', 'Kochi, Kerala, India. There is no office in other countries.')
   + row('Works with', 'Businesses in India, the USA, the UK, Canada, the UAE and Australia, online by video call, WhatsApp and email.')
   + row('Founded', '2025')
-  + row('Tagline', 'Get found. Sell more. Run smarter.')
+  + row('Tagline', '&ldquo;Get found. Sell more. Run smarter.&rdquo; is the TechAuditPros tagline. Get found is our SEO, AEO and GEO work, sell more is our websites and online stores, and run smarter is our custom ERP software.')
   + row('Free trials', 'An <a href="/seo-free-trial/">SEO free trial</a>: 2 weeks of real SEO work. An <a href="/erp-free-trial/">ERP free trial</a>: a working demo your team uses for 2 weeks.')
   + row('Contact', '<a href="mailto:info@techauditpros.com">info@techauditpros.com</a>, <a href="https://wa.me/916282520339">WhatsApp +91 62825 20339</a>, or the <a href="/contact/">enquiry form</a>.')
   + `  </table></div>
