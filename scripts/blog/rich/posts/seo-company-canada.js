@@ -166,6 +166,8 @@ ${TOOL}
   ],
 
   related: [
+    { tag: 'Guide', url: '/blog/local-seo-canada/' },
+    { tag: 'Guide', url: '/blog/ai-seo-agency-canada/' },
     { tag: 'Canada', url: '/ca/seo-services/', title: 'SEO services for Canadian businesses' },
     { tag: 'Canada', url: '/ca/seo-pricing/', title: 'SEO pricing in Canada' },
     { tag: 'Guide', url: '/blog/erp-software-canada/' },

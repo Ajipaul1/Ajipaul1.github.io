@@ -182,6 +182,7 @@ ${TOOL}
   ],
 
   related: [
+    { tag: 'Guide', url: '/blog/erp-implementation-canada/' },
     { tag: 'Guide', url: '/blog/seo-company-canada/' },
     { tag: 'Canada', url: '/ca/erp/', title: 'Custom ERP for Canadian business' },
     { tag: 'Guide', url: '/blog/what-is-erp-software-plain-english.html' },

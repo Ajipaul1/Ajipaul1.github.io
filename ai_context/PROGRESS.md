@@ -211,3 +211,17 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - Fact fix: "two hours away" removed (not true); now "in the same state".
 - After any rewrite of the India city pages: calicut_upgrade.js, then convert_layer.py, then page_health.py.
 - Checks: h1 1, 5 data blocks valid, no overflow on phone, tool and questions tested, duplicate check 3%, page_health clean, convert layer 0 changes.
+
+### 28-12-2026, Canada blog set (five pages, written without helper agents)
+
+Each page has its own shape and its own Canadian facts read at the official source that day. No films: the owner asked for pictures instead of video from this day on (4 to 5 pictures per post, pages 4 and 5 have them).
+
+| Page | Angle | Own element |
+|---|---|---|
+| /blog/erp-software-canada/ | 13 sales tax regions, six-year records, where data sits | tax-line calculator by province |
+| /blog/seo-company-canada/ | five Canadian rules an SEO company must know (CASL, Competition Act, French, AODA, PIPEDA) | rule finder |
+| /blog/ai-seo-agency-canada/ | what Google's own guide says to ignore for AI answers; English and French | quote sorter |
+| /blog/erp-implementation-canada/ | what to move, when to switch, Canadian setup | eight go-live tests with expected tax figures, tick list |
+| /blog/local-seo-canada/ | Google's three local factors + Canadian details; feeds /ca/seo-services/, does not compete with it | 2027 holiday-hours table with a Quebec filter |
+
+Kit helpers added (D:\Projects\_tools\tap-blog-kit): `pagebuild-nofilm.sh` (routine for a page without a film), `inpics.sh` (inside pictures to webp), `media-nofilm.py` (media folder without a film).
