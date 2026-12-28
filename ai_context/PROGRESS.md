@@ -199,3 +199,8 @@ ode.exe` runs every script; playwright-core installs via `deno install --node-mo
 - /facts/ (company facts page, source scripts/facts/build.js) LIVE 24-12.
 - /blog/seo-agency-free-trial/ (film44, prefix sft, kit ft1) and /blog/cheapest-reliable-website-design/ (film45, prefix crw, kit cw1): offer posts with `offerPost: true` (the engine then allows our published prices and the trial wording). Pushed 24-12 on the owner's word.
 - Research file: D:\Projects\_tools\tap-ai-questions (84 of 300 Google AI questions run).
+
+### 28-12-2026, UAE SEO set of five (blog pages 21 to 25 of 51)
+- /blog/best-seo-agency-abu-dhabi/ (bsa, kit ae5, film46), /blog/best-seo-agency-dubai/ (bsd, ae6, film47), /blog/seo-services-uae/ (sua, ae7, film48), /blog/digital-marketing-agency-uae/ (dma, ae8, film49), /blog/seo-agency-dubai/ (sad, ae9, film50); each with a tool, three sample screens, a 15-second tips film and a film page under /videos/.
+- Films and cover pictures were made in Google Flow (films 65 credits each, pictures 0 credits); the five pages link to each other, and four older UAE web guides link to them.
+- Closing offers use the saved reply wording (within 1 working day, 30-minute call). 26 pages left: India ERP 6, India SEO 5, US ERP 5, Canada ERP 5, Canada SEO 5.

@@ -238,6 +238,8 @@ ${TOOL}
   },
 
   related: [
+    { tag: 'Guide', url: '/blog/seo-services-uae/' },
+    { tag: 'Guide', url: '/blog/digital-marketing-agency-uae/' },
     { tag: 'Guide', url: '/blog/responsive-web-design-company-uae/' },
     { tag: 'Guide', url: '/blog/how-to-choose-a-web-development-company.html' },
     { tag: 'Guide', url: '/blog/custom-website-vs-template.html' },

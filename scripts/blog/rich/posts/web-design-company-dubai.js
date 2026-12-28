@@ -211,6 +211,8 @@ ${TOOL}
   },
 
   related: [
+    { tag: 'Guide', url: '/blog/seo-agency-dubai/' },
+    { tag: 'Guide', url: '/blog/best-seo-agency-dubai/' },
     { tag: 'UAE', url: '/ae/dubai/', title: 'TechAuditPros for Dubai businesses' },
     { tag: 'UAE', url: '/ae/website-design-cost/', title: 'Website design cost in the UAE' },
     { tag: 'Guide', url: '/blog/responsive-web-design-company-uae/' },

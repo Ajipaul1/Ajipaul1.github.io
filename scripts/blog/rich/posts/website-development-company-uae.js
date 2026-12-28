@@ -266,6 +266,8 @@ ${TOOL}
   },
 
   related: [
+    { tag: 'Guide', url: '/blog/seo-services-uae/' },
+    { tag: 'Guide', url: '/blog/seo-agency-dubai/' },
     { tag: 'Guide', url: '/blog/responsive-web-design-company-uae/' },
     { tag: 'Guide', url: '/blog/erp-software-uae/' },
     { tag: 'Guide', url: '/blog/web-development-company-uk/' },
