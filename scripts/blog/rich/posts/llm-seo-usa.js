@@ -20,8 +20,8 @@ const IMG = '/assets/images/blog/llm-seo-usa/';
 
 module.exports = {
   url: '/blog/llm-seo-usa/',
-  title: 'LLM SEO: How AI Crawlers Read Your Website | TechAuditPros',
-  description: 'LLM SEO for US businesses: the AI crawlers by name, how robots.txt controls each one, what a model can read on your page, llms.txt and a one-hour check.',
+  title: 'LLM SEO: How AI Crawlers Read Your Website, 1-Hour Check',
+  description: 'LLM SEO for US businesses: the AI crawlers by name, robots.txt, llms.txt, a one-hour check. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'LLM SEO: how AI crawlers read your website, and how to let the right ones in',
   lede: 'Before an AI assistant can recommend your business, a crawler has to read your website. Several of them now visit, each with a different job, and one old line in a small text file can turn the wrong one away. This guide names each crawler in its maker\'s own words and shows what it can read. We are a search team in Kochi, India, working with US businesses online.',
   datePublished: '2026-12-12',

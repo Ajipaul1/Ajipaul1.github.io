@@ -56,7 +56,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/web-design-company-dubai/',
   title: 'Web Design Company Dubai: Ten Checks Before You Hire',
-  description: 'How to check a web design company in Dubai before you hire it: trade licence, mainland or free zone, domain, Arabic and hosting.',
+  description: 'Check a web design company in Dubai before you hire: trade licence, domain, Arabic, hosting. Our starter price is published, domain included.',
   h1: 'Web design company in Dubai: ten checks before you hire one',
   lede: 'Anybody can call itself a web design company in Dubai. Before you pay a deposit, spend ten minutes on five plain questions: is it a licensed business, is it mainland or free zone, who will hold the domain and the site, can it build Arabic pages, and where will the site be hosted. This guide shows where to look, with the official sources.',
   datePublished: '2026-12-24',

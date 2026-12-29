@@ -96,7 +96,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-implementation-uk/',
   title: 'ERP Implementation UK: Stages, Data and Go-Live Day',
-  description: 'A UK plan for ERP implementation: six stages, who does what, a safe data move and a go-live day picker for VAT and payroll dates.',
+  description: 'A UK plan for ERP implementation: six stages, a safe data move and a go-live day picker. Your team tries a working demo before any quote.',
   h1: 'ERP implementation in the UK: the stages, the data move and the go-live day',
   lede: 'ERP implementation is where a good plan meets the calendar, and in the UK the calendar has HMRC in it: VAT periods, paydays, the tax year and your own year end. This guide sets out the stages and who does what, shows how to move the data safely, and helps you choose a go-live day.',
   datePublished: '2026-12-23',

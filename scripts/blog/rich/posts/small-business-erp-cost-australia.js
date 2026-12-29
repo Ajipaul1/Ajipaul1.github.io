@@ -57,8 +57,8 @@ const CALC = `
 
 module.exports = {
   url: '/blog/small-business-erp-cost-australia/',
-  title: 'Small Business ERP Cost in Australia (2026) | TechAuditPros',
-  description: 'What ERP software for a small business costs in Australia: every cost line, published price ranges, hidden costs, a three-year calculator and real screens.',
+  title: 'Small Business ERP Cost in Australia (2026): Calculator',
+  description: 'What small business ERP costs in Australia: every cost line, hidden costs, a 3-year calculator. We build a working demo first, then quote.',
   h1: 'ERP software for small business in Australia: what it really costs',
   lede: 'The monthly fee is the number everyone quotes, and it is rarely the number you end up paying. This guide breaks the cost of a small business ERP into its real parts, shows what Australian price guides publish, and gives you a calculator to work out your own three-year figure before you speak to any supplier.',
   datePublished: '2026-12-10',

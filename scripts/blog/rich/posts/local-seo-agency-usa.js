@@ -17,8 +17,8 @@ const IMG = '/assets/images/blog/local-seo-agency-usa/';
 
 module.exports = {
   url: '/blog/local-seo-agency-usa/',
-  title: 'Local SEO Agency: How to Pick and Work With One | TechAuditPros',
-  description: 'How to choose a local SEO agency in the US: how map results work, seven questions to ask, rules for several locations, tactics to refuse and contract terms.',
+  title: 'Local SEO Agency: How to Pick and Work With One',
+  description: 'How to choose a local SEO agency in the US: seven questions to ask and tactics to refuse. Start with a 2-week trial of real SEO work.',
   h1: 'Local SEO agency: how to pick one and work with it well',
   lede: 'A local SEO agency is hired for one thing: to help people nearby find you, call you and walk in. That sounds simple, and good local work mostly is. This guide shows what such an agency really does, how to tell skill from sales talk, what changes when you have more than one location, and which contract terms protect you. We are a search team in Kochi, India, working with US businesses online, and we wrote it so you can judge any agency, including us.',
   datePublished: '2026-12-12',

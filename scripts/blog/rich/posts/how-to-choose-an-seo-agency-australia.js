@@ -18,8 +18,8 @@ const IMG = '/assets/images/blog/how-to-choose-an-seo-agency-australia/';
 
 module.exports = {
   url: '/blog/how-to-choose-an-seo-agency-australia/',
-  title: 'How to Choose an SEO Agency in Australia: 2 Weeks | TechAuditPros',
-  description: 'How to choose an SEO agency in Australia in two weeks: a one-page brief, comparing proposals line by line, reference calls, the contract and giving access safely.',
+  title: 'How to Choose an SEO Agency in Australia: 2 Weeks',
+  description: 'How to choose an SEO agency in Australia in two weeks: a one-page brief, proposals compared. First 2 weeks of real SEO work cost nothing.',
   h1: 'How to choose an SEO agency in Australia: a two-week method',
   lede: 'Most guides to choosing an SEO agency are lists of questions written by agencies. The questions are fine. What owners lack is a method: what to send, how to compare what comes back, whom to ring, what to sign and how to hand over the keys without losing them. This guide sets out that method in two weeks, with a brief you can copy and a made-up ski school to show each step.',
   datePublished: '2026-12-14',

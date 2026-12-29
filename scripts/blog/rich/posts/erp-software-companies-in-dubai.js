@@ -65,8 +65,8 @@ ${ASK.map(([l, a]) => `    <label><input type="checkbox" data-a="${a.replace(/"/
 
 module.exports = {
   url: '/blog/erp-software-companies-in-dubai/',
-  title: 'ERP Software Companies in Dubai: Who to Trust | TechAuditPros',
-  description: 'How to check ERP software companies in Dubai: the official licence search, an offer checker that writes your reply, and fair payment stages.',
+  title: 'ERP Software Companies in Dubai: Who to Trust',
+  description: 'How to check ERP software companies in Dubai: licence search, fair payment stages. Your team tries a working demo before any quote.',
   h1: 'ERP software companies in Dubai: how to find one you can trust',
   lede: 'There is no shortage of names. What is hard is knowing who will still pick up the phone next year. Here is how to check any company, read its offer and pay in a way that keeps everybody honest.',
   datePublished: '2026-12-15',

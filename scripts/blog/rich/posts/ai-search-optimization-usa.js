@@ -21,8 +21,8 @@ const IMG = '/assets/images/blog/ai-search-optimization-usa/';
 
 module.exports = {
   url: '/blog/ai-search-optimization-usa/',
-  title: 'AI Search Optimization: A US Owner\'s Guide | TechAuditPros',
-  description: 'AI search optimization for US businesses: how AI answers pick sources, what Google asks for, a 30-day plan, how to measure it and what nobody can promise.',
+  title: 'AI Search Optimization: A US Owner\'s 30-Day Plan',
+  description: 'AI search optimization for US businesses: how AI answers pick sources, and a 30-day plan. Try 2 weeks of real SEO work first, no card.',
   h1: 'AI search optimization: how a US business becomes the answer AI gives',
   lede: 'Your customers have started asking full questions and reading one written answer. This guide explains, in plain words and with official sources, how that answer gets written, what puts your business inside it, and how to check your progress each month. We are a search team in Kochi, India, working with US businesses online, and we will also tell you what no team can promise.',
   datePublished: '2026-12-11',

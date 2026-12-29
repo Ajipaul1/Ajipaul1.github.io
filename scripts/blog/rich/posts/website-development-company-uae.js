@@ -99,7 +99,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/website-development-company-uae/',
   title: 'Website Development Company UAE: Brief Before You Build',
-  description: 'How to brief a website development company in the UAE: licence, .ae domain, VAT, Arabic invoices, e-invoicing dates and hand-over.',
+  description: 'How to brief a website development company in the UAE: licence, .ae domain, VAT, hand-over. Ask us for a written plan with a price.',
   h1: 'How to brief a website development company in the UAE, and what to take home',
   lede: 'A designer makes a website look right. A website development company makes it do part of your work: take an order, charge a card, send the invoice. In the UAE, the code is rarely what delays a launch. The licence, the domain, the invoice and the keys are. This guide puts all four in your brief from day one.',
   datePublished: '2026-12-24',

@@ -28,8 +28,8 @@ const IMG = '/assets/images/blog/web-development-company-canada/';
 
 module.exports = {
   url: '/blog/web-development-company-canada/',
-  title: 'Web Development Company in Canada: When You Need One | TechAuditPros',
-  description: 'When a Canadian business needs a website development company, not just a designer: bookings, quotes, data, PIPEDA, CASL and full-price rules, with a sample.',
+  title: 'Web Development Company in Canada: When You Need One',
+  description: 'When a Canadian business needs a web development company, not just a designer. Ask us for a written plan with a price.',
   h1: 'Web development company in Canada: when you need one, and what good work looks like',
   lede: 'A design company makes your website look right. A website development company makes it do part of the work: take bookings, price jobs on the spot, pass requests to the office and keep customer details safe. This guide shows Canadian owners when that help is worth paying for, what good development looks like in a working sample, and which Canadian rules a developer should build in from day one.',
   datePublished: '2026-12-11',

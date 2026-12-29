@@ -46,7 +46,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/web-development-company-uk/',
   title: 'Web Development Company UK: Website or Web App?',
-  description: 'Hiring a web development company in the UK? See if you need a website or a web app, what a safe login needs, and what to sign first.',
+  description: 'Hiring a web development company in the UK? Website or web app, and what to sign first. Get a written plan with a price before you commit.',
   h1: 'Web development company in the UK: do you need a website or a web app?',
   lede: 'A website tells people who you are. A web app lets them do something without ringing you. Many companies order one and discover, six months later, that they wanted the other. Your telephone knows the answer already. Listen to it for a week.',
   datePublished: '2026-12-23',

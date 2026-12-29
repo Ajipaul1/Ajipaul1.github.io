@@ -64,7 +64,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-canada/',
   title: 'ERP Software in Canada: 13 Tax Regions, One System',
-  description: 'ERP software for Canadian businesses: the 13 sales tax regions it must handle, the six-year record rule, and how to choose.',
+  description: 'ERP software for Canada: the 13 sales tax regions it must handle, and the six-year record rule. We build a working demo first, then quote.',
   h1: 'ERP software in Canada: what it must handle before you choose one',
   lede: 'Most guides to ERP software start with a list of brands. This one starts with Canada. A system that runs your stock, orders and accounts here has to charge the right sales tax in thirteen provinces and territories, keep its records for six years, and hand them to the tax office in a form it can read. Check those first. Choosing the brand gets much easier afterwards.',
   datePublished: '2026-12-28',

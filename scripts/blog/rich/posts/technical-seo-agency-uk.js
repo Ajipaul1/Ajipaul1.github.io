@@ -99,7 +99,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/technical-seo-agency-uk/',
   title: 'Technical SEO Agency UK: How to Choose by the Audit',
-  description: 'How to choose the right technical SEO agency in the UK: six audit chapters, Google\'s pass marks and a sorter for urgent findings.',
+  description: 'How to choose a technical SEO agency in the UK: six audit chapters, Google\'s pass marks. First 2 weeks of real SEO work cost nothing.',
   h1: 'Technical SEO agency in the UK: how to choose the right one by its audit',
   lede: 'A technical SEO agency sells work that most owners cannot see: the plumbing under a website. So judge it by the one thing you can read, the audit. This guide sets out what a technical audit must contain according to Google\'s own documentation, how to tell an urgent finding from a harmless one, and what to ask before you sign.',
   datePublished: '2026-12-23',

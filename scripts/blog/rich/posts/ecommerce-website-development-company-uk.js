@@ -55,7 +55,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/ecommerce-website-development-company-uk/',
   title: 'Ecommerce Website Development UK: Pay Button First',
-  description: 'Ecommerce website development in the UK, planned back from the pay button: the rules, a ten-point checkout check and a sample shop.',
+  description: 'Ecommerce website development in the UK, planned back from the pay button. Get a written plan with a price before you commit.',
   h1: 'Ecommerce website development in the UK: start at the pay button',
   lede: 'Most online shops are planned from the front: logo, banner, categories. The money changes hands at the other end. So this guide walks backwards, from the moment somebody pays to the moment they first hear of you, with the UK rules placed exactly where they apply.',
   datePublished: '2026-12-23',

@@ -54,7 +54,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/web-development-company-usa/',
   title: 'Web Development Company USA: What to Settle First',
-  description: 'What a US business should settle with a web development company before it signs: code ownership, the ADA, privacy and hand-over.',
+  description: 'What a US business should settle with a web development company: code ownership, ADA, privacy. Ask us for a written plan with a price.',
   h1: 'Web development company in the USA: what to settle before you sign',
   lede: 'Most trouble with a website starts on the day the contract is signed, not on the day the site goes live. Who owns the code? Can every visitor use the forms? Who writes the privacy notice? Who holds the keys when the work ends? This guide shows a US business what to settle with a web development company first, with the official source beside each point.',
   datePublished: '2026-12-24',

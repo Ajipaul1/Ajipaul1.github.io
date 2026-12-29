@@ -63,8 +63,8 @@ ${ROWS.map(([n, w, a, b, c]) => `  <div class="esc-r"><b>${n}</b><input type="nu
 
 module.exports = {
   url: '/blog/erp-software-uae/',
-  title: 'ERP Software UAE: How to Choose an ERP System | TechAuditPros',
-  description: 'ERP software in the UAE, chosen by a test: one booking with the right answers to check in any demo, a working scorecard, reference calls and a safe way out.',
+  title: 'ERP Software UAE: How to Choose an ERP System',
+  description: 'ERP software in the UAE, chosen by a test: one booking to check in any demo, a scorecard. Your team tries a working demo before any quote.',
   h1: 'ERP software in the UAE: choose your system with one honest test',
   lede: 'Every ERP system looks wonderful when someone else is driving. Here is a way to take the wheel: one small story to run in every demo, the right answers to check, and a scorecard that will tell you the truth.',
   datePublished: '2026-12-15',

@@ -50,8 +50,8 @@ const DATES = `
 
 module.exports = {
   url: '/blog/erp-and-accounting-software-uae/',
-  title: 'ERP and Accounting Software in the UAE: Which? | TechAuditPros',
-  description: 'ERP or accounting software for a UAE business? One order followed through both, an eight-sign test, the 2027 e-invoicing dates and fines, and real examples.',
+  title: 'ERP and Accounting Software in the UAE: Which?',
+  description: 'ERP or accounting software for a UAE business? One order followed through both. Your team tries a working demo before any quote.',
   h1: 'ERP and accounting software in the UAE: which one does your business need?',
   lede: 'Accounting software tells you what happened to the money. An ERP runs the work that makes the money, and keeps the accounts as it goes. This guide follows one order through both, gives you an eight-sign test, and sets out what the UAE will ask of your system in 2027.',
   datePublished: '2026-12-15',

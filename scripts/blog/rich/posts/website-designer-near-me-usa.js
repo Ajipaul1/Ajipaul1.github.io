@@ -49,7 +49,7 @@ ${Q.map((q, i) => `  <div class="wnp-q"><b id="wnp-q${i}">${q[0]}</b><div class=
 module.exports = {
   url: '/blog/website-designer-near-me-usa/',
   title: 'Website Designer Near Me: Local or Remote? (US Guide)',
-  description: 'Website designer near me? See what nearness really buys, how to check any designer at a state website, and what to ask first.',
+  description: 'Website designer near me? What nearness really buys, and how to check any designer. See our published starter price first.',
   h1: 'Website designer near me: what "near" really buys you in the US',
   lede: 'Typing "website designer near me" feels safe, and safety is a fair thing to want. This guide shows what nearness really buys a US business owner, what it cannot buy, a ten-minute check that works on any designer in any state, and the questions for a first call.',
   datePublished: '2026-12-24',

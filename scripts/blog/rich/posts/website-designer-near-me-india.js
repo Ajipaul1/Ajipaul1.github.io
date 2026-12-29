@@ -58,8 +58,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/website-designer-near-me-india/',
-  title: 'Website Designer Near Me: Who Fits Your Job? | TechAuditPros',
-  description: 'Website designer near me: freelancer, local company or remote team? Answer six questions, and see who owns the work if you sign nothing.',
+  title: 'Website Designer Near Me: Who Fits Your Job? 6 Questions',
+  description: 'Website designer near me: freelancer, local company or remote team? Six questions decide. Our starter price is published, domain included.',
   h1: 'Website designer near me: freelancer, local company or remote team?',
   lede: 'The map shows who is close. It cannot show who will answer in two years. Here is how to tell which kind of website designer fits your job, what must really be nearby, and the one page to sign before anybody opens a design program.',
   datePublished: '2026-12-16',

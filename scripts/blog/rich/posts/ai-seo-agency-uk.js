@@ -60,7 +60,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/ai-seo-agency-uk/',
   title: 'AI SEO Agency UK: Which Robots May Read Your Site?',
-  description: 'AI SEO agency in the UK: the robots that read your site, a robots.txt builder, what Google says to skip, and the proof rules.',
+  description: 'AI SEO agency in the UK: the robots that read your site, a robots.txt builder, proof rules. Start with a 2-week trial of real SEO work.',
   h1: 'AI SEO agency in the UK: first decide which robots read your site',
   lede: 'Before an AI SEO agency writes a single word, somebody has to answer a question that belongs to the owner: which AI robots may read your website, and what for? This guide names the robots, builds the file with you, and then shows what the rest of the work should be.',
   datePublished: '2026-12-23',

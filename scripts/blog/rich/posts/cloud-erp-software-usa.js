@@ -7,8 +7,8 @@ const IMG = '/assets/images/blog/cloud-erp-software-usa/';
 
 module.exports = {
   url: '/blog/cloud-erp-software-usa/',
-  title: 'Cloud ERP Software: A US Buyer\'s Guide | TechAuditPros',
-  description: 'Cloud ERP software for US businesses: real screens and a video, the four kinds, sales tax and 1099 needs, and 12 questions to ask before you sign.',
+  title: 'Cloud ERP Software: A US Buyer\'s Guide, 12 Questions',
+  description: 'Cloud ERP software for US businesses: real screens, the four kinds and 12 questions to ask. Try a working demo for 2 weeks before you pay.',
   h1: 'Cloud ERP software: a buyer\'s guide for US businesses',
   lede: 'You built the business. The software should keep up with it. This plain guide shows what cloud ERP software looks like on screen, what it must handle in the United States, and 12 questions to ask before you sign.',
   datePublished: '2026-12-09',

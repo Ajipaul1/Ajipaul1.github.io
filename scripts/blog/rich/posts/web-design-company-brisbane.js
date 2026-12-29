@@ -11,8 +11,8 @@ const IMG = '/assets/images/blog/web-design-company-brisbane/';
 
 module.exports = {
   url: '/blog/web-design-company-brisbane/',
-  title: 'Web Design Company Brisbane: A Buyer\'s Guide | TechAuditPros',
-  description: 'Choosing a web design company in Brisbane: what a good site must do, the Australian rules it must follow, a sample design on phone and desktop, and red flags.',
+  title: 'Web Design Company Brisbane: A Buyer\'s Guide, Red Flags',
+  description: 'Choosing a web design company in Brisbane: the Australian rules, a sample design, red flags. See our published starter price first.',
   h1: 'Web design company in Brisbane: how to choose one that gets you found',
   lede: 'Brisbane has hundreds of web design companies, and most of their websites say the same things. This guide helps a Brisbane business owner tell them apart: what a good website must do, the Australian rules it has to respect, a sample homepage you can judge for yourself, and the questions and red flags that matter before you sign.',
   datePublished: '2026-12-10',

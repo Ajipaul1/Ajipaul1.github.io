@@ -54,7 +54,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-for-small-business-uk/',
   title: 'ERP Software for Small Business UK: When to Start',
-  description: 'ERP software for small business in the UK: when a spreadsheet is enough, three parts to start with, cost drivers and HMRC rules.',
+  description: 'ERP software for small business in the UK: when a spreadsheet is enough, where to start. Try a working demo for 2 weeks before you pay.',
   h1: 'ERP software for small business in the UK: spreadsheet or ERP?',
   lede: 'Most small firms run on a spreadsheet, and plenty of them should carry on for another year. ERP software earns its place on the day one sale has to be typed three times. This guide helps you spot that day, names the three parts to begin with, explains what moves the cost, and lists the UK rules your software has to meet.',
   datePublished: '2026-12-23',

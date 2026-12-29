@@ -56,7 +56,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/local-seo-services-uk/',
   title: 'Local SEO Services UK: The First 3 Months, Job by Job',
-  description: 'What local SEO services should deliver in three months for a UK business: nine jobs, a 2027 bank-holiday sheet and the UK rules.',
+  description: 'What local SEO services should deliver in three months for a UK business: nine jobs. First 2 weeks of real SEO work cost nothing.',
   h1: 'Local SEO services in the UK: the first three months, job by job',
   lede: 'Local SEO is not a mystery. It is a short list of jobs, done in order, so that a customer nearby can find you, trust you and reach you. This guide names the nine jobs a local SEO service should finish in its first three months for a UK business, the proof you can check for each one, and the UK rules that apply.',
   datePublished: '2026-12-23',

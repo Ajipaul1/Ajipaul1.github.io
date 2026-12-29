@@ -48,8 +48,8 @@ const MARGIN = `
 
 module.exports = {
   url: '/blog/automotive-erp-software-uae/',
-  title: 'Automotive ERP Software UAE: How to Choose | TechAuditPros',
-  description: 'How to choose automotive ERP software in the UAE: one job card in numbers, the repair rules and fines, a used-car VAT calculator, and a 30-minute demo test.',
+  title: 'Automotive ERP Software UAE: How to Choose, Demo Test',
+  description: 'How to choose automotive ERP software in the UAE: one job card in numbers, a demo test. Try a working demo for 2 weeks before you pay.',
   h1: 'Automotive ERP software: how to choose for a UAE workshop or dealer',
   lede: 'A customer hands you the keys and a hope. Good software makes sure neither is forgotten. This guide shows what one job card should tell you, what UAE law asks before and after a repair, how VAT works on a used car, and how to test a system in thirty minutes.',
   datePublished: '2026-12-15',

@@ -68,7 +68,7 @@ ${CHECKS.map((g, i) => `  <div class="rl-g"><b id="ecs-g${i}">${g[0]}</b><div cl
 module.exports = {
   url: '/blog/ecommerce-website-development-usa/',
   title: 'Ecommerce Website Development: A US Launch Checklist',
-  description: 'Ecommerce website development for US stores: the shipping rule, state sales tax, card payments, ADA access and a launch check.',
+  description: 'Ecommerce website development for US stores: shipping rule, sales tax, cards, ADA. Get a written plan with a price before you commit.',
   h1: 'Ecommerce website development in the USA: what to get right before launch',
   lede: 'Most guides to ecommerce website development talk about themes and features. This one starts on launch day. A US online store makes promises the moment it opens: when the box ships, what the total is, who holds the card number, and who can use the checkout. Here is what the rules say, and where each one lives in the build.',
   datePublished: '2026-12-24',

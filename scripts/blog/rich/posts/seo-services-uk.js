@@ -58,7 +58,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/seo-services-uk/',
   title: 'SEO Services UK: Which One Should You Buy First?',
-  description: 'SEO services in the UK: the eight you can buy, a picker for your first three, Google\'s rules and the proof an agency must hold.',
+  description: 'SEO services in the UK: the eight you can buy, and a picker for your first three. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'SEO services in the UK: eight on the menu, and which to buy first',
   lede: '"SEO services" is not one thing. It is a menu of eight different jobs sold under one name. Most businesses need two or three of them now, and the rest later or never. This guide lays out the menu, helps you choose your first three, and shows the rules that every one of them has to keep.',
   datePublished: '2026-12-23',

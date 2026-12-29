@@ -50,7 +50,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-for-manufacturing-usa/',
   title: 'ERP Software for Manufacturing in the USA: What to Track',
-  description: 'ERP software for manufacturing in the USA: the six records it keeps, lot tracing in one click, FDA and OSHA rules, where to start.',
+  description: 'ERP software for manufacturing in the USA: six records, lot tracing, FDA and OSHA rules. Your team tries a working demo before any quote.',
   h1: 'ERP software for manufacturing in the USA: what the system must track',
   lede: 'A factory runs on answers. What is in that lot? Which machine made it? Who received it? What did the job cost? ERP software for manufacturing is the system that holds those answers in one place. This guide is written for manufacturers in the United States. It does not rank products. It shows what the system must track, lets you try a lot trace, and explains two US rules that decide what it has to store.',
   datePublished: '2026-12-28',

@@ -74,7 +74,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/best-web-design-company-usa/',
   title: 'Best Web Design Company in the US: An Afternoon Test',
-  description: 'How to find the best web design company for a US business in one afternoon: speed, accessibility, ownership and a written scope.',
+  description: 'Find the best web design company for a US business in one afternoon: speed, access, ownership. Starter sites ready in 7 working days.',
   h1: 'The best web design company is the one that passes your afternoon test',
   lede: 'Every web design company says it is the best, and no list agrees with the next one. You do not have to take anybody\'s word for it, ours included. With a browser, a keyboard and Google\'s public speed tool, you can measure a company by the sites it has already built. This guide gives you four checks, the official numbers behind them and a small tool that marks each point pass, borderline or fail.',
   datePublished: '2026-12-24',

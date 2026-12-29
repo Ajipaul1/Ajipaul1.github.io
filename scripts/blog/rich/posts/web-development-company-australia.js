@@ -14,8 +14,8 @@ const IMG = '/assets/images/blog/web-development-company-australia/';
 
 module.exports = {
   url: '/blog/web-development-company-australia/',
-  title: 'Web Development Company: An Australian Hiring Guide | TechAuditPros',
-  description: 'Hiring a web development company in Australia: what it builds, who owns the code, consumer and security rules, a sample web app and a handover checklist.',
+  title: 'Web Development Company: An Australian Hiring Guide',
+  description: 'Hiring a web development company in Australia: code ownership and a handover list. Get a written plan with a price before you commit.',
   h1: 'Web development company in Australia: what it builds, and how to hire one well',
   lede: 'A web development company does more than make a website look good. It builds the parts that work: bookings, quotes, logins, payments and the connections between them. This guide shows an Australian business owner what that looks like in a working sample, how a build should run, who should own the code, which Australian rules protect you, and what you should hold in your hands on launch day.',
   datePublished: '2026-12-10',

@@ -17,8 +17,8 @@ const IMG = '/assets/images/blog/web-design-services-australia/';
 
 module.exports = {
   url: '/blog/web-design-services-australia/',
-  title: 'Web Design Services in Australia: What You Get | TechAuditPros',
-  description: 'What web design services include, how to work with a web design agency in Australia, a one-page brief, trade mark checks and a sample design.',
+  title: 'Web Design Services in Australia: What You Get',
+  description: 'What web design services include in Australia: a one-page brief, trade mark checks, a sample. See our published starter price first.',
   h1: 'Web design services in Australia: what you get, and how to work with an agency',
   lede: 'Every web design agency offers "web design services", but few say what you will actually receive. This guide opens the box for Australian business owners: what each service is, what you should see at every design stage, how to brief an agency on one page, how to judge a portfolio, and what to check before you adopt a new logo or name.',
   datePublished: '2026-12-11',

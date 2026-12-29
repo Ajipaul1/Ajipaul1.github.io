@@ -39,7 +39,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-for-small-business-usa/',
   title: 'ERP Software for Small Business in the USA: Do You Need It?',
-  description: 'ERP software for small business in the USA: signs you need it, signs you do not, the IRS dates it must serve, and where to start.',
+  description: 'ERP software for small business in the USA: signs you need it, and signs you do not. We build a working demo first, then quote.',
   h1: 'ERP software for small business in the USA: do you need it yet, and where to start',
   lede: 'A small business does not need ERP software because a salesperson says so. It needs it on the day the same order is typed in three places and nobody trusts the totals. This guide is written for owners in the United States. It does not rank products. It helps you decide whether you need a system at all, shows the dates and records a US system has to serve, and tells you which part to start with.',
   datePublished: '2026-12-28',

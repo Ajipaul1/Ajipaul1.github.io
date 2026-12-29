@@ -51,8 +51,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/ecommerce-website-development-mumbai/',
-  title: 'Ecommerce Website Development in Mumbai | TechAuditPros',
-  description: 'Ecommerce website development in Mumbai: keep the stock count true, get the GST bill right, follow the rules, and test before the rush.',
+  title: 'Ecommerce Website Development in Mumbai: Get 4 Things Right',
+  description: 'Ecommerce website development in Mumbai: true stock counts, the right GST bill, a test plan. Ask us for a written plan with a price.',
   h1: 'Ecommerce website development in Mumbai: the store, the stock and the bill as one',
   lede: 'A customer sees one page and one button. Behind that button are a shelf in Bhiwandi, a bank, a tax bill, a van and a promise. A good store is the one where all five agree, on the busiest night of the year, for the last piece on the shelf.',
   datePublished: '2026-12-16',

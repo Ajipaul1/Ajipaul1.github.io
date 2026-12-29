@@ -52,7 +52,7 @@ const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lsc-p${n}.
 module.exports = {
   url: '/blog/local-seo-canada/',
   title: 'Local SEO in Canada: Map Results, Hours and Two Languages',
-  description: 'Local SEO in Canada: what Google says decides the map results, the 2027 holiday hours to set, service areas and French.',
+  description: 'Local SEO in Canada: what decides the map results, the 2027 holiday hours to set, and French. Try 2 weeks of real SEO work first, no card.',
   h1: 'Local SEO in Canada: what decides the map results, and four Canadian details',
   lede: 'When somebody in Canada searches for a plumber, a dentist or a canoe rental, the first thing they often see is a map with a few businesses on it. Getting onto that map is called local SEO. Google has said plainly what decides it, and nobody can buy a place. This guide gives Google\'s own three factors, and then the details that are particular to Canada: the holidays, the distances, the address and the two languages.',
   datePublished: '2026-12-28',

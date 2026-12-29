@@ -24,8 +24,8 @@ const IMG = '/assets/images/blog/website-designer-near-me-canada/';
 
 module.exports = {
   url: '/blog/website-designer-near-me-canada/',
-  title: 'Website Designer Near Me: A Canadian Owner\'s Guide | TechAuditPros',
-  description: 'Searching "website designer near me" in Canada? What local really adds, how a remote team matches it, Quebec French website rules and a sample bilingual site.',
+  title: 'Website Designer Near Me: A Canadian Owner\'s Guide',
+  description: 'Website designer near me in Canada? What local really adds, and a sample bilingual site. Starter sites ready in 7 working days.',
   h1: 'Website designer near me: what Canadian owners really need, nearby or not',
   lede: 'Most people who type "website designer near me" are not measuring kilometres. They want someone who answers, understands their customers and will still be around next year. This guide is for Canadian owners: what being nearby really adds, how a remote team can give you the same things, what Quebec expects of a bilingual website, and how to make your own business the answer when your customers search "near me".',
   datePublished: '2026-12-11',

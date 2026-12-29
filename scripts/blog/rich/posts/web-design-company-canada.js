@@ -23,8 +23,8 @@ const IMG = '/assets/images/blog/web-design-company-canada/';
 
 module.exports = {
   url: '/blog/web-design-company-canada/',
-  title: 'Web Design Company in Canada: What You Should Get | TechAuditPros',
-  description: 'What a web design company in Canada should deliver for a small business: scope, a week-by-week plan, privacy, CASL, accessibility, French and a sample site.',
+  title: 'Web Design Company in Canada: What You Should Get',
+  description: 'What a web design company in Canada should deliver: scope, a weekly plan, privacy, access. Starter sites ready in 7 working days.',
   h1: 'Web design company in Canada: what you should get, and how to spot good work',
   lede: 'Hiring a web design company is a bit like ordering a cake: everyone promises something lovely, and the difference shows in the details. This guide sets out what a Canadian small business should receive, from first call to the months after launch, the rules a good company builds in from day one, and simple checks that separate good work from average.',
   datePublished: '2026-12-11',

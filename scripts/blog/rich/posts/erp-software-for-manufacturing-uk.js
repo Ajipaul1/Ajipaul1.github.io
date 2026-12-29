@@ -70,7 +70,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-for-manufacturing-uk/',
   title: 'Manufacturing ERP Software UK: Records, Job by Job',
-  description: 'ERP software for manufacturing in the UK: what to record at each job, the 10-year and 6-year rules, and a which-module-first tool.',
+  description: 'ERP software for manufacturing in the UK: what to record at each job, which module first. We build a working demo first, then quote.',
   h1: 'Manufacturing ERP software in the UK: the records behind every job',
   lede: 'A factory makes two things at once: the product, and the record of how it was made. UK rules care a great deal about the second. This guide walks through seven jobs on a factory floor, says what manufacturing ERP software has to write down at each one, and names the UK rule waiting for that record, with its official source.',
   datePublished: '2026-12-23',

@@ -27,8 +27,8 @@ const IMG = '/assets/images/blog/how-to-choose-a-web-design-company-canada/';
 
 module.exports = {
   url: '/blog/how-to-choose-a-web-design-company-canada/',
-  title: 'How to Choose a Web Design Company in Canada | TechAuditPros',
-  description: 'How to choose a web design company in Canada: seven steps, first-call questions, a weighted proposal scorecard, review and registry checks, contract terms.',
+  title: 'How to Choose a Web Design Company in Canada: 7 Steps',
+  description: 'How to choose a web design company in Canada: seven steps, first-call questions, a scorecard. Starter sites ready in 7 working days.',
   h1: 'How to choose a web design company in Canada: seven steps and a proposal scorecard',
   lede: 'Three proposals arrive. One is cheap, one is polished, one simply feels right, and no two can be compared line by line. This guide gives a Canadian owner a method to start this week: one brief, three companies, a scorecard that turns impressions into numbers, and the checks that protect you before you sign.',
   datePublished: '2026-12-11',

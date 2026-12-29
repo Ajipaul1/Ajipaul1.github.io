@@ -90,7 +90,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/seo-services-uae/',
   title: 'SEO Services UAE: The First Six Months, Piece by Piece',
-  description: 'SEO services in the UAE, piece by piece: six kinds of work, the order to buy them in, what you receive and how to check each one.',
+  description: 'SEO services in the UAE, piece by piece: six kinds of work and the order to buy them in. Try 2 weeks of real SEO work first, no card.',
   h1: 'SEO services in the UAE: the work list for your first six months',
   lede: 'Ask for "SEO services" and you may be handed a monthly fee with a fog around it. Underneath are six kinds of work, and each should leave something in your hands that you can check. This guide lays them out for a business in the UAE: what is done, the order to buy them in over six months, who does what, and what you receive.',
   datePublished: '2026-12-28',

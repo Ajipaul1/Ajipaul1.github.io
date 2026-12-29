@@ -65,8 +65,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/web-design-services-india/',
-  title: 'Web Design Services: What You Should Get | TechAuditPros',
-  description: 'Web design services in India, line by line: what should arrive, how to check it, which phrases hide gaps, and a sheet you can send.',
+  title: 'Web Design Services: What You Should Get, Line by Line',
+  description: 'Web design services in India, line by line: what should arrive and how to check it. Starter sites ready in 7 working days.',
   h1: 'Web design services: what you should get, line by line',
   lede: 'A quotation with six lines can hide forty decisions. This page opens each line: what should arrive, how you can check it in five minutes without being technical, and a sheet you can send to every company you ask.',
   datePublished: '2026-12-16',

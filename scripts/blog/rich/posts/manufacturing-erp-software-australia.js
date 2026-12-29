@@ -12,8 +12,8 @@ const IMG = '/assets/images/blog/manufacturing-erp-software-australia/';
 
 module.exports = {
   url: '/blog/manufacturing-erp-software-australia/',
-  title: 'Manufacturing ERP Software in Australia | TechAuditPros',
-  description: 'Manufacturing ERP software for Australian makers: bills of materials, batch traceability for recalls, costing, stock rules, real screens, a film and questions.',
+  title: 'Manufacturing ERP Software in Australia: See Real Screens',
+  description: 'Manufacturing ERP software for Australian makers: bills of materials, batch tracing, costing. Try a working demo for 2 weeks before you pay.',
   h1: 'Manufacturing ERP software in Australia: from raw materials to recall-ready',
   lede: 'Making things is harder to run than selling them. Raw materials, recipes, batches, machines and orders all have to agree, and in Australia a recall can arrive with a two-day clock. This guide shows what manufacturing ERP software must do for an Australian maker, with real screens, a film and the questions that sort a good system from a costly one.',
   datePublished: '2026-12-10',

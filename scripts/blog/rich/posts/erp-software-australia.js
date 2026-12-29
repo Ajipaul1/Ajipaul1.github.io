@@ -10,8 +10,8 @@ const IMG = '/assets/images/blog/erp-software-australia/';
 
 module.exports = {
   url: '/blog/erp-software-australia/',
-  title: 'ERP Software in Australia: A Buyer\'s Guide | TechAuditPros',
-  description: 'ERP software for Australian businesses: what an ERP system must handle (GST, BAS, STP, Payday Super, privacy), real screens, a video and 12 questions to ask.',
+  title: 'ERP Software in Australia: Buyer\'s Guide, 12 Questions',
+  description: 'ERP software for Australian businesses: GST, BAS, STP, real screens and 12 questions. Try a working demo for 2 weeks before you pay.',
   h1: 'ERP software in Australia: what it must handle, and how to choose',
   lede: 'You built something people rely on. Now the spreadsheets are holding you back. This plain guide shows what ERP software looks like on screen, what it has to do under Australian rules, and the 12 questions that separate a good choice from an expensive one.',
   datePublished: '2026-12-10',

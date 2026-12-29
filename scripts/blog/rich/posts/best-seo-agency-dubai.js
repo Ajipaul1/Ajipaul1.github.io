@@ -65,7 +65,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/best-seo-agency-dubai/',
   title: 'Best SEO Agency in Dubai: How to Check a Top 10 List',
-  description: 'Best SEO agency in Dubai? See how top 10 lists are made, which claims you can check, and how to shortlist three in one afternoon.',
+  description: 'Best SEO agency in Dubai? See how top 10 lists are made, and shortlist three in an afternoon. First 2 weeks of real SEO work cost nothing.',
   h1: 'Best SEO agency in Dubai: how to check a top 10 list before you trust it',
   lede: 'Type "best SEO agency in Dubai" into a search box and you will not meet an agency. You will meet lists: top 10, top 25, best of the year. Some are careful work. Some are advertising in the shape of a ranking. This guide shows how such lists are made, which claims on them you can check, and how to build your own shortlist of three in one afternoon.',
   datePublished: '2026-12-28',

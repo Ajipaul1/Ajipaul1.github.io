@@ -61,7 +61,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/ecommerce-seo-agency-uk/',
   title: 'Ecommerce SEO Agency UK: What Good Work Looks Like',
-  description: 'How to judge an ecommerce SEO agency in the UK: six kinds of shop page, a first-90-days planner, product data and the review rules.',
+  description: 'How to judge an ecommerce SEO agency in the UK: six kinds of shop page, a 90-day planner. Try 2 weeks of real SEO work first, no card.',
   h1: 'Ecommerce SEO agency in the UK: what good work looks like',
   lede: 'An online shop is not one website. It is six kinds of page, and each kind fails in its own way. A good ecommerce SEO agency can tell you which kind it worked on this month, what changed, and why. This guide shows what to expect, page by page, with the UK rules where they apply.',
   datePublished: '2026-12-23',

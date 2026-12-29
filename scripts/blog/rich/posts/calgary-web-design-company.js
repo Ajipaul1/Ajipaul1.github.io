@@ -30,8 +30,8 @@ const IMG = '/assets/images/blog/calgary-web-design-company/';
 
 module.exports = {
   url: '/blog/calgary-web-design-company/',
-  title: 'Calgary Web Design Company: An Honest Hiring Guide | TechAuditPros',
-  description: 'Hiring a Calgary web design company? Quadrant addresses, two-season pages, Alberta PIPA, 5% GST, City licences, three ways to hire and a sample site.',
+  title: 'Calgary Web Design Company: An Honest Hiring Guide',
+  description: 'Hiring a Calgary web design company? Quadrant addresses, Alberta PIPA, GST and a sample site. See our published starter price first.',
   h1: 'Calgary web design company: what your website needs, and three honest ways to hire',
   lede: 'We will say it first: TechAuditPros is in Kochi, India, not in Calgary. This guide is still written for Calgary owners, because a good local website depends on details a generic page never mentions: quadrant addresses, two busy seasons, nearby towns and Alberta\'s own rules. Read it before you hire anyone, including us.',
   datePublished: '2026-12-11',

@@ -16,8 +16,8 @@ const IMG = '/assets/images/blog/seo-agency-brisbane/';
 
 module.exports = {
   url: '/blog/seo-agency-brisbane/',
-  title: 'SEO Agency Brisbane: Local Office or Remote? | TechAuditPros',
-  description: 'Choosing an SEO agency in Brisbane: how the river city searches, which jobs need a local team, six checks for the first call and a written 90-day plan.',
+  title: 'SEO Agency Brisbane: Local Office or Remote? A 90-Day Plan',
+  description: 'Choosing an SEO agency in Brisbane: which jobs need a local team, and a written 90-day plan. Try 2 weeks of real SEO work first, no card.',
   h1: 'SEO agency Brisbane: local office or remote team, and how to choose',
   lede: 'Search for an SEO agency in Brisbane and you get a long page of offices, awards and star ratings. They tell you who is nearby. They do not tell you who will do good work for a business like yours. This guide is written for the owner, by a team that is open about being a long way away: how Brisbane searches, which jobs truly need someone in town, six checks for a first call, and the 90-day plan to ask for in writing.',
   datePublished: '2026-12-14',

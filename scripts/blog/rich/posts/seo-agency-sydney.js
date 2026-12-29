@@ -15,8 +15,8 @@ const IMG = '/assets/images/blog/seo-agency-sydney/';
 
 module.exports = {
   url: '/blog/seo-agency-sydney/',
-  title: 'SEO Agency Sydney: Pick Searches You Can Win | TechAuditPros',
-  description: 'SEO in Sydney is crowded. How Sydney people search by region, three questions to choose winnable searches, a ring plan, and how to judge an agency\'s plan.',
+  title: 'SEO Agency Sydney: Pick the Searches You Can Win',
+  description: 'How Sydney people search by region, and three questions to choose searches you can win. First 2 weeks of real SEO work cost nothing.',
   h1: 'SEO agency Sydney: choose the searches you can win, then the agency',
   lede: 'Sydney is the most crowded search market in the country, and most agency pages say so. Then they ask you to trust them with it. A better start is a smaller question: which searches can a business like yours actually win? This guide shows how Sydney people search, three questions that sort winnable searches from hopeless ones, a plan that starts close to home and widens, and how to tell whether an agency\'s plan makes sense.',
   datePublished: '2026-12-14',

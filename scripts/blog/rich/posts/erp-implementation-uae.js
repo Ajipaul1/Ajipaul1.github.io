@@ -61,8 +61,8 @@ const PLAN = `
 
 module.exports = {
   url: '/blog/erp-implementation-uae/',
-  title: 'ERP Implementation in the UAE: A Dated Plan | TechAuditPros',
-  description: 'ERP implementation in the UAE, week by week: a go-live date planner around Ramadan and Eid, data cleaning in numbers, who does what, and a readiness test.',
+  title: 'ERP Implementation in the UAE: A Dated, Week-by-Week Plan',
+  description: 'ERP implementation in the UAE, week by week: a go-live planner around Ramadan and Eid. Try a working demo for 2 weeks before you pay.',
   h1: 'ERP implementation in the UAE: a calm plan from first meeting to first day',
   lede: 'Changing the system your business runs on is a brave thing to do. It does not have to be a frightening one. Here is the whole journey with real dates, real amounts of work, and a clear way to know when you are ready.',
   datePublished: '2026-12-15',

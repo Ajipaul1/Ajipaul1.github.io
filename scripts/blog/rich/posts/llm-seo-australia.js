@@ -15,8 +15,8 @@ const IMG = '/assets/images/blog/llm-seo-australia/';
 
 module.exports = {
   url: '/blog/llm-seo-australia/',
-  title: 'LLM SEO Australia: Teach AI the Right Facts | TechAuditPros',
-  description: 'LLM SEO for Australian businesses: how AI models learn about you, what they get wrong, the facts page that fixes it and a one-week plan you can follow.',
+  title: 'LLM SEO Australia: Teach AI the Right Facts About You',
+  description: 'LLM SEO for Australian businesses: how AI models learn about you, and the page that fixes it. Start with a 2-week trial of real SEO work.',
   h1: 'LLM SEO in Australia: teach AI the right facts about your business',
   lede: 'Ask an AI assistant about your own business and you may get a surprise: old opening hours, the wrong suburb, a service you stopped offering years ago. LLM SEO is the work of fixing that. It means giving language models clear, matching facts, so that when a customer asks, the answer is right and the answer is you. This guide shows how the models learn, where they go wrong, and a one-week plan to set the record straight.',
   datePublished: '2026-12-14',

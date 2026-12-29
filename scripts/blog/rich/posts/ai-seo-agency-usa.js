@@ -19,8 +19,8 @@ const IMG = '/assets/images/blog/ai-seo-agency-usa/';
 
 module.exports = {
   url: '/blog/ai-seo-agency-usa/',
-  title: 'AI SEO Agency: How to Choose One in the US | TechAuditPros',
-  description: 'How to choose an AI SEO agency in the US: what one does, the eight questions Google says to ask, red flags, what to get in writing and the first 90 days.',
+  title: 'AI SEO Agency: How to Choose One in the US, 8 Questions',
+  description: 'How to choose an AI SEO agency in the US: eight questions, red flags and the first 90 days. Try 2 weeks of real SEO work first, no card.',
   h1: 'AI SEO agency: how to choose one that shows you the work',
   lede: 'Every agency now says it does AI search. Some do careful work. Some have only changed the headline on the same old offer. This guide gives you the questions Google itself says to ask, the promises nobody can keep, and a simple way to compare proposals side by side. We are a search team in Kochi, India, working with US businesses online, so we wrote it the way we would want to be judged.',
   datePublished: '2026-12-12',

@@ -51,8 +51,8 @@ const COST = `
 
 module.exports = {
   url: '/blog/web-design-company-pune/',
-  title: 'Web Design Company in Pune: How to Choose | TechAuditPros',
-  description: 'Choosing a web design company in Pune? See who should own your domain, the rules a company website must follow, and what two quotes cost in three years.',
+  title: 'Web Design Company in Pune: How to Choose, Who Owns What',
+  description: 'Choosing a web design company in Pune? Who should own your domain, what quotes cost over time. Starter sites ready in 7 working days.',
   h1: 'Web design company in Pune: how to choose one that brings you business',
   lede: 'Pune is full of companies that do superb work and have a website that hides it. Here is how to choose the people who will fix that, what must stay in your name, and how to see the true cost of a quote before you sign.',
   datePublished: '2026-12-15',

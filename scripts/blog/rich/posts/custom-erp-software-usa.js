@@ -68,7 +68,7 @@ ${qRows}
 module.exports = {
   url: '/blog/custom-erp-software-usa/',
   title: 'Custom ERP Software in the USA: Who Owns the Code?',
-  description: 'Custom ERP software in the USA: who owns the code under US copyright law, seven points to get in writing, and when to build.',
+  description: 'Custom ERP software in the USA: who owns the code, and seven points to get in writing. We build a working demo first, then quote.',
   h1: 'Custom ERP software in the USA: who owns the code, and what to get in writing',
   lede: 'Custom ERP software is business software written for one company: your orders, stock, purchasing and accounts in one system, built around the way you already work. Most guides stop at "build or buy". This one starts with a question that decides what your money buys: when an outside company writes the code, who owns it? United States copyright law gives an answer that surprises many owners.',
   datePublished: '2026-12-28',

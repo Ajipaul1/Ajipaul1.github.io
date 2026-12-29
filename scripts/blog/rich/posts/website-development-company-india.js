@@ -61,8 +61,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/website-development-company-india/',
-  title: 'Website Development Company in India: Guide | TechAuditPros',
-  description: 'Choosing a website development company in India for a larger business: who must agree, a two-page brief, a scoring tool, security and data.',
+  title: 'Website Development Company in India: Guide, Scoring Tool',
+  description: 'Choosing a website development company in India for a larger business: a scoring tool. Get a written plan with a price before you commit.',
   h1: 'How to choose a website development company in India: a guide for larger businesses',
   lede: 'In a large company, the website belongs to everybody and to nobody. Marketing wants it beautiful, IT wants it safe, legal wants it quiet and purchase wants it cheap. This guide helps you choose a web design company in India that all four can live with.',
   datePublished: '2026-12-16',

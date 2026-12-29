@@ -1,0 +1,222 @@
+# ctr_lines.txt : the lines Google shows for each page (title + description), written so each one gives a reason to click.
+# Applied by scripts/seo/ctr_lines.py (safe to run again after every build).
+# Format:  url | title ("=" keeps the page's title) | description text | offer code ("-" = the text is the whole description)
+# Offer codes are expanded by the script. Rules: title <= 60 characters, description fits Google's line (930 px),
+# keyword stays first, only saved offers, no SEO trial on India pages, no price or the word "free" on blog-engine posts.
+
+# ---------- main and country pages ----------
+/ae/abu-dhabi/ | SEO Services in Abu Dhabi: First 2 Weeks Free, No Card | SEO services, websites and ERP for Abu Dhabi businesses. Try 2 weeks of real SEO work first, no card, then AED 1,499 a month. | -
+/ae/dubai/ | SEO Expert in Dubai: SEO Packages, First 2 Weeks Free | SEO expert and local SEO packages in Dubai: 2 weeks of real SEO work at no cost, no card, then AED 1,499 a month. | -
+/ae/ecommerce-website-development/ | = | Ecommerce website development for Dubai and the UAE: VAT invoices, local payments, cash on delivery, Arabic. Written plan first. | -
+/ae/erp/ | ERP Software for the UAE: Working Demo Before You Pay | Custom ERP for UAE traders, contractors and manufacturers, with VAT, Corporate Tax and WPS. Try a working demo first. | -
+/ae/erp/automotive/ | Automotive ERP Software UAE: Try a Working Demo First | Automotive ERP for UAE dealers, workshops and parts traders: vehicle stock, job cards, parts and VAT. Try a working demo for 2 weeks. | -
+/ae/erp/construction/ | Construction ERP Software UAE: Demo Before You Pay | Construction ERP for UAE contractors: BOQ costing, variations, retention, progress billing and WPS. We build a working demo first. | -
+/au/ | = | ERP software, websites and SEO for Australian businesses. Websites from A$499; SEO at A$699 a month with the first 2 weeks free. | -
+/au/erp/ | Custom ERP Software Development for Australia: Demo First | Custom ERP software for Australian businesses: accounts, stock, orders and reports in one system. Try a working demo for 2 weeks. | -
+/au/website-development/ | Website Development Services Australia: Sites From A$499 | Website development for Australian businesses: fast, clear on every screen and ready for search. Starter sites from A$499. | -
+/ca/ | = | ERP software, websites and SEO for Canadian businesses. Websites from CA$399; SEO at CA$599 a month with the first 2 weeks free. | -
+/ca/erp/ | Custom Enterprise ERP Development for Canada: Demo First | Custom ERP software for Canadian businesses: stock, orders, finance and daily work in one system. Try a working demo before you pay. | -
+/ca/seo-services/ | Local SEO, AEO & GEO Services in Canada: 2 Weeks Free | Local SEO, technical SEO, AEO and GEO for Canadian businesses. First 2 weeks of real work cost nothing, then CA$599 a month. | -
+/ca/toronto/ | = | ERP software, websites and SEO for Toronto businesses, delivered remotely. Websites from CA$399; first 2 weeks of SEO work free. | -
+/ca/website-development/ | Custom Website Design & Development Canada: From CA$399 | Custom website design and development for Canadian businesses: fast, SEO-ready and built to convert. Starter sites from CA$399. | -
+/in/erp-software-kerala/ | ERP Software Company in Kerala: Try a Working Demo First | ERP software company in Kerala: custom ERP for stock, orders, jobs and billing in one system. Try a working demo for 2 weeks first. | -
+/in/lucknow/ | = | Website development and search for Lucknow businesses, built in code and handed over to you. Starter websites from ₹7,999. | -
+/in/mumbai/ | = | SEO, online stores, websites and custom ERP for Mumbai, Navi Mumbai and Thane. Websites from ₹7,999; a written plan first. | -
+/in/vadodara/ | = | Search and website development for Vadodara manufacturing, chemical and engineering firms. Websites from ₹7,999, domain included. | -
+/in/website-design-kochi/ | Website Design Company in Kochi, Kerala: From ₹7,999 | Website design company in Kochi, Kerala: business websites and online stores, ready for Google and AI search. Sites from ₹7,999. | -
+/uk/ | = | Custom ERP, websites and SEO for UK businesses, with MTD-ready VAT records. Websites from £299; first 2 weeks of SEO work free. | -
+/uk/erp/ | Custom ERP Software Development UK: Demo Before You Pay | Custom and manufacturing ERP for UK businesses: stock, orders, production and finance, MTD-ready. Try a working demo for 2 weeks. | -
+/uk/london/ | = | Custom ERP, websites and search work for London businesses, working with Xero and Sage. ERP demo first; 2 weeks of SEO work free. | -
+/uk/manchester/ | ERP Software for Manchester Manufacturers: Try a Demo First | Custom manufacturing and cloud ERP for Greater Manchester: stock, works orders, purchasing, finance. Try a working demo before you pay. | -
+/uk/reading/ | Web Design & Development in Reading, Berkshire: From £299 | Web design and development for businesses in Reading, Berkshire: fast, clear websites built to be found. Starter sites from £299. | -
+/uk/scotland/ | ERP Software for Scotland, Edinburgh & Aberdeen: Demo First | Custom ERP for Edinburgh, Aberdeen and all of Scotland: field work, batch traceability, stock, works orders. Try a working demo first. | -
+/uk/seo-services/ | SEO Services for UK Businesses: First 2 Weeks Free, No Card | SEO services for UK businesses: technical SEO, content, local and links, plus AEO and GEO. First 2 weeks cost nothing, then £399 a month. | -
+/uk/website-development/ | Website Development Services for UK Businesses: From £299 | Custom website design and development for UK businesses: fast, mobile-first and ready for Google and AI search. Sites from £299. | -
+/us/ | = | Custom ERP software, websites and SEO for US businesses. Websites from $399; SEO at $499 a month with the first 2 weeks free. | -
+/us/erp/ | Custom ERP Software Development in the USA: Try a Demo First | Custom ERP software for US businesses: inventory, orders, purchasing, production and finance in one system. Try a working demo first. | -
+/us/seo-services/ | SEO Services for US Businesses: First 2 Weeks Free, No Card | Technical, local and content SEO plus AEO and GEO for US businesses. First 2 weeks of real work cost nothing, then $499 a month. | -
+/us/website-development/ | Website Design & Development Services USA: From $399 | Custom website design and development for US businesses: fast, mobile-first and ready for Google and AI search. Sites from $399. | -
+/erp-software/ | Custom ERP Software Company in India: Try a Demo First | Custom ERP software from TechAuditPros in Kochi, India: stock, orders, jobs and billing in one system. Try a working demo for 2 weeks. | -
+/website-design/ | Website Design Company in India: Websites From ₹7,999 | Website design and development from TechAuditPros: business websites and online stores, ready for search. Starter sites from ₹7,999. | -
+/website-design-pricing/ | Website Design Pricing: From $399, £299 or ₹7,999 | Starter website prices in your own currency: up to 5 pages with keyword research and the domain, ready in 7 working days. | -
+
+# ---------- blog posts built by the blog engine (no price, no "free") ----------
+/blog/ai-search-optimization-usa/ | AI Search Optimization: A US Owner's 30-Day Plan | AI search optimization for US businesses: how AI answers pick sources, and a 30-day plan. | S1
+/blog/ai-seo-agency-australia/ | = | How to choose an AI SEO agency in Australia: a 20-minute check and the proof to ask for. | S4
+/blog/ai-seo-agency-canada/ | = | Hiring an AI SEO agency in Canada? Five things Google says to ignore, and why French matters. | S2
+/blog/ai-seo-agency-uk/ | = | AI SEO agency in the UK: the robots that read your site, a robots.txt builder, proof rules. | S3
+/blog/ai-seo-agency-usa/ | AI SEO Agency: How to Choose One in the US, 8 Questions | How to choose an AI SEO agency in the US: eight questions, red flags and the first 90 days. | S1
+/blog/answer-engine-optimization-usa/ | = | Answer engine optimization for US businesses: find real questions, write the answer first. | S4
+/blog/automotive-erp-software-uae/ | Automotive ERP Software UAE: How to Choose, Demo Test | How to choose automotive ERP software in the UAE: one job card in numbers, a demo test. | E1
+/blog/best-seo-agency-abu-dhabi/ | = | There is no official best SEO agency in Abu Dhabi. Ask for six proofs and count them. | S1
+/blog/best-seo-agency-dubai/ | = | Best SEO agency in Dubai? See how top 10 lists are made, and shortlist three in an afternoon. | S2
+/blog/best-web-design-company-uae/ | = | No web design company is best for every UAE business. Score three on speed and Arabic. | W2
+/blog/best-web-design-company-usa/ | = | Find the best web design company for a US business in one afternoon: speed, access, ownership. | W1
+/blog/calgary-web-design-company/ | = | Hiring a Calgary web design company? Quadrant addresses, Alberta PIPA, GST and a sample site. | W3
+/blog/cloud-erp-australia/ | Cloud ERP in Australia (2026): What to Check Before You Buy | Cloud ERP in Australia: where your data lives, ATO record rules and who backs it up. | E3
+/blog/cloud-erp-software-usa/ | Cloud ERP Software: A US Buyer's Guide, 12 Questions | Cloud ERP software for US businesses: real screens, the four kinds and 12 questions to ask. | E1
+/blog/custom-erp-software-usa/ | = | Custom ERP software in the USA: who owns the code, and seven points to get in writing. | E2
+/blog/digital-marketing-agency-uae/ | = | A digital marketing agency in the UAE sells many channels. Pick your first one or two. | S3
+/blog/ecommerce-seo-agency-uk/ | = | How to judge an ecommerce SEO agency in the UK: six kinds of shop page, a 90-day planner. | S1
+/blog/ecommerce-website-development-australia/ | = | Ecommerce website development in Australia: platforms, payments, GST, a sample store. | P1
+/blog/ecommerce-website-development-canada/ | = | Ecommerce website development for Canadian makers: tax by province, shipping and US duties. | P2
+/blog/ecommerce-website-development-company-uk/ | = | Ecommerce website development in the UK, planned back from the pay button. | P1
+/blog/ecommerce-website-development-mumbai/ | Ecommerce Website Development in Mumbai: Get 4 Things Right | Ecommerce website development in Mumbai: true stock counts, the right GST bill, a test plan. | P2
+/blog/ecommerce-website-development-usa/ | = | Ecommerce website development for US stores: shipping rule, sales tax, cards, ADA. | P1
+/blog/erp-and-accounting-software-uae/ | = | ERP or accounting software for a UAE business? One order followed through both. | E3
+/blog/erp-implementation-canada/ | = | ERP implementation in Canada: what to move, when to switch and eight tests before go-live. | E2
+/blog/erp-implementation-uae/ | ERP Implementation in the UAE: A Dated, Week-by-Week Plan | ERP implementation in the UAE, week by week: a go-live planner around Ramadan and Eid. | E1
+/blog/erp-implementation-uk/ | = | A UK plan for ERP implementation: six stages, a safe data move and a go-live day picker. | E3
+/blog/erp-software-australia/ | ERP Software in Australia: Buyer's Guide, 12 Questions | ERP software for Australian businesses: GST, BAS, STP, real screens and 12 questions. | E1
+/blog/erp-software-canada/ | = | ERP software for Canada: the 13 sales tax regions it must handle, and the six-year record rule. | E2
+/blog/erp-software-companies-in-dubai/ | = | How to check ERP software companies in Dubai: licence search, fair payment stages. | E3
+/blog/erp-software-development-company-uk/ | = | How a UK firm should choose an ERP software development company: code, data, hand-over. | E1
+/blog/erp-software-for-manufacturing-uk/ | = | ERP software for manufacturing in the UK: what to record at each job, which module first. | E2
+/blog/erp-software-for-manufacturing-usa/ | = | ERP software for manufacturing in the USA: six records, lot tracing, FDA and OSHA rules. | E3
+/blog/erp-software-for-small-business-uk/ | = | ERP software for small business in the UK: when a spreadsheet is enough, where to start. | E1
+/blog/erp-software-for-small-business-usa/ | = | ERP software for small business in the USA: signs you need it, and signs you do not. | E2
+/blog/erp-software-uae/ | = | ERP software in the UAE, chosen by a test: one booking to check in any demo, a scorecard. | E3
+/blog/erp-system-uk/ | = | What an ERP system is for a UK business, the seven UK rules it must handle, a rule finder. | E1
+/blog/how-to-choose-a-web-design-company-canada/ | How to Choose a Web Design Company in Canada: 7 Steps | How to choose a web design company in Canada: seven steps, first-call questions, a scorecard. | W1
+/blog/how-to-choose-an-seo-agency-australia/ | = | How to choose an SEO agency in Australia in two weeks: a one-page brief, proposals compared. | S2
+/blog/llm-seo-australia/ | LLM SEO Australia: Teach AI the Right Facts About You | LLM SEO for Australian businesses: how AI models learn about you, and the page that fixes it. | S3
+/blog/llm-seo-uk/ | = | LLM SEO for UK businesses: the five public places AI reads about you, a fact sheet builder. | S1
+/blog/llm-seo-usa/ | LLM SEO: How AI Crawlers Read Your Website, 1-Hour Check | LLM SEO for US businesses: the AI crawlers by name, robots.txt, llms.txt, a one-hour check. | S4
+/blog/local-seo-agency-uk/ | = | How to choose a local SEO agency in the UK: Google's rules for agencies, a four-key check. | S2
+/blog/local-seo-agency-usa/ | = | How to choose a local SEO agency in the US: seven questions to ask and tactics to refuse. | S3
+/blog/local-seo-canada/ | = | Local SEO in Canada: what decides the map results, the 2027 holiday hours to set, and French. | S1
+/blog/local-seo-services-australia/ | = | Local SEO services in Australia, job by job: twelve tasks, suburb pages, the first 30 days. | S4
+/blog/local-seo-services-uk/ | = | What local SEO services should deliver in three months for a UK business: nine jobs. | S2
+/blog/local-seo-services-usa/ | = | What local SEO services include in the US: a month-by-month plan and how to tell it works. | S3
+/blog/manufacturing-erp-software-australia/ | Manufacturing ERP Software in Australia: See Real Screens | Manufacturing ERP software for Australian makers: bills of materials, batch tracing, costing. | E1
+/blog/responsive-web-design-company-uae/ | Responsive Web Design Company in UAE: 10-Point Checklist | Choosing a responsive web design company in the UAE: a 10-point checklist, Arabic layouts. | W2
+/blog/seo-agency-brisbane/ | SEO Agency Brisbane: Local Office or Remote? A 90-Day Plan | Choosing an SEO agency in Brisbane: which jobs need a local team, and a written 90-day plan. | S1
+/blog/seo-agency-dubai/ | = | Hiring an SEO agency in Dubai? Eight clauses for the agreement and a first-90-days plan. | S4
+/blog/seo-agency-sydney/ | SEO Agency Sydney: Pick the Searches You Can Win | How Sydney people search by region, and three questions to choose searches you can win. | S2
+/blog/seo-company-canada/ | = | Choosing an SEO company in Canada: five Canadian rules it must know, and what to ask. | S3
+/blog/seo-services-uae/ | = | SEO services in the UAE, piece by piece: six kinds of work and the order to buy them in. | S1
+/blog/seo-services-uk/ | = | SEO services in the UK: the eight you can buy, and a picker for your first three. | S4
+/blog/small-business-erp-cost-australia/ | Small Business ERP Cost in Australia (2026): Calculator | What small business ERP costs in Australia: every cost line, hidden costs, a 3-year calculator. | E2
+/blog/technical-seo-agency-uk/ | = | How to choose a technical SEO agency in the UK: six audit chapters, Google's pass marks. | S2
+/blog/web-design-company-brisbane/ | Web Design Company Brisbane: A Buyer's Guide, Red Flags | Choosing a web design company in Brisbane: the Australian rules, a sample design, red flags. | W3
+/blog/web-design-company-canada/ | = | What a web design company in Canada should deliver: scope, a weekly plan, privacy, access. | W1
+/blog/web-design-company-dubai/ | = | Check a web design company in Dubai before you hire: trade licence, domain, Arabic, hosting. | W2
+/blog/web-design-company-near-me-usa/ | Web Design Company Near Me: US Guide, 12-Point Checklist | Web design company near me in the US? When local matters, when remote works, a checklist. | W3
+/blog/web-design-company-pune/ | Web Design Company in Pune: How to Choose, Who Owns What | Choosing a web design company in Pune? Who should own your domain, what quotes cost over time. | W1
+/blog/web-design-company-uk/ | Web Design Company UK: How to Choose One, 7-Line Test | How to choose a web design company in the UK: who owns the site, a seven-line leaving test. | W2
+/blog/web-design-services-australia/ | = | What web design services include in Australia: a one-page brief, trade mark checks, a sample. | W3
+/blog/web-design-services-india/ | Web Design Services: What You Should Get, Line by Line | Web design services in India, line by line: what should arrive and how to check it. | W1
+/blog/web-design-services-uae/ | = | Web design services in the UAE: Arabic pages, a .ae domain, prices with VAT, consent forms. | W2
+/blog/web-design-services-uk/ | Web Design Services UK: Which Do You Need First? | Web design services in the UK, sorted by the problem they solve, with a sample hotel website. | W3
+/blog/web-development-company-australia/ | = | Hiring a web development company in Australia: code ownership and a handover list. | P1
+/blog/web-development-company-canada/ | = | When a Canadian business needs a web development company, not just a designer. | P2
+/blog/web-development-company-uk/ | = | Hiring a web development company in the UK? Website or web app, and what to sign first. | P1
+/blog/web-development-company-usa/ | = | What a US business should settle with a web development company: code ownership, ADA, privacy. | P2
+/blog/website-designer-near-me-canada/ | = | Website designer near me in Canada? What local really adds, and a sample bilingual site. | W1
+/blog/website-designer-near-me-india/ | Website Designer Near Me: Who Fits Your Job? 6 Questions | Website designer near me: freelancer, local company or remote team? Six questions decide. | W2
+/blog/website-designer-near-me-usa/ | = | Website designer near me? What nearness really buys, and how to check any designer. | W3
+/blog/website-development-company-india/ | Website Development Company in India: Guide, Scoring Tool | Choosing a website development company in India for a larger business: a scoring tool. | P1
+/blog/website-development-company-uae/ | = | How to brief a website development company in the UAE: licence, .ae domain, VAT, hand-over. | P2
+/blog/wordpress-website-development-mumbai/ | WordPress Website Development in Mumbai: Fast and Safe | WordPress website development in Mumbai: when it is the right tool, how to keep it fast and safe. | W1
+
+# ---------- older blog posts ----------
+/blog/advantages-partnering-ai-white-label-seo.html | = | What an agency gains from a white-label SEO partner that uses AI, and what to check first. | G1
+/blog/aeo-and-geo-explained.html | = | What AEO and GEO mean, how they differ from SEO, and what changes about the work. | G2
+/blog/aeo-geo-for-indian-businesses-cited-by-ai-answers.html | = | AEO and GEO for India: what AI Overviews, ChatGPT and Perplexity quote, how to write for it. | I1
+/blog/ai-in-digital-marketing/ | = | How AI is changing digital marketing: GEO, AEO and your SEO budget for AI search. | G1
+/blog/benefits-of-erp-uk.html | The Benefits of ERP, With the Costs Left In (UK Sums) | The benefits of ERP with a number on each one, and the sums to see whether it pays for you. | E1
+/blog/best-erp-software-in-india-for-whom-honestly.html | = | There is no best ERP in India, only a best fit for a size, a sector and a production method. | E2
+/blog/custom-website-vs-template.html | = | Custom website, template or builder? Speed, SEO, ownership and cost compared, a simple rule. | W2
+/blog/ecommerce-seo-strategy/ | = | Ecommerce SEO strategy: better collection pages, duplicate content fixed, product schema. | G2
+/blog/ecommerce-website-development-india-shopify-woocommerce-custom.html | = | Shopify, WooCommerce or custom for an Indian store? Fees, GST invoices, payments, stock. | P2
+/blog/ecommerce-website-development-uk.html | = | What an ecommerce build involves in the UK: VAT, stock, delivery, returns and cost. | P1
+/blog/enterprise-ai-adoption-literacy-integration-guide.html | = | A playbook for bringing AI into a company: where to adopt it and the skills teams need. | D1
+/blog/erp-for-small-business-uk.html | = | ERP for UK small businesses: five signs you have outgrown spreadsheets. | E3
+/blog/erp-implementation-guide.html | = | ERP implementation from decision to daily use: the 8 steps, timelines and why projects fail. | E1
+/blog/erp-implementation-uk-guide.html | = | ERP implementation for UK businesses: seven phases, realistic timelines, what drives cost. | E2
+/blog/erp-software-price-in-india-what-the-quote-contains.html | = | Published ERP prices in India run from ₹5,500 a year to ₹1 crore. See what a quote holds. | E3
+/blog/erp-system-examples.html | = | ERP system examples by business type: what a distributor, manufacturer, retailer and clinic run. | D1
+/blog/erp-vs-crm.html | = | ERP runs the back office; CRM runs the front office. The difference, and if you need both. | E1
+/blog/full-service-vs-diy-erp-agency-canada.html | = | DIY platform or full-service partner for ERP, websites and SEO in Canada? Five questions. | E2
+/blog/generative-engine-optimization-geo/ | Generative Engine Optimization (GEO): Guide and Checklist | What generative engine optimization (GEO) is and what gets a page cited in AI answers. | G1
+/blog/gst-e-invoicing-and-your-erp-india.html | = | GST e-invoicing and your ERP: IRN, QR codes, e-way bills and what to automate. | E1
+/blog/how-long-does-seo-take-uk.html | = | How long SEO takes, month by month: what changes fastest and what takes a year. | S1
+/blog/how-much-does-a-website-cost.html | = | A business website costs from US$20 a month on a DIY builder to US$75,000+ from an agency. | Our starter sites are $399.
+/blog/how-much-does-seo-cost-small-business/ | = | How much SEO costs for a small business: monthly packages, hourly rates, return. | G1
+/blog/how-to-build-an-seo-strategy.html | = | How to build an SEO strategy: an 8-step framework, a 12-month roadmap, how to measure it. | G2
+/blog/how-to-choose-a-web-development-company.html | = | How to choose a web development company: 15 questions to ask and the red flags. | P1
+/blog/how-to-choose-erp-software.html | = | How to choose ERP software: score the options, ask every vendor the same 15 questions. | E2
+/blog/how-to-design-a-website.html | = | How to design a website in 8 stages, from goals and content to wireframes and handoff. | W1
+/blog/how-to-do-local-seo/ | = | How to do local SEO step by step: Google Business Profile, listings, reviews, area pages. | G1
+/blog/how-to-fix-crawlability-issues/ | = | How to fix crawlability issues: robots.txt, server logs, rendering, pages Google cannot reach. | G2
+/blog/how-to-get-a-business-website.html | = | How to get a business website: DIY, freelancer or agency, and what a launch-ready site needs. | W2
+/blog/how-to-get-to-the-top-of-google.html | = | How to reach the top of Google: pick a winnable search, fix what blocks you, earn trust. | G1
+/blog/how-to-make-a-website-mobile-friendly.html | = | A mobile-friendly website is readable, tappable and fast on a phone. Here are 14 fixes. | W3
+/blog/how-to-outsource-web-development-to-india.html | = | How to outsource web development to India: the written brief, a paid trial, a clean handover. | P2
+/blog/how-to-qualify-leads-for-seo-agency/ | = | How to qualify leads for an SEO agency: technical condition, budget fit, search potential. | G2
+/blog/how-to-rank-in-ai-overviews-and-chatgpt.html | = | How to appear in AI Overviews and ChatGPT, and how to write a quotable passage. | G1
+/blog/how-to-structure-a-website.html | = | How to structure a website: which pages you need, how to nest them, what URLs should look like. | W1
+/blog/internal-linking-and-nofollow.html | = | Internal linking done right: how many links per page, anchor text, and when nofollow helps. | G2
+/blog/international-seo-guide.html | = | International SEO: structure a site so the right country or language version ranks. | G1
+/blog/is-sage-an-erp-vs-accounting-software.html | = | Sage 200 and Intacct are ERP; Sage 50, Xero and QuickBooks are accounting software. | E3
+/blog/is-seo-dead.html | = | Is SEO dead? What AI Overviews and ChatGPT changed, what still works, 7 adjustments. | G2
+/blog/keyword-research-guide.html | = | How to do keyword research: 6 steps to find what customers search for. | G1
+/blog/local-seo-india-the-free-things-first.html | = | Most winnable local searches in India are lost to incomplete Google Business Profiles. | I1
+/blog/manufacturing-erp-india-mrp-gst-einvoicing-eway-bills.html | = | What a manufacturing ERP in India must do: BOMs, MRP, job work, GST and e-way bills. | E1
+/blog/manufacturing-erp-small-manufacturers.html | = | Manufacturing ERP connects bills of materials, work orders, stock, purchasing and costing. | E2
+/blog/manufacturing-erp-software-uk.html | = | Manufacturing ERP software in the UK: works orders, MRP, traceability, true cost of goods. | E3
+/blog/mrp-vs-erp-vs-wms.html | = | MRP plans what to make and buy, ERP is the system of record, WMS runs the warehouse. | D1
+/blog/offshore-developer-center-dubai.html | = | Why UAE companies build dedicated offshore developer centres and outsource SEO back-office work. | P2
+/blog/offshore-software-development-guide.html | = | Offshore software development: what work to send, how onboarding runs, security, code ownership. | D1
+/blog/on-page-vs-off-page-seo.html | = | On-page SEO is everything you control on your own pages: content, titles, headings, links. | G2
+/blog/outsource-seo-services-au-tips.html | = | For Australian agencies outsourcing website management, web development and SEO tasks. | S1
+/blog/outsource-website-management-canada.html | = | Why Canadian businesses outsource website management, and what to agree first. | P1
+/blog/outsourcing-technical-seo-agency-guide.html | = | How agencies outsource technical SEO: Core Web Vitals, structured data, hreflang, audits. | G1
+/blog/payroll-workplace-pension-integration-uk.html | = | How UK payroll connects to time capture, job costing and pensions: what to automate. | E1
+/blog/python-for-seo/ | = | How Python helps technical SEO: automate sitemap audits, pull meta tags, read server logs. | G2
+/blog/react-vs-nextjs-for-seo/ | React vs Next.js for SEO: Which to Choose, and When | React or Next.js for SEO: why client-side rendering can delay indexing, what Next.js fixes. | P2
+/blog/redesign-website-without-losing-seo.html | = | Redesign a website without losing SEO: the page inventory, the redirect map, launch tests. | P1
+/blog/saas-vs-custom-software/ | SaaS vs Custom Software Development: Which Fits You? | SaaS or custom software? Compare control of your data, speed and running costs. | D1
+/blog/seo-content-writing.html | = | SEO content writing that answers a real question and gets quoted by AI: process, structure. | G1
+/blog/seo-cost-in-india-what-drives-the-price.html | = | Why SEO prices in India differ so much: what packages contain and how to compare quotes. | I1
+/blog/seo-freelancer-or-agency-india-honest-comparison.html | = | SEO freelancer, consultant or agency in India? What each gives you and where each fails. | I2
+/blog/seo-friendly-web-design-guide/ | SEO-Friendly Web Design: A Practical Guide and Checklist | Design a website search engines can crawl and people can use: structure, speed, a checklist. | W2
+/blog/seo-vs-sem.html | = | SEO earns unpaid search visibility; SEM adds paid search ads. See which to pay for. | G2
+/blog/shopify-seo-for-indian-stores.html | = | Shopify SEO for Indian stores: fix duplicate collection pages, missing schema, slow themes. | I1
+/blog/staff-augmentation-vs-local-hiring-cost.html | = | Staff augmentation or local hiring? Compare the full cost of each route and how vetting works. | P2
+/blog/tally-zoho-busy-or-custom-when-to-outgrow.html | = | Tally, Zoho, Busy or custom software? What each does well, five signs you have outgrown it. | E2
+/blog/technical-seo-vs-on-page-seo-explained.html | = | Technical SEO asks if Google can reach your pages; on-page asks if they deserve to rank. | G1
+/blog/title-tags-and-meta-descriptions.html | = | The title tag is the clickable headline in search results; the meta description sits beneath. | G2
+/blog/web-application-vs-website.html | = | A website presents information; a web application lets users log in, transact, manage data. | D1
+/blog/web-development-services-what-you-buy.html | = | What web development services include, how to compare quotes, what you should own. | P1
+/blog/website-design-vs-development.html | = | Design is how your website looks and guides visitors; development makes it fast and secure. | W3
+/blog/website-development-cost-in-india-what-moves-the-number.html | = | What a website costs in India, from a template to a custom platform, what moves the number. | WI
+/blog/what-are-backlinks.html | = | What backlinks are, why they still matter, 9 honest ways to earn them, tactics to avoid. | G1
+/blog/what-are-seo-services-uk.html | = | What SEO services include: the audit, technical fixes, content, links, local and AI search. | S2
+/blog/what-does-a-web-developer-do.html | = | What a web developer does day to day, how a designer differs, which one your job needs. | P2
+/blog/what-is-a-content-audit.html | = | A content audit is an inventory of every page on your site, scored against what people search. | G2
+/blog/what-is-a-content-strategy.html | = | A content strategy is the plan for what you publish, for whom and why. | G1
+/blog/what-is-a-landing-page-conversion.html | = | What a landing page conversion is, how to work out the rate, 12 changes that improve it. | W1
+/blog/what-is-an-hris-uk.html | = | What an HRIS is, how it differs from HCM and HRMS, and when a spreadsheet is still fine. | E3
+/blog/what-is-an-seo-audit.html | = | What an SEO audit is: the 6 areas it covers, realistic cost, how to act on what it finds. | G2
+/blog/what-is-cloud-erp.html | = | Cloud ERP is ERP software that runs on internet-hosted servers instead of your own. | E1
+/blog/what-is-crm-software.html | = | What CRM software is, what it costs, and when it belongs inside your ERP. | D1
+/blog/what-is-digital-marketing/ | = | What digital marketing is, in plain English: the main types, the benefits, how to start. | G1
+/blog/what-is-enterprise-seo.html | = | What enterprise SEO is and what changes at thousands of pages: governance, templates, links. | G2
+/blog/what-is-erp-software-plain-english.html | What Is ERP Software? A Plain-English Guide for Owners | What ERP software is in plain English: what it connects, what it replaces, when you need it. | E2
+/blog/what-is-hr-software.html | = | HR software stores employee records and automates onboarding, leave and payroll data. | E3
+/blog/what-is-seo.html | = | What SEO is and how it works: how Google and AI search find you, the three types, the cost. | G1
+/blog/what-is-serp-in-seo/ | = | What a SERP is in SEO: how results pages are built, rich snippets and AI Overviews. | G2
+/blog/what-is-technical-seo.html | = | Technical SEO makes a website easy for search engines and AI crawlers to crawl and cite. | G1
+/blog/what-is-this-website-built-with.html | = | How to see what platform, hosting and tools any website uses, with nothing but a browser. | W2
+/blog/what-is-web-development.html | = | What web development is: front end, back end and infrastructure, what to ask a developer. | P1
+/blog/what-should-an-seo-report-include.html | = | A good SEO report answers three questions: what changed, what moved and what is next. | G2
+/blog/what-to-look-for-outsourcing-website-management.html | = | Before you outsource website management, check daily work, security and who holds the logins. | P2
+/blog/what-website-maintenance-includes.html | = | The seven jobs in website maintenance, which are necessary and which are padding. | P1
+/blog/white-label-seo-agency-uk-growth.html | = | Why UK agencies use white-label SEO back offices to avoid London overheads. | S3
+/blog/why-agencies-outsource-seo-to-india.html | = | Why agencies outsource technical SEO, schema and web fixes to India: capacity, QA. | G1
+/blog/why-choose-indian-seo-agency/ | = | Why businesses in the US, Canada and Australia choose Indian agencies for technical SEO. | S4
+/blog/why-seo-is-important-business-case.html | = | The business case for SEO: what it is good at, what it is bad at, when paid search is better. | G2
+/blog/why-your-website-is-slow-on-indian-mobile-data-five-fixes.html | = | Why your website is slow on Indian mobile data: heavy images, builder themes, far hosting. | WI
+/blog/wordpress-website-development-india-done-properly.html | = | WordPress suits most Indian small businesses, yet most builds get it wrong. Do it properly. | WI
+/blog/wordpress-website-done-properly.html | How to Build a WordPress Website Properly: Fast, Secure | When WordPress is a good choice, how to keep it fast and secure, how many plugins is too many. | W3

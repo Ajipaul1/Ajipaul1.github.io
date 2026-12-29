@@ -53,7 +53,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-implementation-canada/',
   title: 'ERP Implementation in Canada: 8 Tests Before Go-Live',
-  description: 'ERP implementation in Canada: what to move, when to switch, the Canadian setup, and eight tests with the figures you should see.',
+  description: 'ERP implementation in Canada: what to move, when to switch and eight tests before go-live. We build a working demo first, then quote.',
   h1: 'ERP implementation in Canada: move, set up, test, then switch',
   lede: 'Most guides to ERP implementation describe the same stages in the same order, and they are right as far as they go. What they leave out is the part that is Canadian. Here a new system has to carry six years of records, start on the right day for the tax return and the pay slips, charge a different tax in each province, and sometimes speak French. This guide takes those four decisions in order, and ends with eight tests you can run yourself.',
   datePublished: '2026-12-28',

@@ -49,7 +49,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/seo-company-canada/',
   title: 'SEO Company in Canada: 5 Canadian Rules It Must Know',
-  description: 'Choosing an SEO company in Canada: five Canadian rules it must work within, a rule finder for your business, and what to ask.',
+  description: 'Choosing an SEO company in Canada: five Canadian rules it must know, and what to ask. Start with a 2-week trial of real SEO work.',
   h1: 'SEO company in Canada: five rules it must know before it touches your site',
   lede: 'Most advice on choosing an SEO company is the same in every country: look at results, read reviews, compare prices. In Canada there is a better first test. Search work here runs into real Canadian rules, on email, on reviews, on French, on accessibility and on privacy. A company that knows them protects you. A company that has never heard of them can get you into trouble while it gets you clicks.',
   datePublished: '2026-12-28',

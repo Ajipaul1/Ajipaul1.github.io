@@ -11,8 +11,8 @@ const IMG = '/assets/images/blog/cloud-erp-australia/';
 
 module.exports = {
   url: '/blog/cloud-erp-australia/',
-  title: 'Cloud ERP in Australia (2026): What to Check | TechAuditPros',
-  description: 'Cloud ERP in Australia: where your data lives, privacy and ATO record rules, who backs it up, internet drops and leaving a provider. Real screens and a film.',
+  title: 'Cloud ERP in Australia (2026): What to Check Before You Buy',
+  description: 'Cloud ERP in Australia: where your data lives, ATO record rules and who backs it up. Your team tries a working demo before any quote.',
   h1: 'Cloud ERP in Australia: your whole business, wherever you are',
   lede: 'Cloud ERP lets you run stock, sales, bills and the books from a laptop in the office, a tablet in the shed or a phone in the car park. The question is not whether it works; it is where your records live, who keeps them safe and how you take them with you if you leave. This guide answers those questions for Australian businesses, with official sources, real screens and a short film.',
   datePublished: '2026-12-10',

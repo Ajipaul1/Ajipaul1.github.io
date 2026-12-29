@@ -69,7 +69,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/web-design-services-uae/',
   title: 'Web Design Services UAE: What Your Site Must Include',
-  description: 'Web design services in the UAE, piece by piece: Arabic pages, a .ae domain, prices with VAT, consent forms and seller details.',
+  description: 'Web design services in the UAE: Arabic pages, a .ae domain, prices with VAT, consent forms. Our starter price is published, domain included.',
   h1: 'Web design services in the UAE: what your website must include',
   lede: 'A business website in the UAE has two readers. One is the customer with a phone in her hand. The other is the country it trades in, with its own rules on language, prices, personal data and domain names. Good web design services deliver for both. This guide lists each piece you should receive, with the UAE rule beside it.',
   datePublished: '2026-12-23',

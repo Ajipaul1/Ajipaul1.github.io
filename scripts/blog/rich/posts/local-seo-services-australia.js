@@ -16,8 +16,8 @@ const IMG = '/assets/images/blog/local-seo-services-australia/';
 
 module.exports = {
   url: '/blog/local-seo-services-australia/',
-  title: 'Local SEO Services Australia: 12 Jobs to Pay For | TechAuditPros',
-  description: 'Local SEO services in Australia, job by job: the twelve tasks, who should do each, rules for shopfronts and trades, suburb pages, reviews and the first 30 days.',
+  title: 'Local SEO Services Australia: 12 Jobs to Pay For',
+  description: 'Local SEO services in Australia, job by job: twelve tasks, suburb pages, the first 30 days. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'Local SEO services in Australia: the twelve jobs, and who should do each one',
   lede: 'Local SEO services are sold as packages with friendly names. Inside every package are the same twelve jobs. Some are best done by you, because nobody else knows your business. Some are best done by a service, because they are slow and technical. This guide opens the box: each job, how often it comes round, who should do it, and what the first thirty days should look like.',
   datePublished: '2026-12-14',

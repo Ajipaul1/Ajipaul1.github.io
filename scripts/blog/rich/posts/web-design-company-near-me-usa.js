@@ -4,8 +4,8 @@ const IMG = '/assets/images/blog/web-design-company-near-me-usa';
 
 module.exports = {
   url: '/blog/web-design-company-near-me-usa/',
-  title: 'Web Design Company Near Me: US Guide | TechAuditPros',
-  description: 'Searching for a web design company near me in the US? See when local matters, when remote works, a 12-point checklist and the US rules to ask about.',
+  title: 'Web Design Company Near Me: US Guide, 12-Point Checklist',
+  description: 'Web design company near me in the US? When local matters, when remote works, a checklist. See our published starter price first.',
   h1: 'Web design company near me: how to choose well in the US',
   lede: 'A plain guide for US business owners: what a "near me" search really shows, when a local web design company is the right call, when a remote one serves you better, and 12 checks that work for both.',
   datePublished: '2026-12-09',

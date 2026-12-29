@@ -67,7 +67,7 @@ ${ORDER.map((k) => `  <div class="kc-q"><b id="kc-${k}">${KEYS[k][0]}</b><small>
 module.exports = {
   url: '/blog/local-seo-agency-uk/',
   title: 'Local SEO Agency UK: What to Check Before You Sign',
-  description: 'How to choose a local SEO agency in the UK: Google\'s rules for agencies, a four-key access check, proof of claims and the agreement.',
+  description: 'How to choose a local SEO agency in the UK: Google\'s rules for agencies, a four-key check. First 2 weeks of real SEO work cost nothing.',
   h1: 'Local SEO agency in the UK: what to check before you sign',
   lede: 'Most guides to choosing a local SEO agency are lists of opinions. This one is built on written rules: Google\'s policy for companies that manage a Business Profile for somebody else, the UK advertising code and the UK ban on fake reviews. Together they say what an agency owes you, what it may not promise, and what belongs in the agreement before you sign.',
   datePublished: '2026-12-23',

@@ -6,8 +6,8 @@ const IMG = '/assets/images/blog/responsive-web-design-uae/';
 
 module.exports = {
   url: '/blog/responsive-web-design-company-uae/',
-  title: 'Responsive Web Design Company in UAE | TechAuditPros Guide',
-  description: 'How to choose a responsive web design company in the UAE: real screens to compare, a 10-point checklist, Arabic layouts, speed targets and data rules.',
+  title: 'Responsive Web Design Company in UAE: 10-Point Checklist',
+  description: 'Choosing a responsive web design company in the UAE: a 10-point checklist, Arabic layouts. Our starter price is published, domain included.',
   h1: 'How to choose a responsive web design company in the UAE',
   lede: 'A plain guide for UAE business owners: what a responsive web design company should deliver, how to test its work on your own phone, and a 10-point checklist for comparing companies.',
   datePublished: '2026-12-09',

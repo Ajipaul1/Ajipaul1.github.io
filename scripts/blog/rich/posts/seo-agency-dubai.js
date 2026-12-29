@@ -67,7 +67,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/seo-agency-dubai/',
   title: 'SEO Agency Dubai: The Agreement and the First 90 Days',
-  description: 'Hiring an SEO agency in Dubai? Eight clauses for the agreement, a checker for your draft and a plan for the first 90 days.',
+  description: 'Hiring an SEO agency in Dubai? Eight clauses for the agreement and a first-90-days plan. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'SEO agency in Dubai: the agreement and the first 90 days',
   lede: 'Before any work starts, the agreement with an SEO agency settles what matters later: who owns the accounts, what arrives each month and how you can leave. This guide gives a Dubai business owner eight clauses to look for, a checker for the draft on the desk, and a plain plan for the first 90 days.',
   datePublished: '2026-12-28',

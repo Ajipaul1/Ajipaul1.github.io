@@ -20,8 +20,8 @@ const IMG = '/assets/images/blog/ecommerce-website-development-australia/';
 
 module.exports = {
   url: '/blog/ecommerce-website-development-australia/',
-  title: 'Ecommerce Website Development: An Australian Guide | TechAuditPros',
-  description: 'Ecommerce website development in Australia: platform choice, payments, prices and GST, refunds, checkout, a sample store and a launch checklist.',
+  title: 'Ecommerce Website Development: An Australian Guide',
+  description: 'Ecommerce website development in Australia: platforms, payments, GST, a sample store. Get a written plan with a price before you commit.',
   h1: 'Ecommerce website development in Australia: how to build an online store that sells',
   lede: 'Your shop closes at five. A good online store keeps selling all night. This guide walks an Australian business owner through building one: the right kind of store, product pages and a checkout that sell, the Australian rules on prices, payments and refunds, and a launch checklist, with a working sample store to judge it all by.',
   datePublished: '2026-12-11',

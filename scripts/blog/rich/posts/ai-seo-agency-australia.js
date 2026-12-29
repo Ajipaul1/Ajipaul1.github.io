@@ -15,8 +15,8 @@ const IMG = '/assets/images/blog/ai-seo-agency-australia/';
 
 module.exports = {
   url: '/blog/ai-seo-agency-australia/',
-  title: 'AI SEO Agency in Australia: Ask for Proof First | TechAuditPros',
-  description: 'How to choose an AI SEO agency in Australia: a 20-minute check to run yourself, the four jobs worth paying for, the proof to ask for and the rules on reviews.',
+  title: 'AI SEO Agency in Australia: Ask for Proof First',
+  description: 'How to choose an AI SEO agency in Australia: a 20-minute check and the proof to ask for. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'AI SEO agency in Australia: ask for proof before you pay',
   lede: 'More Australians now ask an AI assistant where to buy, who to call and which business to trust. An AI SEO agency promises to make your business the one that gets named. Some can show how. Many cannot. This guide gives you a check to run on your own in twenty minutes, the four jobs worth paying for, and the proof to ask for before any money changes hands.',
   datePublished: '2026-12-14',

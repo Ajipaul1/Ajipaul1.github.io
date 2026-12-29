@@ -60,8 +60,8 @@ ${Q.map(([t, s], i) => `  <fieldset><legend>${t}<span>${s}</span></legend><div c
 
 module.exports = {
   url: '/blog/web-design-company-uk/',
-  title: 'Web Design Company UK: How to Choose One | TechAuditPros',
-  description: 'How to choose a web design company in the UK: who owns the site, a seven-line leaving test, UK rules, and a sample site.',
+  title: 'Web Design Company UK: How to Choose One, 7-Line Test',
+  description: 'How to choose a web design company in the UK: who owns the site, a seven-line leaving test. Our starter price is published, domain included.',
   h1: 'Web design company in the UK: how to choose one you could also leave',
   lede: 'Everyone checks the portfolio. Hardly anyone asks what happens if the two of you part. In the UK that question matters more than most owners think, because the law does not hand you the website just because you paid for it. Here is how to choose well, starting at the end.',
   datePublished: '2026-12-16',

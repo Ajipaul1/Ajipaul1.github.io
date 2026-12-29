@@ -85,7 +85,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-system-uk/',
   title: 'ERP System: What It Is and the UK Rules It Must Handle',
-  description: 'What an ERP system is for a UK business, the seven UK rules it must handle, the dates up to 2029 and a rule finder for your case.',
+  description: 'What an ERP system is for a UK business, the seven UK rules it must handle, a rule finder. Try a working demo for 2 weeks before you pay.',
   h1: 'ERP system for a UK business: what it is, and the rules it must handle',
   lede: 'An ERP system keeps one set of records for the whole business. In the UK those records have other readers too: HMRC, Companies House, your accountant, and the people whose names are in them. This guide explains the idea in plain words, then goes through the rules in force today and the three that arrive by 2029, each read at its official page.',
   datePublished: '2026-12-23',

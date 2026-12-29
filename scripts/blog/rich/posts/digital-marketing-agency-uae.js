@@ -111,7 +111,7 @@ ${ASK.map(([g, q, o]) => `  <div class="fch-q"><b id="fch-${g}">${q}</b><div cla
 module.exports = {
   url: '/blog/digital-marketing-agency-uae/',
   title: 'Digital Marketing Agency UAE: Which Channel First?',
-  description: 'A digital marketing agency in the UAE sells many channels. Pick your first one or two, with the UAE rules on calls, ads and data.',
+  description: 'A digital marketing agency in the UAE sells many channels. Pick your first one or two. Start with a 2-week trial of real SEO work.',
   h1: 'Digital marketing agency in the UAE: which channel comes first?',
   lede: 'A digital marketing agency in the UAE will offer you search, adverts, social media, email and WhatsApp in one package. A small business does not need all five at once. It needs one or two, chosen on purpose, and it should know what stays in its hands when the invoices stop. This guide takes the package apart, with the UAE rules beside the channels they touch.',
   datePublished: '2026-12-28',

@@ -17,8 +17,8 @@ const IMG = '/assets/images/blog/answer-engine-optimization-usa/';
 
 module.exports = {
   url: '/blog/answer-engine-optimization-usa/',
-  title: 'Answer Engine Optimization: Write the Answer First | TechAuditPros',
-  description: 'Answer engine optimization for US businesses: how to find real questions, write the answer first, pick the right format and check that AI answers use it.',
+  title: 'Answer Engine Optimization: Write the Answer First',
+  description: 'Answer engine optimization for US businesses: find real questions, write the answer first. Test us first: 2 weeks of real SEO work, no card.',
   h1: 'Answer engine optimization: how to write the answer first',
   lede: 'People used to search and then choose from a list. More and more, they ask a question and read one answer. Answer engine optimization is the craft of writing pages that such an answer can be built from: the right question, a clear reply in the first lines, and facts a machine can lift without getting them wrong. This guide shows the method with real rewrites. We are a search team in Kochi, India, working with US businesses online, and this is how we write.',
   datePublished: '2026-12-12',

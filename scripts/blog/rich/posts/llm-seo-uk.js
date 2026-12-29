@@ -79,7 +79,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/llm-seo-uk/',
   title: 'LLM SEO UK: Make the Facts About Your Business Match',
-  description: 'LLM SEO for UK businesses: the five public places AI reads about you, a fact sheet builder, the website rule and a monthly check.',
+  description: 'LLM SEO for UK businesses: the five public places AI reads about you, a fact sheet builder. Try 2 weeks of real SEO work first, no card.',
   h1: 'LLM SEO in the UK: make the facts about your business match',
   lede: 'A language model has never walked past your shop. It describes your business from what it can read: your website, the public register at Companies House, your Google Business Profile, your reviews and the local press. When those places disagree, you do not choose which version is repeated. This guide shows a UK business how to make them agree, one fact at a time.',
   datePublished: '2026-12-23',

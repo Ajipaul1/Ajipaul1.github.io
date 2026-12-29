@@ -90,7 +90,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/erp-software-development-company-uk/',
   title: 'ERP Software Development Company UK: Before You Sign',
-  description: 'How a UK firm should choose an ERP software development company: custom or packaged, who owns the code, data rules and hand-over.',
+  description: 'How a UK firm should choose an ERP software development company: code, data, hand-over. Try a working demo for 2 weeks before you pay.',
   h1: 'ERP software development company in the UK: what to settle before you sign',
   lede: 'An ERP software development company builds business software around the way your firm already works. That is worth paying for when ready-made software cannot do the job, and only if the contract leaves you holding the code, the data and the accounts. Here is the choice and the paperwork for a UK owner, each rule read at GOV.UK on 23 December 2026.',
   datePublished: '2026-12-23',

@@ -69,8 +69,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/wordpress-website-development-mumbai/',
-  title: 'WordPress Website Development in Mumbai | TechAuditPros',
-  description: 'WordPress website development in Mumbai: when it is the right tool, who may change what, how to keep it fast and safe, and what to check.',
+  title: 'WordPress Website Development in Mumbai: Fast and Safe',
+  description: 'WordPress website development in Mumbai: when it is the right tool, how to keep it fast and safe. Starter sites ready in 7 working days.',
   h1: 'WordPress website development in Mumbai: when it is right, and how to keep it fast',
   lede: 'A large organisation does not need a website that only one person can change. It needs one that the right people can change in a minute, on a bad night, without breaking it. WordPress can be that. It can also be the slowest thing you own. The difference is how it is built and who looks after it.',
   datePublished: '2026-12-15',

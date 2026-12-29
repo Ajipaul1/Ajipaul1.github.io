@@ -25,8 +25,8 @@ const IMG = '/assets/images/blog/ecommerce-website-development-canada/';
 
 module.exports = {
   url: '/blog/ecommerce-website-development-canada/',
-  title: 'Ecommerce Website Development in Canada: A Maker\'s Guide | TechAuditPros',
-  description: 'Ecommerce website development for Canadian makers and small shops: tax by province, what to show before payment, shipping, US duties and a sample store.',
+  title: 'Ecommerce Website Development in Canada: A Maker\'s Guide',
+  description: 'Ecommerce website development for Canadian makers: tax by province, shipping and US duties. Ask us for a written plan with a price.',
   h1: 'Ecommerce website development in Canada: build a store that works from coast to coast',
   lede: 'You make good things. An online store has to do the rest: show the whole cost before anyone pays, charge the right tax for each province, get a fragile parcel across a very large country and keep its word on returns. This guide walks a Canadian maker or small retailer through ecommerce website development, with the official rules quoted and a sample store to compare against.',
   datePublished: '2026-12-11',

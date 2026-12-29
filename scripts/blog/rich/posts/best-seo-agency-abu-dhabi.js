@@ -59,7 +59,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/best-seo-agency-abu-dhabi/',
   title: 'Best SEO Agency in Abu Dhabi: Six Proofs to Ask For',
-  description: 'There is no official best SEO agency in Abu Dhabi. Ask for six proofs, compare a good and a weak answer for each, and count them.',
+  description: 'There is no official best SEO agency in Abu Dhabi. Ask for six proofs and count them. Try 2 weeks of real SEO work first, no card.',
   h1: 'Best SEO agency in Abu Dhabi: ask for six proofs first',
   lede: 'Nobody can hand you the best SEO agency in Abu Dhabi, because "best" is a word any agency may use. For your business, the best one is the agency that can show six proofs before you sign. This guide names the six, shows what a good and a weak answer sounds like, and gives you a counter that tells you which question to ask next.',
   datePublished: '2026-12-28',

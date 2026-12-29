@@ -56,7 +56,7 @@ const TOOL = `
 module.exports = {
   url: '/blog/ai-seo-agency-canada/',
   title: 'AI SEO Agency in Canada: What Google Says to Ignore',
-  description: 'Hiring an AI SEO agency in Canada? Five things Google says you can ignore, what is worth paying for, and why French matters.',
+  description: 'Hiring an AI SEO agency in Canada? Five things Google says to ignore, and why French matters. First 2 weeks of real SEO work cost nothing.',
   h1: 'AI SEO agency in Canada: what to pay for, and what Google says you can ignore',
   lede: 'AI answers are new, and new things attract invoices. Quotes from AI SEO agencies now carry lines such as "LLM file", "content chunking" and "AI schema". Google has published its own guide to showing up in its AI features, and it names five popular jobs that a site can ignore. This page sorts an AI SEO quote by that guide, and adds the part that is Canadian: answers in two languages.',
   datePublished: '2026-12-28',

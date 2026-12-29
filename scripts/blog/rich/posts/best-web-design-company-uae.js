@@ -68,7 +68,7 @@ ${CHECKS.map(([k, t, d]) => `  <div class="bwa-q"><b>${t}</b><span class="bwa-d"
 module.exports = {
   url: '/blog/best-web-design-company-uae/',
   title: 'Best Web Design Company in UAE: A Scoring Card',
-  description: 'No web design company is best for every UAE business. Score three on speed, phone, Arabic, ownership and hand-over.',
+  description: 'No web design company is best for every UAE business. Score three on speed and Arabic. Our starter price is published, domain included.',
   h1: 'Best web design company in UAE: score three before you choose',
   lede: 'Every list of the "best" web design companies in the UAE names a different winner, because best depends on the business that is asking. This guide gives you a fairer way to choose. Shortlist three companies, run five checks that you can do yourself in an afternoon, and add up the marks. The card below does the sums.',
   datePublished: '2026-12-24',

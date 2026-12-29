@@ -16,8 +16,8 @@ const IMG = '/assets/images/blog/local-seo-services-usa/';
 
 module.exports = {
   url: '/blog/local-seo-services-usa/',
-  title: 'Local SEO Services: What You Get, Month by Month | TechAuditPros',
-  description: 'What local SEO services include in the US: the parts of the work, a month-by-month plan, how reviews stay inside the FTC rule and how to tell it is working.',
+  title: 'Local SEO Services: What You Get, Month by Month',
+  description: 'What local SEO services include in the US: a month-by-month plan and how to tell it works. Start with a 2-week trial of real SEO work.',
   h1: 'Local SEO services: what you should get, month by month',
   lede: 'Local SEO services are sold as packages with shiny names, which makes them hard to compare. Under the names, the work is much the same everywhere: a handful of small jobs, done in the right order and repeated every month. This guide lays those jobs out part by part and month by month, so you know what you are paying for and what should arrive. We are a search team in Kochi, India, working with US businesses online, and this is the plan we would expect to be held to.',
   datePublished: '2026-12-12',

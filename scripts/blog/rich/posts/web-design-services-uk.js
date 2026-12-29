@@ -56,8 +56,8 @@ const TOOL = `
 
 module.exports = {
   url: '/blog/web-design-services-uk/',
-  title: 'Web Design Services UK: Which Do You Need? | TechAuditPros',
-  description: 'Web design services in the UK, sorted by the problem they solve: which one to buy first, what you can do yourself, and a sample hotel website.',
+  title: 'Web Design Services UK: Which Do You Need First?',
+  description: 'Web design services in the UK, sorted by the problem they solve, with a sample hotel website. See our published starter price first.',
   h1: 'Web design services in the UK: which one do you need first?',
   lede: 'A list of web design services reads like a restaurant menu in a foreign language. Everything sounds good, and nobody tells you what goes together. So start with what hurts. This guide goes from the problem to the service, and then puts the services in the right order.',
   datePublished: '2026-12-17',
