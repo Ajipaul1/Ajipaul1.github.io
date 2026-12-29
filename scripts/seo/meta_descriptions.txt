@@ -36,7 +36,7 @@ website-design/index.html | Website design and development from TechAuditPros: b
 in/website-design-kochi/index.html | Website design company in Kochi, Kerala. Business websites and online stores for Kerala businesses, ready for Google and AI search.
 in/erp-software-kerala/index.html | ERP software company in Kerala. We build custom ERP for Kerala businesses: stock, orders, jobs and billing in one system.
 ae/index.html | SEO, websites, online stores and custom ERP for Dubai and Abu Dhabi, with UAE VAT, e-invoicing and WPS, from a team in Kochi.
-ae/abu-dhabi/index.html | SEO services, websites and ERP for Abu Dhabi businesses, from a team in Kochi. No ranking promises, and progress you can open weekly.
+ae/abu-dhabi/index.html | SEO company for Abu Dhabi: SEO services, local SEO, websites and ERP. 2 weeks of real SEO work first, no card, then AED 1,499 a month.
 ae/ecommerce-website-development/index.html | Ecommerce website development for Dubai and the UAE: VAT invoices, local payments, cash on delivery, Arabic and stock control.
 ae/erp/index.html | Custom ERP for UAE traders, contractors and manufacturers, with VAT, Corporate Tax, e-invoicing and WPS. Buy, build or wait?
 ae/erp/automotive/index.html | Automotive ERP for UAE dealers, workshops and parts traders: vehicle stock, job cards, parts, warranty and VAT on used vehicles.
@@ -121,7 +121,7 @@ in/lucknow/index.html | Website development and search for Lucknow businesses, b
 in/mumbai/index.html | SEO, online stores, websites and custom ERP for Mumbai, Navi Mumbai and Thane, from a Kochi team that tells you when to hire locally.
 results/viraat-marine-erp/index.html | Case study: one ERP for a whole shipyard, with real screens and real numbers, designed and built by TechAuditPros.
 seo-audit-kochi/index.html | Technical SEO for Kochi businesses: mobile speed, crawl and index fixes, schema and Google Business Profile, done in the code.
-uk/erp/index.html | Custom ERP and manufacturing ERP software for UK businesses: stock, orders, production and finance in one system, MTD-ready.
+uk/erp/index.html | Custom and bespoke ERP software for UK businesses: stock, orders, production and finance, MTD-ready. Try a working demo for 2 weeks.
 uk/london/index.html | Custom ERP systems, websites and search work for London businesses, from the City to Croydon, working with Xero and Sage.
 uk/manchester/index.html | Custom manufacturing and cloud ERP for Greater Manchester: stock, works orders, purchasing and finance in one system.
 uk/scotland/index.html | Custom ERP for Edinburgh, Aberdeen and all of Scotland: field work, batch traceability, stock and works orders in one system.

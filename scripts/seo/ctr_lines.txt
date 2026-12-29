@@ -5,7 +5,7 @@
 # keyword stays first, only saved offers, no SEO trial on India pages, no price or the word "free" on blog-engine posts.
 
 # ---------- main and country pages ----------
-/ae/abu-dhabi/ | SEO Services in Abu Dhabi: First 2 Weeks Free, No Card | SEO services, websites and ERP for Abu Dhabi businesses. Try 2 weeks of real SEO work first, no card, then AED 1,499 a month. | -
+/ae/abu-dhabi/ | SEO Company in Abu Dhabi: SEO Services, First 2 Weeks Free | SEO company for Abu Dhabi: SEO services, local SEO, websites and ERP. 2 weeks of real SEO work first, no card, then AED 1,499 a month. | -
 /ae/dubai/ | SEO Expert & SEO Consultant in Dubai: First 2 Weeks Free | SEO expert, SEO consultant and local SEO packages in Dubai: 2 weeks of real SEO work at no cost, no card, then AED 1,499 a month. | -
 /ae/ecommerce-website-development/ | = | Ecommerce website development for Dubai and the UAE: VAT invoices, local payments, cash on delivery, Arabic. Written plan first. | -
 /ae/erp/ | ERP Software for the UAE: Working Demo Before You Pay | Custom ERP for UAE traders, contractors and manufacturers, with VAT, Corporate Tax and WPS. Try a working demo first. | -
@@ -25,7 +25,7 @@
 /in/vadodara/ | = | Search and website development for Vadodara manufacturing, chemical and engineering firms. Websites from ₹7,999, domain included. | -
 /in/website-design-kochi/ | Website Design Company in Kochi, Kerala: From ₹7,999 | Website design company in Kochi, Kerala: business websites and online stores, ready for Google and AI search. Sites from ₹7,999. | -
 /uk/ | = | Custom ERP, websites and SEO for UK businesses, with MTD-ready VAT records. Websites from £299; first 2 weeks of SEO work free. | -
-/uk/erp/ | Custom ERP Software Development UK: Demo Before You Pay | Custom and manufacturing ERP for UK businesses: stock, orders, production and finance, MTD-ready. Try a working demo for 2 weeks. | -
+/uk/erp/ | Custom & Bespoke ERP Software Development UK: Demo First | Custom and bespoke ERP software for UK businesses: stock, orders, production and finance, MTD-ready. Try a working demo for 2 weeks. | -
 /uk/london/ | = | Custom ERP, websites and search work for London businesses, working with Xero and Sage. ERP demo first; 2 weeks of SEO work free. | -
 /uk/manchester/ | ERP Software for Manchester Manufacturers: Try a Demo First | Custom manufacturing and cloud ERP for Greater Manchester: stock, works orders, purchasing, finance. Try a working demo before you pay. | -
 /uk/reading/ | Web Design & Development in Reading, Berkshire: From £299 | Web design and development for businesses in Reading, Berkshire: fast, clear websites built to be found. Starter sites from £299. | -

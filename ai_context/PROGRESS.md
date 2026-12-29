@@ -242,3 +242,15 @@ Kit helpers added (D:\Projects\_tools\tap-blog-kit): `pagebuild-nofilm.sh` (rout
 - /ca/erp/ (hand-built page): title "Custom ERP Development Company for Canada", H1 "Custom ERP Development", three new sections (custom or off-the-shelf table, what a Canadian ERP must handle, seven checks before hiring), questions 7 to 11. Canada facts are the ones already sourced in /blog/erp-software-canada/.
 - Links in: /uk/ hub and the SEO design guide now link to the UK website design round-up; /ae/seo-pricing/ links to /ae/dubai/; /au/website-development/ and /blog/ecommerce-seo-strategy/ link to the Australia ecommerce guide. The round-up text itself was left alone (five days old and still climbing).
 - Titles and descriptions: also changed in scripts/seo/meta_titles.txt and meta_descriptions.txt, because page_health.py puts those back. page_health.py cuts a description wider than 930 px at a sentence end, so keep new ones near 130 letters.
+
+## 29-12-2026: lifting the pages nearest page one, round 2 (preview, waits for "push")
+
+Search Console (28 days) showed four more pages between positions 30 and 50. Each was compared with the top results and improved on named points:
+
+- /ae/abu-dhabi/: headings now carry the search words (SEO company, SEO services, SEO agency, SEO consultant). New sections: what the SEO work includes (6 items), company / agency / consultant / in-house table, our package (2-week trial, then AED 1,499 a month). FAQ 12 to 16. Title "SEO Company in Abu Dhabi: SEO Services, First 2 Weeks Free".
+- /uk/scotland/: new sections for the Aberdeen and Edinburgh searches: ERP manufacturing software, ERP provider vs ERP partner vs custom builder (table; we say plainly we are not a SAP / Dynamics / Sage partner), ERP for small business in 4 steps. FAQ 11 to 15.
+- /uk/erp/: the word "bespoke" was on the page 0 times although UK buyers search it. New sections: bespoke ERP software (what it means, when it pays), how to choose a custom ERP software development company (6 checks, includes the written ERP quote). FAQ 13 to 17. Title "Custom & Bespoke ERP Software Development UK: Demo First".
+- /blog/ai-in-digital-marketing/: new sections: what AI in digital marketing is, AI vs machine learning (table), pros and cons, can AI do digital marketing on its own (table), six steps to start. FAQ 6 to 10. 1,841 to about 2,700 words.
+- Tables use the scoped class .lift-t: a normal table on desktop, stacked cards with labels on phones.
+- Links added: /ae/seo-pricing/ to /ae/abu-dhabi/; SEO design guide and /blog/aeo-and-geo-explained.html to the AI post; the AI post to /seo-aeo-geo/.
+- Titles and descriptions changed here are also in scripts/seo/ctr_lines.txt and the meta txt files, so no script reverts them.
