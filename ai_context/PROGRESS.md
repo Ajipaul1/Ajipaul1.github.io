@@ -254,3 +254,9 @@ Search Console (28 days) showed four more pages between positions 30 and 50. Eac
 - Tables use the scoped class .lift-t: a normal table on desktop, stacked cards with labels on phones.
 - Links added: /ae/seo-pricing/ to /ae/abu-dhabi/; SEO design guide and /blog/aeo-and-geo-explained.html to the AI post; the AI post to /seo-aeo-geo/.
 - Titles and descriptions changed here are also in scripts/seo/ctr_lines.txt and the meta txt files, so no script reverts them.
+
+## 29-12-2026: AI in digital marketing post, pictures and our own test numbers
+
+- Four pictures inside the post (assets/images/blog/ai-in-digital-marketing/aim-p2 to aim-p5.webp, 1400x788, labelled "AI-made picture"), each tied to its section.
+- New section "What we saw when we tested AI answers ourselves": our own count from 84 buyer questions put to Google AI Mode in December 2026 (48 SEO trial questions: named in 10, Canada 6 of 8, UK and UAE 0 of 16; 36 low-cost website questions: 0). No competitor names.
+- Rule from the owner the same day: no generic AI blog volume. Every post must hold something only we can say: our prices and terms, our own test numbers, or a plain answer to a real search.
