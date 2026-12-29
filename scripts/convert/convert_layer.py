@@ -196,6 +196,8 @@ TS_BLOCK = re.compile(r'<!--cv:trust-->.*?<!--/cv:trust-->', re.S)
 def run():
     changed, clarity_new, no_clarity, anchors, total = [], 0, [], [], 0
     for base, dirs, files in os.walk(ROOT):
+        # a git worktree of another session placed inside the site folder is not part of this site
+        dirs[:] = [d for d in dirs if not os.path.exists(os.path.join(base, d, '.git'))]
         dirs[:] = [x for x in dirs if x not in SKIP_DIRS]
         for name in files:
             if not name.endswith('.html'):

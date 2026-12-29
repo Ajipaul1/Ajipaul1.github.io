@@ -6,8 +6,18 @@
 <atom:link href="https://techauditpros.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Guides from TechAuditPros on ERP software, website design, SEO, AEO and GEO. Get found. Sell more. Run smarter.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
 <image><url>https://techauditpros.com/assets/icons/icon-192.png</url><title>TechAuditPros blog</title><link>https://techauditpros.com/blog/</link></image>
+<item>
+<title>Garment manufacturing ERP software in India: what it must track, from the roll of cloth to the carton</title>
+<link>https://techauditpros.com/blog/garment-manufacturing-erp-software-india/</link>
+<guid isPermaLink="true">https://techauditpros.com/blog/garment-manufacturing-erp-software-india/</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+<dc:creator>Basil Varghese</dc:creator>
+<category>India</category>
+<description>Garment manufacturing ERP software in India: what it must track and the GST job work rules. Try a working demo for two weeks first.</description>
+<enclosure url="https://techauditpros.com/assets/images/blog/garment-manufacturing-erp-software-india/share-1200x630.jpg" length="209122" type="image/jpeg"/>
+</item>
 <item>
 <title>SEO services in the UAE: the work list for your first six months</title>
 <link>https://techauditpros.com/blog/seo-services-uae/</link>
@@ -495,16 +505,6 @@
 <category>United Arab Emirates</category>
 <description>ERP or accounting software for a UAE business? One order followed through both, an eight-sign test and the 2027 e-invoicing dates.</description>
 <enclosure url="https://techauditpros.com/assets/images/blog/erp-and-accounting-software-uae/share-1200x630.jpg" length="197083" type="image/jpeg"/>
-</item>
-<item>
-<title>Automotive ERP software: how to choose for a UAE workshop or dealer</title>
-<link>https://techauditpros.com/blog/automotive-erp-software-uae/</link>
-<guid isPermaLink="true">https://techauditpros.com/blog/automotive-erp-software-uae/</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-<dc:creator>Basil Varghese</dc:creator>
-<category>United Arab Emirates</category>
-<description>How to choose automotive ERP software in the UAE: one job card in numbers, repair rules, a used-car VAT calculator and a demo test.</description>
-<enclosure url="https://techauditpros.com/assets/images/blog/automotive-erp-software-uae/share-1200x630.jpg" length="215009" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

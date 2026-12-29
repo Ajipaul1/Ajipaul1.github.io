@@ -7,7 +7,7 @@ const H = ['/demo/hotel-management-software/', 'Hotel management software: try t
 const MAP = {
   'what-is-erp-software-plain-english': [H, A], 'erp-system-examples': [H, Q, A], 'how-to-choose-erp-software': [A, H], 'erp-vs-crm': [Q, A], 'what-is-crm-software': [Q, A], 'what-is-cloud-erp': [H, A], 'erp-implementation-guide': [A], 'mrp-vs-erp-vs-wms': [A],
   'is-sage-an-erp-vs-accounting-software': [A, Q], 'erp-for-small-business-uk': [Q, H], 'benefits-of-erp-uk': [A, Q], 'erp-implementation-uk-guide': [A], 'manufacturing-erp-small-manufacturers': [Q, A], 'manufacturing-erp-software-uk': [Q, A], 'full-service-vs-diy-erp-agency-canada': [A],
-  'best-erp-software-in-india-for-whom-honestly': [H, A], 'erp-software-price-in-india-what-the-quote-contains': [A, H], 'gst-e-invoicing-and-your-erp-india': [H, A], 'garment-textile-erp-explained-india': [Q, A], 'manufacturing-erp-india-mrp-gst-einvoicing-eway-bills': [A],
+  'best-erp-software-in-india-for-whom-honestly': [H, A], 'erp-software-price-in-india-what-the-quote-contains': [A, H], 'gst-e-invoicing-and-your-erp-india': [H, A], 'manufacturing-erp-india-mrp-gst-einvoicing-eway-bills': [A],
   'automotive-erp-software-uae': [Q], 'cloud-erp-australia': [H, Q], 'cloud-erp-software-usa': [H, Q], 'erp-and-accounting-software-uae': [H, Q], 'erp-implementation-uae': [A], 'erp-software-australia': [H, Q], 'erp-software-companies-in-dubai': [H, Q], 'erp-software-uae': [H, Q], 'manufacturing-erp-software-australia': [Q], 'small-business-erp-cost-australia': [Q, H],
 };
 const n = { menu: 0, foot: 0, post: 0 }, none = [];

@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/blog/garment-textile-erp-explained-india.html",
+      "destination": "/blog/garment-manufacturing-erp-software-india/",
+      "permanent": true
+    },
+    {
       "source": "/rss.xml",
       "destination": "/feed.xml",
       "permanent": true
