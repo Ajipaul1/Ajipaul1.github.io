@@ -44,6 +44,20 @@ module.exports = {
 
   sections: [
     {
+      id: 'what-is', toc: 'What it is', h2: 'What is ecommerce website development?',
+      html: `
+<p>Ecommerce website development is the work of planning, designing, building and testing an online store: the product pages, the cart and checkout, payments, delivery, tax, stock and the pages that set out your terms. You will also see it called ecommerce web development, e-commerce development or online store development. The names differ; the job is the same.</p>
+<ol class="rwx-steps">
+<li><strong>Discovery</strong>What you sell, who buys it, how it is delivered and which rules apply.</li>
+<li><strong>The kind of store</strong>A hosted builder, open-source software, a headless store or a custom build.</li>
+<li><strong>Design</strong>The product page, the category page and the checkout, on a phone first.</li>
+<li><strong>Build</strong>Products loaded, payments and delivery connected, tax and stock set up.</li>
+<li><strong>Testing</strong>Real orders, refunds and emails tried on phones before anyone else sees the store.</li>
+<li><strong>Launch and care</strong>Go live, measure, fix the busiest exit, keep the software up to date.</li>
+</ol>
+<p>The rest of this guide follows that order.</p>`,
+    },
+    {
       id: 'which-store', toc: 'Which kind of store', h2: 'Which kind of online store should you build?',
       html: `
 <p>Ecommerce website development starts with one decision that shapes everything after it: what the store is built on. There are four common routes, and the best one depends on your range, your selling rules and who will look after the store.</p>
@@ -185,6 +199,47 @@ module.exports = {
 </ul>`,
     },
     {
+      id: 'seo-built-in', toc: 'SEO in the build', h2: 'How do you build SEO into ecommerce development?',
+      html: `
+<p>An online store is found one product and one category at a time, so search has to be part of the build, not a job for later. Google publishes its own <a href="https://developers.google.com/search/docs/specialty/ecommerce" target="_blank" rel="noopener">guidance for ecommerce sites</a>; these are the points that matter most during development.</p>
+<ul class="rwx-checks">
+<li><strong>One address per product and category</strong><span>Short, readable and stable. Filters for size or colour should not create thousands of near-copies of the same page.</span></li>
+<li><strong>A title and description for every page</strong><span>Written from what shoppers type, and editable by you without a developer.</span></li>
+<li><strong>Product data search engines can read</strong><span>Name, price, stock and reviews marked up as structured data, so they can show in results.</span></li>
+<li><strong>Sold-out products handled on purpose</strong><span>Keep the page and say when it is back, or send shoppers to the nearest match. Do not simply delete it.</span></li>
+<li><strong>Links between related products and guides</strong><span>Category to product, product to its care guide, guide back to the category.</span></li>
+<li><strong>Fast pages on a phone</strong><span>Compressed photos at the size shown, and no script the checkout does not need.</span></li>
+</ul>
+<p>Our guide to <a href="/blog/seo-friendly-web-design-guide/">SEO website design</a> covers page layout and speed in detail, and our <a href="/blog/ecommerce-seo-strategy/">ecommerce SEO strategy</a> guide covers product and category pages after launch.</p>`,
+    },
+    {
+      id: 'moving-store', toc: 'Moving an old store', h2: 'How do you move an existing online store without losing sales?',
+      html: `
+<p>Many ecommerce projects are not new stores but moves from one platform to another. The risk in a move is not the new design. It is lost addresses, lost records and customers who cannot sign in.</p>
+<ol class="rwx-steps">
+<li><strong>Export everything first</strong>Products, photos, customers, orders, reviews and discount codes, saved somewhere safe.</li>
+<li><strong>Keep the page addresses, or redirect each one</strong>Every old product and category address should lead to its new page, so search results and saved links keep working.</li>
+<li><strong>Plan the customer accounts</strong>Passwords often cannot be moved between platforms. Tell customers before launch that they may need to set a new one.</li>
+<li><strong>Carry over reviews and order history</strong>Shoppers trust the first, and your support team needs the second.</li>
+<li><strong>Test with real orders</strong>Each payment method, each delivery choice and a refund, before the switch.</li>
+<li><strong>Switch at a quiet time</strong>Then watch orders, search visits and error pages closely for the first month.</li>
+</ol>`,
+    },
+    {
+      id: 'choose-developer', toc: 'Choosing a developer', h2: 'How do you choose an ecommerce website developer in Australia?',
+      html: `
+<p>Whether you hire a local studio, a solo ecommerce developer or a team overseas, the same checks apply. Ask for each answer in writing.</p>
+<ul class="rwx-checks">
+<li><strong>Stores you can buy from</strong><span>Live online stores they built, that you can open on your phone and test up to the payment step.</span></li>
+<li><strong>The reason for the platform</strong><span>Why this kind of store suits your range and your rules, not just the one they always use.</span></li>
+<li><strong>A written price and what it covers</strong><span>Design, build, product loading, payment and delivery set-up, testing and training, with monthly fees listed separately.</span></li>
+<li><strong>Australian rules understood</strong><span>Total prices with GST, no card surcharge at the checkout and returns wording that respects consumer guarantees.</span></li>
+<li><strong>Who owns the store and its data</strong><span>The accounts, the design, the code and the customer list should be yours. Our <a href="/blog/web-development-company-australia/">web development hiring guide</a> covers ownership and handover.</span></li>
+<li><strong>Care after launch</strong><span>Who applies updates, how fast problems are answered and what it costs.</span></li>
+<li><strong>Working hours that overlap with yours</strong><span>A set time each week when you can talk to the person doing the work.</span></li>
+</ul>`,
+    },
+    {
       id: 'how-we-work', toc: 'How we work', h2: 'How TechAuditPros works with Australian businesses',
       html: `
 <p>TechAuditPros is a software development company, web design company and digital marketing agency in Kochi, Kerala, India. We do not have an Australian office; we work with Australian businesses online, by video call, WhatsApp and email.</p>
@@ -202,6 +257,10 @@ module.exports = {
     { q: 'Can I add a card surcharge at my online checkout?', a: 'No. business.gov.au says that from 1 October 2026 businesses can no longer apply surcharges to card payments. The Reserve Bank of Australia notes that businesses can still offer discounts for particular payment methods.' },
     { q: 'Does my online store need to follow PCI DSS?', a: 'The PCI Security Standards Council says PCI DSS applies to entities that store, process or transmit cardholder data, including all entities involved in payment card processing. Ask your payment provider what it needs from you; a hosted payment page keeps card numbers off your website.' },
     { q: 'Do I have to give a refund if a customer changes their mind?', a: 'Not under the consumer guarantees, but if your store offers change-of-mind returns, you must keep to your own policy. Faulty products are different: buyers from an Australian online business have the same refund rights as in a physical shop.' },
+    { q: 'Is ecommerce web development the same as online store development?', a: 'Yes. Ecommerce website development, ecommerce web development, e-commerce development and online store development all mean planning, designing, building and testing a website that takes orders and payments.' },
+    { q: 'How long does ecommerce website development take?', a: 'It depends on the size of the range and how unusual the selling rules are. A small store on a hosted store builder is the quickest to launch; headless and fully custom builds take the longest. Ask for a written timeline with dates for design, build, testing and launch.' },
+    { q: 'How do I choose an ecommerce website developer?', a: 'Ask for live stores you can test on your phone, the reason for the platform they recommend, a written price that lists what is included, proof they know the Australian rules on prices, GST, surcharges and returns, who owns the store and its data, and what care after launch costs.' },
+    { q: 'Can I move my existing online store to a new platform?', a: 'Yes. Export products, customers, orders and reviews first, keep or redirect every page address, tell customers they may need to set a new password, test real orders before the switch and watch orders and search visits for the first month.' },
     { q: 'What should I measure after my online store launches?', a: 'Orders and sales, the conversion rate, average order value, abandoned carts and where shoppers leave, and repeat customers.' },
     { q: 'Is Demo Coffee Roasters a real business?', a: 'No. It is a made-up Hobart coffee roaster we built a sample online store for, to show the points in this guide. It is marked as a sample on every screen, and its names, orders and figures are invented.' },
   ],
@@ -219,6 +278,7 @@ module.exports = {
     { tag: 'Service', url: '/au/website-development/', title: 'Website development for Australian businesses' },
     { tag: 'Service', url: '/website-design/', title: 'Website design by TechAuditPros' },
     { tag: 'Service', url: '/seo-aeo-geo/', title: 'SEO, AEO and GEO' },
+    { tag: 'Guide', url: '/blog/seo-friendly-web-design-guide/', title: 'SEO website design: a practical guide' },
     { tag: 'Guide', url: '/blog/web-design-company-brisbane/', title: 'Web design company in Brisbane: a buyer\'s guide' },
     { tag: 'Guide', url: '/blog/web-development-company-australia/', title: 'Web development company in Australia: a hiring guide' },
     { tag: 'Live demo', url: '/demo/tyre-erp/', title: 'Try our ERP demo' },
@@ -229,6 +289,7 @@ module.exports = {
     { label: 'business.gov.au: Register for goods and services tax (GST)', url: 'https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst' },
     { label: 'business.gov.au: Card payment surcharge changes', url: 'https://business.gov.au/news/card-payment-surcharge-changes' },
     { label: 'Reserve Bank of Australia: Frequently asked questions, removal of card payment surcharges from 1 October 2026', url: 'https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/2026-03/conclusions-paper/faqs/index.html' },
+    { label: 'Google Search Central: Best practices for ecommerce in Google Search', url: 'https://developers.google.com/search/docs/specialty/ecommerce' },
     { label: 'PCI Security Standards Council: PCI DSS', url: 'https://www.pcisecuritystandards.org/standards/pci-dss/' },
     { label: 'Consumer Affairs Victoria: Buying from an Australian business online', url: 'https://www.consumer.vic.gov.au/products-and-services/online-shopping/buying-from-an-australian-seller-online' },
     { label: 'Consumer Affairs Victoria: Refunds, repairs and replacements', url: 'https://www.consumer.vic.gov.au/shopping/refunds-and-returns/refunds-repairs-and-replacements' },

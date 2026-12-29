@@ -6,7 +6,7 @@
 
 # ---------- main and country pages ----------
 /ae/abu-dhabi/ | SEO Services in Abu Dhabi: First 2 Weeks Free, No Card | SEO services, websites and ERP for Abu Dhabi businesses. Try 2 weeks of real SEO work first, no card, then AED 1,499 a month. | -
-/ae/dubai/ | SEO Expert in Dubai: SEO Packages, First 2 Weeks Free | SEO expert and local SEO packages in Dubai: 2 weeks of real SEO work at no cost, no card, then AED 1,499 a month. | -
+/ae/dubai/ | SEO Expert & SEO Consultant in Dubai: First 2 Weeks Free | SEO expert, SEO consultant and local SEO packages in Dubai: 2 weeks of real SEO work at no cost, no card, then AED 1,499 a month. | -
 /ae/ecommerce-website-development/ | = | Ecommerce website development for Dubai and the UAE: VAT invoices, local payments, cash on delivery, Arabic. Written plan first. | -
 /ae/erp/ | ERP Software for the UAE: Working Demo Before You Pay | Custom ERP for UAE traders, contractors and manufacturers, with VAT, Corporate Tax and WPS. Try a working demo first. | -
 /ae/erp/automotive/ | Automotive ERP Software UAE: Try a Working Demo First | Automotive ERP for UAE dealers, workshops and parts traders: vehicle stock, job cards, parts and VAT. Try a working demo for 2 weeks. | -
@@ -15,7 +15,7 @@
 /au/erp/ | Custom ERP Software Development for Australia: Demo First | Custom ERP software for Australian businesses: accounts, stock, orders and reports in one system. Try a working demo for 2 weeks. | -
 /au/website-development/ | Website Development Services Australia: Sites From A$499 | Website development for Australian businesses: fast, clear on every screen and ready for search. Starter sites from A$499. | -
 /ca/ | = | ERP software, websites and SEO for Canadian businesses. Websites from CA$399; SEO at CA$599 a month with the first 2 weeks free. | -
-/ca/erp/ | Custom Enterprise ERP Development for Canada: Demo First | Custom ERP software for Canadian businesses: stock, orders, finance and daily work in one system. Try a working demo before you pay. | -
+/ca/erp/ | Custom ERP Development Company for Canada: Demo First | Custom ERP development for Canadian businesses: stock, orders, finance and daily work in one system. Try a working demo before you pay. | -
 /ca/seo-services/ | Local SEO, AEO & GEO Services in Canada: 2 Weeks Free | Local SEO, technical SEO, AEO and GEO for Canadian businesses. First 2 weeks of real work cost nothing, then CA$599 a month. | -
 /ca/toronto/ | = | ERP software, websites and SEO for Toronto businesses, delivered remotely. Websites from CA$399; first 2 weeks of SEO work free. | -
 /ca/website-development/ | Custom Website Design & Development Canada: From CA$399 | Custom website design and development for Canadian businesses: fast, SEO-ready and built to convert. Starter sites from CA$399. | -
@@ -180,7 +180,7 @@
 /blog/seo-content-writing.html | = | SEO content writing that answers a real question and gets quoted by AI: process, structure. | G1
 /blog/seo-cost-in-india-what-drives-the-price.html | = | Why SEO prices in India differ so much: what packages contain and how to compare quotes. | I1
 /blog/seo-freelancer-or-agency-india-honest-comparison.html | = | SEO freelancer, consultant or agency in India? What each gives you and where each fails. | I2
-/blog/seo-friendly-web-design-guide/ | SEO-Friendly Web Design: A Practical Guide and Checklist | Design a website search engines can crawl and people can use: structure, speed, a checklist. | W2
+/blog/seo-friendly-web-design-guide/ | SEO Website Design: A Guide to SEO-Friendly Web Design | SEO website design in plain steps: structure, the best layout for SEO, speed, a redesign checklist. | W3
 /blog/seo-vs-sem.html | = | SEO earns unpaid search visibility; SEM adds paid search ads. See which to pay for. | G2
 /blog/shopify-seo-for-indian-stores.html | = | Shopify SEO for Indian stores: fix duplicate collection pages, missing schema, slow themes. | I1
 /blog/staff-augmentation-vs-local-hiring-cost.html | = | Staff augmentation or local hiring? Compare the full cost of each route and how vetting works. | P2

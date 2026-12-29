@@ -90,7 +90,7 @@ blog/saas-vs-custom-software/index.html | SaaS or custom software? Compare contr
 blog/seo-content-writing.html | SEO content writing that answers a real question and gets quoted by AI: the process, the structure, and what to avoid.
 blog/seo-cost-in-india-what-drives-the-price.html | Why SEO prices in India differ so much for the same word: what packages contain, what moves the price and how to compare quotes.
 blog/seo-freelancer-or-agency-india-honest-comparison.html | SEO freelancer, consultant or agency in India? What each gives you, where each fails, and a fair rule for choosing.
-blog/seo-friendly-web-design-guide/index.html | Design a website that search engines can crawl and people can use: structure, headings, mobile, speed, images and a checklist.
+blog/seo-friendly-web-design-guide/index.html | SEO website design in plain steps: structure, the best layout for SEO, speed, a redesign checklist. See our published starter price first.
 blog/shopify-seo-for-indian-stores.html | Shopify SEO for Indian stores: fix duplicate collection pages, missing schema, slow themes on 4G and wrong stock counts.
 blog/tally-zoho-busy-or-custom-when-to-outgrow.html | Tally, Zoho, Busy or custom software? What each does well, five signs you have outgrown it, and what to add instead of replacing.
 blog/web-development-services-what-you-buy.html | What web development services include, how to compare quotes for different work, and what you should own at the end.
@@ -113,7 +113,7 @@ blog/why-choose-indian-seo-agency/index.html | Why businesses in the US, Canada 
 blog/why-seo-is-important-business-case.html | The business case for SEO: what it is good at, what it is bad at, when paid search is better, and whether it pays for you.
 blog/why-your-website-is-slow-on-indian-mobile-data-five-fixes.html | Why your website is slow on Indian mobile data: heavy images, builder themes, blocking scripts and far-away hosting, with fixes.
 blog/wordpress-website-done-properly.html | When WordPress is a good choice, how to keep it fast and secure, how many plugins is too many, and when to use something else.
-ca/erp/index.html | Custom ERP software for Canadian businesses: stock, orders, finance and daily work in one system, designed around how you run.
+ca/erp/index.html | Custom ERP development for Canadian businesses: stock, orders, finance and daily work in one system. Try a working demo before you pay.
 ca/seo-services/index.html | Local SEO, technical SEO, AEO and GEO for Canadian businesses: show up on Google and get cited by AI assistants.
 in/calicut/index.html | SEO agency for Calicut and Kozhikode businesses, based in Kochi: how Google ranks local firms, a 30-day plan and a 10-point check.
 in/kerala/index.html | Looking for a freelance SEO expert in Kerala? Meet a Kochi team with a developer, a search specialist and a systems engineer.

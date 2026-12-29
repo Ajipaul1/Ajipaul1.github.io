@@ -33,7 +33,7 @@ in/index.html | ERP, Website Development & SEO in India | TechAuditPros
 us/seo-services/index.html | SEO Services for US Businesses: Google and AI Search
 ae/index.html | SEO, Website Development & ERP for the UAE | TechAuditPros
 ae/abu-dhabi/index.html | SEO Services in Abu Dhabi, the Honest Way | TechAuditPros
-ae/dubai/index.html | SEO Expert in Dubai: Local SEO, Websites & ERP
+ae/dubai/index.html | SEO Expert & SEO Consultant in Dubai: First 2 Weeks Free
 ae/ecommerce-website-development/index.html | Ecommerce Website Development Company in Dubai & the UAE
 ae/erp/index.html | ERP Software for the UAE: VAT, Corporate Tax, WPS
 ae/erp/automotive/index.html | Automotive ERP Software UAE: Dealers & Workshops
@@ -41,7 +41,7 @@ ae/erp/construction/index.html | Construction ERP Software UAE: BOQ, Retention, 
 au/index.html | ERP, Web Development & SEO Agency for Australia
 au/erp/index.html | Custom ERP Software Development for Australia
 ca/index.html | ERP, Web Development & SEO Agency for Canada | TechAuditPros
-ca/erp/index.html | Custom Enterprise ERP Development for Canada | TechAuditPros
+ca/erp/index.html | Custom ERP Development Company for Canada: Demo First
 ca/toronto/index.html | ERP, Web Development & SEO Agency for Toronto
 ca/website-development/index.html | Custom Website Design & Development for Canada
 results/viraat-marine-erp/index.html | Viraat Marine Shipyard ERP Case Study | TechAuditPros
