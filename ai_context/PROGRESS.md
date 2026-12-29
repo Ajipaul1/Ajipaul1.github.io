@@ -267,3 +267,10 @@ Search Console (28 days) showed four more pages between positions 30 and 50. Eac
 - Added: a short answer under "How long", a milestones table (8 steps, what is finished, who signs off), a milestone date planner (start date + weeks per step + financial year month; ids eig-*), a section "United States and India: what changes" with official sources (IRS tax years and record keeping; CGST section 36; ICAI; e-invoice portal), 4 more questions (page + FAQ data, 4 to 8). 1,433 to 2,433 words.
 - Two AI-made pictures in the cinematic film-frame look (assets/images/blog/erp-implementation-guide/eig-us.webp, eig-in.webp, 1400x788).
 - Title and description were not touched. The edit script is kept at D:/Projects/_tools/tap-blog-kit/us9/strengthen_guide.py (run once; it refuses a second run).
+
+## 29-12-2026: /us/erp/ made stronger in place ("erp software development company", USA)
+
+- No new page. Search Console (3 months): shown 634 times, 1 click; nothing yet for "erp software development company", so the page now answers it.
+- New section #erp-company-checks before the FAQ: "Seven checks before you hire an ERP software development company in the USA" (ask this / why it matters / our answer), with US Copyright Office (Title 17, sections 101, 201, 204) and IRS record-keeping sources. One AI-made cinematic picture (assets/images/us-erp/usc-call.webp).
+- FAQ 12 to 16 (page + FAQ data): how to choose the company, who owns the code, try before paying, custom accounting software (honest: finance sync to the accounting software, not a ledger replacement).
+- Title and description not touched. Edit script: D:/Projects/_tools/tap-blog-kit/us9/strengthen_us_erp.py (run once).
