@@ -186,9 +186,9 @@
     }
   },
   "datePublished": "2026-09-03",
-  "dateModified": "2026-09-03",
+  "dateModified": "2026-12-29",
   "mainEntityOfPage": "https://techauditpros.com/blog/erp-implementation-guide.html",
-  "wordCount": 1433,
+  "wordCount": 2433,
   "articleSection": "ERP & Software"
 }
 </script>
@@ -205,43 +205,75 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the ERP implementation life cycle?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Discovery and scope, design, build or configuration, data migration, integration, testing, training and change management, then cut-over and stabilization. Most projects also include an ongoing \"run and improve\" phase after go-live."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does it cost to implement an ERP system?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For US small and mid-size businesses, off-the-shelf implementations through a partner commonly cost US$15,000–$100,000+ on top of the subscription."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who should be involved in an ERP implementation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An executive sponsor, one internal project owner, a champion from each department that will use the system, the accounting lead, and the engineers or implementation partner. Involve the people who will actually do the work daily — they know the exceptions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you implement ERP without disrupting the business?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mostly, yes: phase the rollout, migrate data in trial runs, go live at a quiet point in your cycle, and run old and new in parallel for a defined period if the risk warrants it. Some disruption during cut-over is normal; weeks of it is a sign the project skipped testing."
-          }
-        }
-      ]
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the ERP implementation life cycle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Discovery and scope, design, build or configuration, data migration, integration, testing, training and change management, then cut-over and stabilization. Most projects also include an ongoing \"run and improve\" phase after go-live."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to implement an ERP system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For US small and mid-size businesses, off-the-shelf implementations through a partner commonly cost US$15,000–$100,000+ on top of the subscription."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who should be involved in an ERP implementation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An executive sponsor, one internal project owner, a champion from each department that will use the system, the accounting lead, and the engineers or implementation partner. Involve the people who will actually do the work daily — they know the exceptions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you implement ERP without disrupting the business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mostly, yes: phase the rollout, migrate data in trial runs, go live at a quiet point in your cycle, and run old and new in parallel for a defined period if the risk warrants it. Some disruption during cut-over is normal; weeks of it is a sign the project skipped testing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does an ERP implementation take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An off-the-shelf system put in through a partner commonly takes six to twelve months. A custom system built in phases can have its first module in daily use in 6 to 10 weeks, with the other modules following over 4 to 9 months. Data clean-up is the step that most often runs late."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the milestones of an ERP implementation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are eight: a written scope, an approved design, a working test system, a trial data load that matches the old totals, working links to other tools, a full test with real transactions, trained users, and go-live followed by two to four weeks of close support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the best time to go live with a new ERP system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At a quiet point in your cycle, and ideally on the first day of a financial period, so the opening balances are simple. In India that is often 1 April, the first day of the financial year. In the United States it is the first day of your tax year or of a quarter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long must old records stay readable after moving to a new ERP system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the United States the Internal Revenue Service says three years in the usual case, six or seven years in some cases, and at least four years for employment tax records. In India, GST records are kept for 72 months and company books for eight financial years. Keep the old system readable, or move the history across."
+      }
     }
+  ]
+}
     </script>
 <!-- brand-logo:start -->
 <style>
@@ -655,7 +687,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
         <li><strong>Discovery and scope.</strong> Document how work actually flows today &mdash; quote to cash, purchase to pay, plan to produce &mdash; and decide which processes the ERP must cover first. Set two or three measurable goals (e.g., "close the month in 5 days instead of 15," "stock accuracy above 98%").</li>
         <li><strong>Design.</strong> Map each process to the system: data model, screens, roles, approvals, reports. For custom builds this is a clickable prototype you approve; for off-the-shelf systems it is a configuration plan and a list of the gaps.</li>
         <li><strong>Build or configure.</strong> Custom systems are coded in sprints, usually two weeks each. Off-the-shelf systems are configured, and gaps are closed with customization or workarounds &mdash; the fewer the better.</li>
-        <li><strong>Data migration.</strong> Extract from spreadsheets, QuickBooks, the old system; clean (duplicates, dead SKUs, inconsistent customer names); map fields; run trial migrations until the numbers reconcile.</li>
+        <li><strong>Data migration.</strong> Extract from spreadsheets, the accounting software and the old system; clean (duplicates, dead SKUs, inconsistent customer names); map fields; run trial migrations until the numbers reconcile.</li>
         <li><strong>Integration.</strong> Connect the accounting system, e-commerce platform, CRM, shipping and payroll. Decide which system is the source of truth for each type of record.</li>
         <li><strong>Testing.</strong> Run real transactions end to end with the people who will do them: a real order, a real receipt, a real month-end close. Fix what breaks. Repeat.</li>
         <li><strong>Training and change management.</strong> Role-based training on the actual system with the actual data, plus written how-tos. Name a champion in each department.</li>
@@ -664,6 +696,7 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
         </div>
 
         <h2>How Long Does ERP Implementation Take?</h2>
+        <p><strong>Short answer:</strong> an off-the-shelf system put in through a partner commonly takes six to twelve months. A custom system built in phases can have its first module in daily use in 6 to 10 weeks. In both cases the step that most often runs late is cleaning the data.</p>
         <p>It depends less on company size than on three things: how clean your data is, how many systems must integrate, and whether you are configuring a product or building around your process.</p>
         <ul>
         <li><strong>Off-the-shelf ERP through an implementation partner:</strong> six to twelve months from kickoff to go-live is the typical range for small and mid-size US businesses, longer with heavy customization or multiple entities.</li>
@@ -671,6 +704,95 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
         </ul>
         <div class="article-callout">The single biggest schedule risk is data. Companies routinely budget two weeks for migration and spend two months. Start cleaning customer, product and supplier records on day one of the project &mdash; not when the system is ready to receive them.</div>
         <figure class="article-figure"><img src="/assets/images/library/istock-2186780970-pair-review-workstation-atrium.jpg" alt="Two colleagues reviewing an ERP test scenario together at a workstation" width="612" height="408" loading="lazy" decoding="async" /><figcaption>Testing with the people who will do the work, on real transactions, is where implementations are saved or lost.</figcaption></figure>
+
+<style>
+.eig-wrap{overflow-x:auto;margin:22px 0 8px;border:1.5px solid #d5dbe3;border-radius:14px;background:#fff}
+.eig-t{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.45;min-width:560px}
+.eig-t th,.eig-t td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e3e8ee;color:#22364a}
+.eig-t thead th{background:#0B2036;color:#fff;font-weight:600}
+.eig-t tbody th{color:#0B2036;font-weight:600}
+.eig-t tbody tr:last-child th,.eig-t tbody tr:last-child td{border-bottom:0}
+.eig-hint{font-size:.85rem;color:#566B82;margin:0 0 22px}
+.eig-tool{margin:22px 0 28px;border:1.5px solid #d5dbe3;border-radius:16px;background:#fff;overflow:hidden}
+.eig-in{display:grid;gap:12px;padding:18px}
+@media (min-width:720px){.eig-in{grid-template-columns:repeat(3,1fr)}}
+.eig-f{display:flex;flex-direction:column;justify-content:flex-end}
+.eig-f label{display:block;font-weight:600;color:#0B2036;margin:0 0 6px;line-height:1.3;font-size:.92rem}
+.eig-f input,.eig-f select{display:block;width:100%;min-height:48px;padding:8px 12px;font:inherit;font-weight:600;color:#0B2036;background:#fff;border:1.5px solid #63707f;border-radius:10px;box-sizing:border-box}
+.eig-f input:focus-visible,.eig-f select:focus-visible{outline:3px solid #F08A4B;outline-offset:2px}
+.eig-r{margin:0;padding:20px 18px;background:#0E3350;color:#dbe6ef;line-height:1.5}
+.eig-r b{display:block;font-size:1.25rem;line-height:1.25;color:#fff}
+.eig-r ol{margin:10px 0 0;padding-left:22px}
+.eig-r li{margin:5px 0;color:#dbe6ef}
+.eig-r li strong{color:#fff}
+.eig-r span{display:block;margin-top:10px;color:#dbe6ef}
+.eig-pic{margin:26px 0 30px;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(11,32,54,.12)}
+.eig-pic img{display:block;width:100%;height:auto}
+.eig-pic figcaption{font-size:.8rem;color:#566B82;padding:10px 8px 12px;text-align:center}
+.eig-src{font-size:.85rem;color:#566B82}
+</style>
+        <h3>ERP implementation timeline and milestones</h3>
+        <p>A timeline is only useful if each step ends in something you can check. These are the eight milestones, one for each step above, and the person who should sign each one off.</p>
+        <div class="eig-wrap">
+        <table class="eig-t">
+        <thead><tr><th scope="col">Step</th><th scope="col">Milestone: what is finished</th><th scope="col">Who signs it off</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">1. Discovery and scope</th><td>A written scope: the processes covered first, and two or three goals with numbers</td><td>The owner and the project owner</td></tr>
+        <tr><th scope="row">2. Design</th><td>An approved design: screens, roles, approvals and reports</td><td>The champion of each department</td></tr>
+        <tr><th scope="row">3. Build or configure</th><td>A working test system with your own items and customers in it</td><td>The project owner</td></tr>
+        <tr><th scope="row">4. Data migration</th><td>A trial load whose totals match the old system: customers, items, open orders, opening balances</td><td>The accounting lead</td></tr>
+        <tr><th scope="row">5. Integration</th><td>Each linked tool passes one real record each way, and every kind of record has one home</td><td>The project owner and IT</td></tr>
+        <tr><th scope="row">6. Testing</th><td>A real order, a real receipt and a real month-end close, run from start to finish by the people who will do them</td><td>The champion of each department</td></tr>
+        <tr><th scope="row">7. Training</th><td>Every user has done their own job in the system at least once, and the how-to notes are written</td><td>The champion of each department</td></tr>
+        <tr><th scope="row">8. Cut-over</th><td>Go-live day, then two to four weeks of close support, with the old system kept readable</td><td>The owner</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p class="eig-hint">On a phone, swipe sideways to read the whole table.</p>
+        <figure class="eig-pic"><img src="/assets/images/blog/erp-implementation-guide/eig-us.webp" alt="AI-made picture of a young woman in a cobalt-blue blazer dress placing a coloured magnet on a wall planning calendar, laughing with a warehouse manager, an accountant and an IT technician in the office of a hardware distributor." width="1400" height="788" loading="lazy" decoding="async" /><figcaption>An AI-made picture. A milestone is a date with a name beside it: the person who signs it off.</figcaption></figure>
+        <h3>Plan your own milestone dates</h3>
+        <p>Enter a start date and the weeks you expect for each step. The planner gives the date of every milestone and of go-live. The numbers already in the boxes add up to ten weeks, the top of our own range for a first module. Change each one to match your plan. Nothing you type leaves this page.</p>
+        <div class="eig-tool" id="eig-tool">
+        <div class="eig-in">
+        <div class="eig-f"><label for="eig-d">Start date</label><input type="date" id="eig-d" /></div>
+        <div class="eig-f"><label for="eig-y">Your financial year starts in</label><select id="eig-y"><option value="0">January</option><option value="1">February</option><option value="2">March</option><option value="3">April</option><option value="4">May</option><option value="5">June</option><option value="6">July</option><option value="7">August</option><option value="8">September</option><option value="9">October</option><option value="10">November</option><option value="11">December</option></select></div>
+        <div class="eig-f"><label for="eig-1">1. Discovery and scope, weeks</label><input type="number" id="eig-1" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-2">2. Design, weeks</label><input type="number" id="eig-2" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-3">3. Build or configure, weeks</label><input type="number" id="eig-3" min="0" max="104" step="0.5" value="3" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-4">4. Data migration, weeks</label><input type="number" id="eig-4" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-5">5. Integration, weeks</label><input type="number" id="eig-5" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-6">6. Testing, weeks</label><input type="number" id="eig-6" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-7">7. Training, weeks</label><input type="number" id="eig-7" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        <div class="eig-f"><label for="eig-8">8. Cut-over, weeks</label><input type="number" id="eig-8" min="0" max="104" step="0.5" value="1" inputmode="decimal" /></div>
+        </div>
+        <div class="eig-r" id="eig-r" aria-live="polite"></div>
+        </div>
+        <script>
+        (function () {
+          var d = document.getElementById('eig-d'), y = document.getElementById('eig-y'), r = document.getElementById('eig-r'), w = [], names = ['Scope written', 'Design approved', 'Test system working', 'Trial data load matches', 'Links working', 'Full test passed', 'Users trained', 'Go-live'];
+          for (var i = 1; i <= 8; i++) w.push(document.getElementById('eig-' + i));
+          var t = new Date(); d.value = t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+          function fmt(x) { return x.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }); }
+          function run() {
+            var p = d.value.split('-'), s = new Date(+p[0], +p[1] - 1, +p[2]), total = 0, list = '', ok = d.value && !isNaN(s.getTime());
+            var v = w.map(function (e) { return parseFloat(e.value); });
+            if (!ok || v.some(function (n) { return isNaN(n) || n < 0; })) { r.innerHTML = '<b>Fill in the start date and all eight boxes.</b><span>Use 0 for a step you do not need. Half weeks are fine.</span>'; return; }
+            var cur = s;
+            v.forEach(function (n, k) { total += n; cur = new Date(s.getFullYear(), s.getMonth(), s.getDate() + Math.round(total * 7)); list += '<li><strong>' + names[k] + ':</strong> ' + fmt(cur) + '</li>'; });
+            if (!(total > 0)) { r.innerHTML = '<b>Give at least one step some time.</b><span>Every box is at 0 weeks.</span>'; return; }
+            var m = +y.value, last = new Date(cur.getFullYear(), m, 1); if (last.getTime() > cur.getTime()) last = new Date(cur.getFullYear() - 1, m, 1);
+            var fy = new Date(last.getFullYear() + 1, m, 1), since = Math.round((cur.getTime() - last.getTime()) / 86400000), gap = Math.round((fy.getTime() - cur.getTime()) / 86400000);
+            var note = since === 0 ? 'That is the first day of your financial year: one year in one system, and simple opening balances.'
+              : since <= 14 ? 'That is ' + since + (since === 1 ? ' day' : ' days') + ' into your financial year, so only a short stretch of the year sits in the old system.'
+              : gap <= 31 ? 'That is inside the last month of your financial year, when the accounts team is busiest. Moving go-live to ' + fmt(fy) + ', the first day of the new year, keeps one year in one system.'
+              : 'Your next financial year starts on ' + fmt(fy) + ', about ' + Math.round(gap / 7) + ' weeks after go-live.';
+            var tw = Math.round(total * 10) / 10;
+            r.innerHTML = '<b>Go-live: ' + fmt(cur) + '</b><span>' + tw + (tw === 1 ? ' week' : ' weeks') + ' from the start date, about ' + (Math.round(total / 4.345 * 10) / 10) + ' months.</span><ol>' + list + '</ol><span>' + note + '</span>';
+          }
+          [d, y].concat(w).forEach(function (e) { e.addEventListener('input', run); e.addEventListener('change', run); });
+          run();
+        })();
+        </script>
 
         <h2>What ERP Implementation Costs</h2>
         <p>Software is often the smaller line. The larger ones are implementation services, data migration, integrations, training and your own team's time.</p>
@@ -705,6 +827,26 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
         <p>Not sure the project is right for you yet? Our <a href="/blog/how-to-choose-erp-software.html">ERP buyer's guide</a> covers how to evaluate custom, cloud and off-the-shelf options before you commit to any implementation.</p>
         <figure class="article-figure"><img src="/assets/images/library/istock-1313265074-boardroom-team-through-glass-dark.jpg" alt="Leadership team meeting about an ERP project in a boardroom" width="612" height="408" loading="lazy" decoding="async" /><figcaption>Implementations succeed when someone on the business side owns the decisions.</figcaption></figure>
 
+        <h2>ERP Implementation in the United States and in India: What Changes</h2>
+        <p>The eight steps are the same everywhere. What changes by country is the calendar the project must fit, what you test before go-live, and how long the old records must stay readable. These lines come from the tax authorities' own pages.</p>
+        <div class="eig-wrap">
+        <table class="eig-t">
+        <thead><tr><th scope="col">Question</th><th scope="col">United States</th><th scope="col">India</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Which year does the business run on?</th><td>A tax year is a calendar year, or a fiscal year: 12 months in a row ending on the last day of any month except December</td><td>The financial year runs from 1 April to 31 March</td></tr>
+        <tr><th scope="row">Which go-live day is cleanest?</th><td>The first day of your tax year, or the first day of a quarter</td><td>1 April, so that one financial year sits in one system</td></tr>
+        <tr><th scope="row">What must be tested before go-live?</th><td>One invoice for every state you sell into, because sales tax is set by the states</td><td>One sale inside your State and one to another State, and an e-invoice if your turnover is 5 crore rupees or more</td></tr>
+        <tr><th scope="row">Is there a rule for the software itself?</th><td>Ask your accountant what your lender or auditor expects from the system</td><td>From 1 April 2023, a company's accounting software must keep an edit log of every change, and the log cannot be switched off</td></tr>
+        <tr><th scope="row">How long must old records stay readable?</th><td>Three years in the usual case, six where income was under-reported by more than 25%, seven for a bad debt claim. Employment tax records: at least four years</td><td>GST records: 72 months from the due date of the annual return for that year. Company books: eight financial years</td></tr>
+        </tbody>
+        </table>
+        </div>
+        <p class="eig-hint">On a phone, swipe sideways to read the whole table.</p>
+        <p>The last row decides step 4. Either the history for those years is moved into the new system, or the old system stays switched on and readable until the last of those years has passed. Decide which before the data migration starts, not after.</p>
+        <figure class="eig-pic"><img src="/assets/images/blog/erp-implementation-guide/eig-in.webp" alt="AI-made picture of a young woman in a teal silk saree cutting a red ribbon in front of a new computer workstation with a marigold garland, as a floor supervisor, an accounts officer and a developer applaud in the office of an auto-parts factory in Pune." width="1400" height="788" loading="lazy" decoding="async" /><figcaption>An AI-made picture. Go-live on the first day of the financial year: one year, one system.</figcaption></figure>
+        <p>For India, our guides to <a href="/blog/cloud-based-erp-software-india/">cloud based ERP software in India</a> and to <a href="/blog/erp-software-development-company-india/">choosing an ERP software development company in India</a> go deeper into the record rules and the contract. For Canada and the United Kingdom there are separate guides: <a href="/blog/erp-implementation-canada/">ERP implementation in Canada</a> and <a href="/blog/erp-implementation-uk-guide.html">ERP implementation in the UK</a>.</p>
+        <p class="eig-src">Sources, read on 29 December 2026: Internal Revenue Service, <a href="https://www.irs.gov/businesses/small-businesses-self-employed/tax-years" rel="noopener" target="_blank">Tax years</a> and <a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records" rel="noopener" target="_blank">How long should I keep records?</a>; Central Board of Indirect Taxes and Customs, <a href="https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter8/section36_v1.00.html" rel="noopener" target="_blank">CGST Act, section 36</a>; Institute of Chartered Accountants of India, <a href="https://resource.cdn.icai.org/87778bos-aps2160-ch9.pdf" rel="noopener" target="_blank">Accounts of Companies</a> and <a href="https://cajournal.icai.org/article-details/mandatory-audit-trail-step-towards-greater-transparency" rel="noopener" target="_blank">Mandatory audit trail</a>; the <a href="https://einvoice1.gst.gov.in/Others/EinvEnabled" rel="noopener" target="_blank">e-invoice portal</a>. This is general information, not tax advice. Ask your accountant about your own case.</p>
+
         <h2>Frequently Asked Questions</h2>
         <h3>What is the ERP implementation life cycle?</h3>
         <p>Discovery and scope, design, build or configuration, data migration, integration, testing, training and change management, then cut-over and stabilization. Most projects also include an ongoing "run and improve" phase after go-live.</p>
@@ -714,6 +856,14 @@ w.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:"denied"});})();
         <p>An executive sponsor, one internal project owner, a champion from each department that will use the system, the accounting lead, and the engineers or implementation partner. Involve the people who will actually do the work daily &mdash; they know the exceptions.</p>
         <h3>Can you implement ERP without disrupting the business?</h3>
         <p>Mostly, yes: phase the rollout, migrate data in trial runs, go live at a quiet point in your cycle, and run old and new in parallel for a defined period if the risk warrants it. Some disruption during cut-over is normal; weeks of it is a sign the project skipped testing.</p>
+        <h3>How long does an ERP implementation take?</h3>
+        <p>An off-the-shelf system put in through a partner commonly takes six to twelve months. A custom system built in phases can have its first module in daily use in 6 to 10 weeks, with the other modules following over 4 to 9 months. Data clean-up is the step that most often runs late.</p>
+        <h3>What are the milestones of an ERP implementation?</h3>
+        <p>There are eight: a written scope, an approved design, a working test system, a trial data load that matches the old totals, working links to other tools, a full test with real transactions, trained users, and go-live followed by two to four weeks of close support.</p>
+        <h3>When is the best time to go live with a new ERP system?</h3>
+        <p>At a quiet point in your cycle, and ideally on the first day of a financial period, so the opening balances are simple. In India that is often 1 April, the first day of the financial year. In the United States it is the first day of your tax year or of a quarter.</p>
+        <h3>How long must old records stay readable after moving to a new ERP system?</h3>
+        <p>In the United States the Internal Revenue Service says three years in the usual case, six or seven years in some cases, and at least four years for employment tax records. In India, GST records are kept for 72 months and company books for eight financial years. Keep the old system readable, or move the history across.</p>
 
         <div class="article-cta-box">
             <h3>Thinking about ERP for your own business?</h3>

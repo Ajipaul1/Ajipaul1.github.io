@@ -260,3 +260,10 @@ Search Console (28 days) showed four more pages between positions 30 and 50. Eac
 - Four pictures inside the post (assets/images/blog/ai-in-digital-marketing/aim-p2 to aim-p5.webp, 1400x788, labelled "AI-made picture"), each tied to its section.
 - New section "What we saw when we tested AI answers ourselves": our own count from 84 buyer questions put to Google AI Mode in December 2026 (48 SEO trial questions: named in 10, Canada 6 of 8, UK and UAE 0 of 16; 36 low-cost website questions: 0). No competitor names.
 - Rule from the owner the same day: no generic AI blog volume. Every post must hold something only we can say: our prices and terms, our own test numbers, or a plain answer to a real search.
+
+## 29-12-2026: ERP implementation guide made stronger in place (USA + India keyword)
+
+- /blog/erp-implementation-guide.html: no new page, the old one was lifted. Search Console (3 months): shown 299 times, 0 clicks, position 12.9, mostly timeline searches.
+- Added: a short answer under "How long", a milestones table (8 steps, what is finished, who signs off), a milestone date planner (start date + weeks per step + financial year month; ids eig-*), a section "United States and India: what changes" with official sources (IRS tax years and record keeping; CGST section 36; ICAI; e-invoice portal), 4 more questions (page + FAQ data, 4 to 8). 1,433 to 2,433 words.
+- Two AI-made pictures in the cinematic film-frame look (assets/images/blog/erp-implementation-guide/eig-us.webp, eig-in.webp, 1400x788).
+- Title and description were not touched. The edit script is kept at D:/Projects/_tools/tap-blog-kit/us9/strengthen_guide.py (run once; it refuses a second run).
