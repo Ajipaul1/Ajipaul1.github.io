@@ -8,6 +8,9 @@
 // No film yet: the film allowance refills in January 2027.
 const IMG = '/assets/images/blog/seo-company-canada/';
 
+// Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford real search work: a physiotherapy clinic in Ottawa with a reception, staff and treatment rooms. Reference photos of Ottawa physiotherapy clinics looked at first.
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}scc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+
 const RULES = {
   mail: { on: 'We email or text customers, or want to ask for reviews by message', name: 'Canada\'s anti-spam legislation (CASL)', ask: 'Ask the company how it gets consent before any commercial email or text goes out in your name, and where that consent is recorded.' },
   rev: { on: 'We show reviews or testimonials, or want more of them', name: 'The Competition Act, on misleading representations', ask: 'Ask for a written promise that nobody will write, buy or reward reviews, and that staff who post anything say they work for you.' },
@@ -58,15 +61,15 @@ module.exports = {
   locale: 'en_CA',
   cat: 'seo',
   catLabel: 'SEO, AEO and GEO',
-  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'SEO company in Canada: a shop owner in a Nova Scotia tartan skirt and shawl steps out of her painted wooden shop on the Lunenburg waterfront in the early morning.' },
+  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'SEO company in Canada: the owner of a physiotherapy clinic in Ottawa and his receptionist read a printed sheet together at the reception counter.' },
   card: { image: IMG + 'card-700.jpg', w: 700, h: 368 },
   prompts: ['Search this guide and our blog', 'Can an SEO company guarantee first place?', 'Are paid reviews legal in Canada?', 'Does a Quebec website need French?', 'What is CASL?'],
   llms: 'How to choose an SEO company in Canada by the Canadian rules it must work within: Canada\'s anti-spam legislation for commercial emails and texts, the Competition Act on false or misleading representations and fake reviews, Quebec\'s duty to make advertising and websites available in French, Ontario\'s accessibility law for organizations with 50 or more employees, and the federal privacy regulator\'s guidance when work is done outside Canada. Includes a table of the five rules, a rule finder that shows which ones touch a given business, what Google itself says about guarantees, and eight questions to ask before signing.',
 
   hubPic: { src: IMG + 'scc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'scc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a long Nova Scotia tartan skirt, a cream knitted sweater and a tartan shawl stepping out of her brightly painted wooden shop on the Lunenburg waterfront in the early morning, with calm harbour water and small boats far behind.',
-    caption: 'An AI-made picture. A small shop on the waterfront has a good name to protect. So does every business that hires a search company.' },
+    alt: 'AI-made picture of the owner of a physiotherapy clinic in Ottawa in a navy polo shirt, standing at the reception counter with his receptionist, both reading a printed sheet, a bright treatment room behind them.',
+    caption: 'An AI-made picture. A clinic has a good name to protect. So does every business that hires a search company.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A good SEO company in Canada does the usual work, on pages, speed, the Business Profile and links, and it stays inside five Canadian rules while doing it. It gets consent before commercial emails or texts. It never buys or writes reviews. It provides French for Quebec. It builds to the accessibility standard that Ontario requires of larger organizations. And it is open about where your data goes. Google adds a sixth point: nobody can guarantee first place.</p>`,
@@ -112,14 +115,16 @@ ${TOOL}
 <p>In two places: reviews and email.</p>
 <p><strong>Reviews.</strong> Good reviews help a business show up in local results, so the temptation is obvious. The Competition Bureau has written about advertisements dressed up as independent reviews, a practice it calls astroturfing. Its digest on deceptive marketing describes companies that reward customers for positive reviews, and it mentions search engine optimization firms that pay people to post fake ones. The Competition Act prohibits promoting a business through a representation that is false or misleading in a material respect. So a fake review is not a clever shortcut. It is a misleading statement made to promote your business.</p>
 <p><strong>Email and text.</strong> Asking customers for a review by email, sending a newsletter, writing to another website to ask for a link: all of these are electronic messages with a commercial purpose. Canada's anti-spam legislation covers commercial electronic messages, and the federal guidance for businesses says to understand the consent requirements before sending commercial emails. It says the same care applies to text messages.</p>
-<p>The safe pattern is simple. Ask real customers, one at a time, through a channel where you already have their consent. Never offer a reward. Reply to every review, good or bad.</p>`,
+<p>The safe pattern is simple. Ask real customers, one at a time, through a channel where you already have their consent. Never offer a reward. Reply to every review, good or bad.</p>
+${fig(2, 'AI-made picture of the receptionist of the clinic handing a small blank card across the reception counter to a smiling older patient in a winter coat and scarf.', 'Asking a real patient, one at a time, with no reward. That is the whole method.')}`,
     },
     {
       id: 'french-and-access', toc: 'French and accessibility', h2: 'Does your site need French pages, or an accessibility check?',
       html: `
 <p><strong>French.</strong> The Government of Quebec lists what it expects of businesses. Among the duties: respect the right of consumers to be informed and served in French, make catalogues, advertising and websites available in French, and write contracts, invoices and receipts for consumers in French. If you sell to Quebec, an SEO company that proposes English-only pages for Montreal has not done its reading. French pages also do real search work: a search typed in French is best answered by a page written in French.</p>
 <p><strong>Accessibility.</strong> Ontario's rule is specific. Since 1 January 2021, the province's accessibility law requires businesses and non-profit organizations with 50 or more employees, and designated public sector organizations, to make their public websites accessible. The guidance names the WCAG 2.0 standard. The organization that controls the website is the one that must comply, whether it runs the site itself or through a contractor.</p>
-<p>Even where neither rule binds you, both are good practice. Clear headings, readable contrast and text alternatives for pictures help every visitor, and they help Google and AI assistants read the page as well.</p>`,
+<p>Even where neither rule binds you, both are good practice. Clear headings, readable contrast and text alternatives for pictures help every visitor, and they help Google and AI assistants read the page as well.</p>
+${fig(3, 'AI-made picture of an older man with a walking frame coming in through the wide automatic glass door of the clinic, a physiotherapist walking over to welcome him, snow on the pavement outside.', 'A door everyone can get through, and a website everyone can read. It is the same idea.')}`,
     },
     {
       id: 'outside-canada', toc: 'A company outside Canada', h2: 'Can an SEO company outside Canada do this work?',
@@ -141,7 +146,8 @@ ${TOOL}
 <li><strong>Which of my data can you see, and where?</strong> And what happens to it afterwards.</li>
 <li><strong>How do I leave?</strong> Notice period, and what you hand back.</li>
 </ol>
-<p>Prices come last, once the answers are in. Ours are public on the <a href="/ca/seo-pricing/">SEO pricing page for Canada</a>, so you can compare them with any quote.</p>`,
+<p>Prices come last, once the answers are in. Ours are public on the <a href="/ca/seo-pricing/">SEO pricing page for Canada</a>, so you can compare them with any quote.</p>
+${fig(4, 'AI-made picture of the clinic owner at the desk in his small office, on a phone call with a printed list in front of him and a pen in his hand.', 'Eight questions, asked on one call, before anything is signed.')}`,
     },
     {
       id: 'our-work', toc: 'How we work', h2: 'An SEO company for Canada: how TechAuditPros works',
@@ -149,6 +155,7 @@ ${TOOL}
 <p>We are TechAuditPros, a team in Kochi, Kerala, India, that does search work, builds websites and writes business software. There is no Canadian office behind this page. Clients in Canada reach us by video call, WhatsApp and email, and the time gap is real: nine in the morning in Toronto in winter is half past seven in the evening in Kochi.</p>
 <p>Your accounts stay in your name, and we are added as users. Each month you get one page that lists what was done, with numbers from your own accounts. We do not write reviews, and we do not promise positions.</p>
 <p>Our search work covers Google and AI answers together, as our <a href="/seo-aeo-geo/">SEO, AEO and GEO service</a> explains. The same team builds websites and business software, so a technical fix does not wait for another company. If your stock and orders need a system as well, see our guide to <a href="/blog/erp-software-canada/">ERP software in Canada</a>. And you can begin with <a href="/seo-free-trial/">two weeks of real work</a> before you decide.</p>
+${fig(5, 'AI-made picture of the clinic owner at his office desk on a laptop video call split into four squares, three members of our team each at their own desk and his own face in the fourth square, a snowy morning outside the window.', 'Nine in the morning in Ottawa, half past seven in the evening in Kochi: a call with our team.')}
 {{CTA}}`,
     },
   ],
@@ -185,5 +192,5 @@ ${TOOL}
     { label: 'Office of the Privacy Commissioner of Canada: Guidelines for processing personal data across borders', url: 'https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. This is general information, not legal advice for your case: for that, ask a lawyer in your province. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the Ottawa clinic is an example, not a client. This is general information, not legal advice for your case: for that, ask a lawyer in your province. Checked on 28 December 2026.',
 };
