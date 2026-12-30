@@ -160,7 +160,7 @@ ${fig(4, 'AI-made picture of the same woman at the counter of her boathouse shop
   related: [
     { tag: 'Canada', url: '/ca/seo-services/', title: 'Local SEO services in Canada' },
     { tag: 'Guide', url: '/blog/seo-company-canada/' },
-    { tag: 'Guide', url: '/blog/ai-seo-agency-canada/' },
+    { tag: 'Guide', url: '/blog/local-seo-agency-canada/' },
     { tag: 'Canada', url: '/ca/toronto/', title: 'SEO in Toronto' },
     { tag: 'Canada', url: '/ca/seo-pricing/', title: 'SEO pricing in Canada' },
     { tag: 'Offer', url: '/seo-free-trial/', title: 'Two weeks of real SEO work' },

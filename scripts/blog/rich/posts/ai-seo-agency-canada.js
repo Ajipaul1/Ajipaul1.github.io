@@ -163,7 +163,7 @@ ${TOOL}
     { tag: 'Guide', url: '/blog/local-seo-canada/' },
     { tag: 'Guide', url: '/blog/seo-company-canada/' },
     { tag: 'Canada', url: '/ca/seo-services/', title: 'SEO services for Canadian businesses' },
-    { tag: 'Guide', url: '/blog/ai-seo-agency-uk/' },
+    { tag: 'Guide', url: '/blog/llm-seo-canada/' },
     { tag: 'Guide', url: '/blog/erp-software-canada/' },
     { tag: 'Service', url: '/seo-aeo-geo/', title: 'SEO, AEO and GEO by TechAuditPros' },
     { tag: 'Offer', url: '/seo-free-trial/', title: 'Two weeks of real SEO work' },
