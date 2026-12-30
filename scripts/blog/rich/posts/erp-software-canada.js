@@ -8,6 +8,9 @@
 // No film yet: the film allowance refills in January 2027. The page is built without a video block until then.
 const IMG = '/assets/images/blog/erp-software-canada/';
 
+// Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford real software: a lentil and pulse packing company in Regina with an office, a warehouse and trucks. Reference photos of Saskatchewan pulse plants looked at first.
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}erc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+
 // CRA table "GST/HST and PST rates", read 28 Dec 2026: [name, GST or HST %, kind, provincial tax % or null]
 const TAX = {
   AB: ['Alberta', 5, 'GST', 0], BC: ['British Columbia', 5, 'GST', 7], MB: ['Manitoba', 5, 'GST', 7],
@@ -73,15 +76,15 @@ module.exports = {
   locale: 'en_CA',
   cat: 'erp',
   catLabel: 'ERP & Software',
-  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'ERP software in Canada: a young business owner in a traditional embroidered Ukrainian-Canadian blouse carries a crate of produce out of her warehouse beside a prairie wheat field.' },
+  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'ERP software in Canada: the owner of a lentil and pulse packing company in Regina checks a shipping list at her office desk, pallets of sacks and a forklift in the warehouse behind the window.' },
   card: { image: IMG + 'card-700.jpg', w: 700, h: 368 },
   prompts: ['Search this guide and our blog', 'What sales tax does Ontario charge?', 'How long must records be kept in Canada?', 'Can ERP data sit outside Canada?', 'When must a business register for GST/HST?'],
   llms: 'What ERP software has to handle for a business in Canada before a brand is chosen: a table of the GST, HST and provincial sales tax rates for all 13 provinces and territories as listed by the Canada Revenue Agency; a calculator that shows the tax lines on an invoice for any province; the six-year record keeping rule and what it means when records sit on servers outside Canada; the 30,000 dollar small supplier line for GST/HST registration; what the federal privacy regulator says about processing personal data outside Canada; and eight questions to put to any ERP seller.',
 
   hubPic: { src: IMG + 'erc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'erc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a traditional Ukrainian-Canadian embroidered blouse, dark red skirt and woven sash carrying a wooden crate of vegetables out of a modern warehouse, with a golden wheat field and a distant grain elevator under a wide evening sky in Saskatchewan.',
-    caption: 'An AI-made picture. A family business on the Prairies sells to every province. Its software has to know the tax in each one.' },
+    alt: 'AI-made picture of the owner of a lentil and pulse packing company in Regina, Saskatchewan, standing at her office desk and checking a printed shipping list against her computer, pallets of white sacks and a forklift in the warehouse behind the window.',
+    caption: 'An AI-made picture. A packing company on the Prairies ships to every province. Its software has to know the tax in each one.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software is one system for a company's stock, orders, purchasing and accounts. In Canada it must do three things before anything else. It must charge the right sales tax in all 13 provinces and territories, from 5% GST in Alberta to 15% HST in New Brunswick. It must keep records for six years. And it must be able to hand those records to the Canada Revenue Agency in a readable electronic form, wherever its servers are.</p>`,
@@ -108,6 +111,7 @@ ${ROWS}
 </div>
 <p class="rwx-hint">On a phone, swipe the table sideways to see every column.</p>
 <p>So a company in Regina that ships to Halifax, Montreal and Calgary in one morning deals with three different tax pictures before lunch. Good ERP software holds all thirteen, applies the right one to each sale, and keeps the federal and provincial amounts in separate accounts. Which rate applies to a given sale is a question for your accountant. Holding the rates and printing the right lines is the job of the software.</p>
+${fig(2, 'AI-made picture of the loading dock of the packing company: a worker in a high-visibility vest scans a wrapped pallet of white sacks with a handheld scanner while a forklift carries another pallet towards an open truck.', 'One morning at the dock: three pallets, three provinces, three different tax pictures on the invoices.')}
 <p>Rates change from time to time. That is why the system must let you edit a rate with a start date, without a programmer.</p>`,
     },
     {
@@ -128,7 +132,8 @@ ${TOOL}
 <li><strong>Export.</strong> Can you export every record in a common format, such as CSV, without paying the seller for each request?</li>
 <li><strong>After you leave.</strong> If you stop paying, how do you get your six years of data, and for how long is it kept?</li>
 <li><strong>Location.</strong> Where are the servers, and how quickly can your staff pull records from them?</li>
-</ul>`,
+</ul>
+${fig(3, 'AI-made picture of the bookkeeper of the packing company at his desk, comparing a printed invoice with a desk calculator, a long shelf of plain ring binders behind him.', 'Six years of invoices, on a shelf and in the system. Both have to be openable on the day somebody asks.')}`,
     },
     {
       id: 'register', toc: 'The 30,000 dollar line', h2: 'When must a small business register for GST/HST?',
@@ -157,6 +162,7 @@ ${TOOL}
 <li><strong>What happens when I leave?</strong> How I get my data, and when it is deleted.</li>
 <li><strong>What is packaged and what is built?</strong> Which parts are standard, and which would be written for me?</li>
 </ol>
+${fig(4, 'AI-made picture of the owner walking along a warehouse aisle between tall racks of white sacks, talking on her phone with a folded printed list in her other hand.', 'The eight questions on one sheet of paper, read out on a call from the warehouse floor.')}
 <p>The last question matters more than it looks. Packaged software is quicker to start and fits common ways of working. Custom software fits the way you already work, and it suits firms with an unusual process, such as job costing in a workshop or lot tracking in food. Many Canadian companies end up with a mix. Our older piece on <a href="/blog/full-service-vs-diy-erp-agency-canada.html">doing it yourself or using a full-service team</a> looks at who should do the work.</p>`,
     },
     {
@@ -165,6 +171,7 @@ ${TOOL}
 <p>TechAuditPros is a software development company, web design company and digital marketing agency in Kochi, Kerala, India. We have no office in Canada, and we say so plainly. We work with Canadian businesses online, by video call, WhatsApp and email. Kochi is ten and a half hours ahead of Toronto in winter and nine and a half in summer.</p>
 <p>We build custom ERP software: stock, orders, job costing and billing in one system. For a Canadian client, the tax regions above are part of the plan from the first day. You can see how our systems look in the <a href="/demo/">live demos</a>, and read about our <a href="/ca/erp/">custom ERP work for Canadian business</a> and our <a href="/erp-software/">ERP software service</a>.</p>
 <p>If you would rather try before you decide, ask for <a href="/erp-free-trial/">a two-week trial of the software</a>, set up around your own way of working. The same team builds websites and handles search, so your <a href="/ca/website-development/">website</a> and your system can talk to each other from the first day.</p>
+${fig(5, 'AI-made picture of the owner and her bookkeeper at a small meeting table on a laptop video call split into four squares, three members of our team each at their own desk and the two of them in the fourth square.', 'A call with our team in Kochi. We work with Canadian businesses online: by video call, WhatsApp and email.')}
 {{CTA}}`,
     },
   ],
@@ -199,5 +206,5 @@ ${TOOL}
     { label: 'Office of the Privacy Commissioner of Canada: Guidelines for processing personal data across borders', url: 'https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. The picture at the top is AI-made. The tax rates are the ones listed by the Canada Revenue Agency on the day we read them, and rates can change. This is general information, not legal advice or tax advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. The pictures are AI-made, and the Regina packing company is an example, not a client. The tax rates are the ones listed by the Canada Revenue Agency on the day we read them, and rates can change. This is general information, not legal advice or tax advice for your case. Checked on 28 December 2026.',
 };
