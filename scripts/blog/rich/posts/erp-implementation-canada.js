@@ -98,7 +98,6 @@ module.exports = {
       id: 'what-to-move', toc: 'What to move', h2: 'How many years of data should you move?',
       html: `
 <p>Start from the rule, not from the storage bill. The Canada Revenue Agency's guide for GST/HST registrants says you have to keep all sales and purchase invoices and other records for six years from the end of the year to which they relate, and that it may ask you to keep them longer.</p>
-<figure class="rwx-pic"><img src="${IMG}eic-p2.webp" alt="AI-made picture of a woman in a white cowboy hat and a red plaid shirt in a ranch office, laughing as she sorts old paper records from wooden drawers and shelves beside a sunny window." width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> Six years of records have to stay within reach, whichever system they live in.</figcaption></figure>
 <p>That gives two honest choices:</p>
 <ul>
 <li><strong>Move the six years.</strong> Everything lives in one place. The price is a longer and more careful data stage, because old records are rarely clean.</li>
@@ -111,7 +110,6 @@ ${fig(2, 'AI-made picture of the office manager of the fabrication shop lifting 
       id: 'when-to-switch', toc: 'When to switch', h2: 'When is the right day to go live in Canada?',
       html: `
 <p>On a boundary. A return or a slip that is built from two systems is twice the work and twice the risk.</p>
-<figure class="rwx-pic"><img src="${IMG}eic-p3.webp" alt="AI-made picture of the same woman swinging open a big wooden ranch gate at sunrise, hat in hand, with golden grass, low mist and the Rocky Mountains behind her." width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> Go through the gate at the start of a period, not in the middle of one.</figcaption></figure>
 <p><strong>The tax boundary.</strong> The Canada Revenue Agency assigns each registrant a GST/HST reporting period by its annual taxable supplies: annual at 1.5 million dollars or less, quarterly above that and up to 6 million dollars, monthly above 6 million. Go live on the first day of one of your periods, so that each return comes from one system only.</p>
 <p><strong>The payroll boundary.</strong> If the new system will run payroll, the best day is 1 January. T4 slips cover a calendar year, and the agency's guide for employers says you must give employees their slips by the last day of February following that year. A switch in July means that one slip is built from two sets of figures.</p>
 <p><strong>The business boundary.</strong> Avoid your busiest season, and avoid the week of your stock count. A quiet first week is worth more than an early date.</p>
@@ -156,7 +154,6 @@ ${fig(4, 'AI-made picture of the office manager and a shop worker in coveralls a
 <li><strong>One owner of the data.</strong> Somebody who knows which customer records are duplicates and which stock codes are dead. The supplier can move data. Only you know which data is true.</li>
 <li><strong>Your accountant.</strong> Bring them in before the taxes are configured and again for the tests above. An hour of their time at the start is cheaper than a corrected return.</li>
 </ul>
-<figure class="rwx-pic"><img src="${IMG}eic-p4.webp" alt="AI-made picture of the same woman at a wooden table on a ranch-house porch in evening light, going through papers with an older accountant and a young ranch hand." width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> The owner of the decision, the owner of the data and the accountant: three chairs at one table.</figcaption></figure>
 <p>The supplier's part is to configure, to move, to train and to stay for the first weeks. Ask to see all four in the plan, with a name beside each.</p>`,
     },
     {
