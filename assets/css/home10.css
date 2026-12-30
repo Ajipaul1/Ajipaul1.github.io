@@ -310,7 +310,7 @@ body.x .clients{ padding:clamp(2rem,4vw,3.5rem) 0 clamp(4rem,8vw,7rem); }
 /* 1d. the bright film keeps its words clear of the menu */
 .x-hero--ad .x-film--hero video[data-pos="top"]{ object-position:50% 0; }
 @media (min-width:861px) and (min-aspect-ratio:13/10){
-  .x-hero--ad .x-film--hero[data-cur="2"]::after{ background:
+  .x-hero--ad .x-film--hero[data-cur="3"]::after{ background:
     linear-gradient(0deg,rgba(7,20,31,.97) 0,rgba(7,20,31,.86) 6.5%,rgba(7,20,31,0) 14.5%),
     linear-gradient(180deg,rgba(7,20,31,.94) 0,rgba(7,20,31,.86) 10.5%,rgba(7,20,31,0) 15.5%); }
 }
@@ -586,3 +586,21 @@ body.x main .x-hall__you a{ gap:1.05rem; border-style:dashed; border-color:rgba(
   .enq__film-l a:hover{ border-color:#E9A77A; color:#E9A77A; }
   .enq__film-l .arr{ width:1rem; height:1rem; }
 }
+
+/* 1e. realistic films: the words sit on the picture, in time with each shot */
+.x-hero--ad .x-film--hero video.is-real,.x-hero--ad .x-film--hero img{ object-position:50% 26%; }
+.x-cue{ position:absolute; z-index:0; left:var(--x-pad); right:var(--x-pad); bottom:9.9rem; color:#fff; pointer-events:none; opacity:0; transition:opacity .25s; }
+.x-cue.on{ opacity:1; }
+.x-cue::before{ content:""; position:absolute; z-index:-1; left:calc(var(--x-pad)*-1); bottom:-9.9rem; width:100vw; height:38rem; background:linear-gradient(0deg,rgba(7,20,31,.88) 0,rgba(7,20,31,.74) 24%,transparent 46%),radial-gradient(56% 80% at 0 100%,rgba(7,20,31,.7),rgba(7,20,31,.3) 55%,transparent 80%); }
+.x-cue p{ margin:0; }
+.x-cue__k{ font:500 clamp(.95rem,1.25vw,1.3rem)/1.3 'Outfit',sans-serif; letter-spacing:.01em; color:#fff; }
+.x-cue__k b{ font-weight:600; color:#FFAB7A; }
+.x-cue__t{ margin-top:.35rem!important; font:600 clamp(2.5rem,7vw,7.4rem)/.96 'Outfit',sans-serif; letter-spacing:-.04em; text-shadow:0 2px 34px rgba(7,20,31,.35); }
+.x-cue.go p{ animation:x-cue .5s var(--x-ease) both; } .x-cue.go .x-cue__t{ animation-delay:.05s; }
+@keyframes x-cue{ from{ opacity:0; transform:translateY(1.1rem); } }
+@media (max-width:860px),(max-aspect-ratio:13/10){
+  .x-cue{ top:4.4rem; bottom:auto; left:0; right:0; aspect-ratio:16/9; display:flex; flex-direction:column; justify-content:flex-end; padding:0 var(--x-pad) .9rem; z-index:3; }
+  .x-cue::before{ inset:35% 0 0; width:auto; height:auto; background:linear-gradient(0deg,rgba(7,20,31,.85),transparent); }
+  .x-cue__k{ font-size:.86rem; } .x-cue__t{ font-size:clamp(1.9rem,9vw,3.6rem); }
+}
+@media (prefers-reduced-motion:reduce){ .x-cue{ display:none; } }

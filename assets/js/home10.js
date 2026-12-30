@@ -136,3 +136,27 @@
   v.addEventListener('ended', function () { i = (i + 1) % list.length; v.src = list[i]; go(); });
   new MutationObserver(function () { if (d.open) go(); else v.pause(); }).observe(d, { attributes: true, attributeFilter: ['open'] });
 })();
+
+/* words on the realistic hero films, in time with each shot */
+(function () {
+  var box = document.querySelector('.x-cue'); if (!box) return;
+  var k = box.querySelector('.x-cue__k'), t = box.querySelector('.x-cue__t'), last = '';
+  var C = {
+    world: [[0, 'Canada', 'Roofing company', 'Get found.'], [1.96, 'United Kingdom', 'Joinery workshop', 'Sell more.'], [3.96, 'UAE', 'Marine engineering', 'Run smarter.'],
+      [6.12, 'India', 'Garment factory', 'Custom ERP.'], [8.29, 'United States', 'Trailer manufacturer', 'SEO, AEO, GEO.'], [10.46, 'Australia', 'Solar company', 'Websites.']],
+    team: [[0, 'Kochi, India', 'Every project starts with a call', 'We listen.'], [2, 'Website development', 'Planned on paper first', 'We design.'], [3.92, 'SEO, AEO and GEO', 'Google and AI answers', 'We grow.'],
+      [5.96, 'Custom ERP', 'Stock, orders and people in one place', 'We build.'], [8, 'Australia', 'One phone call away', 'We answer.'], [9.96, 'Canada', 'By call, WhatsApp and email', 'We stay close.'], [11.92, 'TechAuditPros', 'A small team in Kochi', 'One team.']]
+  };
+  var step = function () {
+    var v = document.querySelector('.x-film--hero video.is-real.top') || document.querySelector('.x-film--hero video.is-real.on');
+    var top = document.querySelector('.x-film--hero video.top'), hit = null;
+    if (v && (!top || top === v)) C[v.dataset.cues].forEach(function (c) { if (v.currentTime >= c[0] - .03) hit = c; });
+    var id = hit ? v.dataset.cues + hit[0] : '';
+    if (id !== last) {
+      last = id; box.classList.toggle('on', !!hit);
+      if (hit) { k.innerHTML = '<b>' + hit[1] + '</b> &nbsp;' + hit[2]; t.textContent = hit[3]; box.classList.remove('go'); void box.offsetWidth; box.classList.add('go'); }
+    }
+    requestAnimationFrame(step);
+  };
+  step();
+})();
