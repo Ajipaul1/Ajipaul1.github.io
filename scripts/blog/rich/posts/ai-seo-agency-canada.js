@@ -7,6 +7,9 @@
 // Sources read on 28 Dec 2026. No competitor names. No film yet: the film allowance refills in January 2027.
 const IMG = '/assets/images/blog/ai-seo-agency-canada/';
 
+// Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford real search work: a boutique hotel in Old Quebec with a front desk and staff. Reference photos of Quebec City hotel front desks looked at first.
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}aic-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+
 const ITEMS = [
   { k: 'llms', t: 'An llms.txt file', v: 'skip', w: 'Google Search does not use it. Keeping one for other services does no harm, but it is not a ranking job.' },
   { k: 'chunk', t: 'Content "chunking" for AI', v: 'skip', w: 'Google says there is no requirement to break content into tiny pieces.' },
@@ -65,15 +68,15 @@ module.exports = {
   locale: 'en_CA',
   cat: 'seo',
   catLabel: 'SEO, AEO and GEO',
-  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'AI SEO agency in Canada: a woman in a cream wool coat with a woven arrow sash and a red tuque walks down a snowy stone street in Old Quebec on a bright winter morning.' },
+  share: { image: IMG + 'share-1200x630.jpg', w: 1200, h: 630, alt: 'AI SEO agency in Canada: the manager of a boutique hotel in Old Quebec and her front desk clerk read a printed sheet together at the wooden front desk.' },
   card: { image: IMG + 'card-700.jpg', w: 700, h: 368 },
   prompts: ['Search this guide and our blog', 'Do I need an llms.txt file?', 'What is an AI SEO agency?', 'Does my site need French pages for AI answers?', 'Can anyone guarantee a place in AI answers?'],
   llms: 'What an AI SEO agency in Canada should and should not charge for, based on Google\'s guide to generative AI features on Google Search. Google lists five things a site can ignore for Google Search: llms.txt and other special files, chunking content, rewriting content just for AI, seeking inauthentic mentions, and overfocusing on structured data. The page covers what is worth paying for instead (indexable pages, valuable content, Business Profile and product details, measuring in Search Console), a quote sorter, and the Canadian part: Statistics Canada reports French as the first official language spoken for 21.4% of the population, and Google reads page language from visible content, so French answers need French pages.',
 
   hubPic: { src: IMG + 'aic-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'aic-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a long cream wool coat tied with a colourful woven arrow sash, a red tuque and knitted mittens, carrying bread from a bakery down a snowy stone street in Old Quebec on a bright winter morning.',
-    caption: 'An AI-made picture. In Quebec the customer may ask her question in French. A French page gives the answer something of yours to quote.' },
+    alt: 'AI-made picture of the manager of a boutique hotel in Old Quebec in a dark blazer, standing behind the wooden front desk with a young clerk, both reading a printed sheet, an old stone wall and a snowy street behind them.',
+    caption: 'An AI-made picture. In Quebec the guest may ask her question in French. A French page gives the answer something of yours to quote.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An AI SEO agency helps your business get named and linked in AI answers, such as Google's AI Overviews and AI Mode, and in assistants like ChatGPT. Google says the work is still SEO: its AI features draw on the same index and ranking systems. So pay for pages that can be indexed, content that truly helps, complete business details and honest measurement. Google says you can ignore special AI files, chunking and bought mentions. In Canada, add French pages if you sell to French speakers.</p>`,
@@ -104,7 +107,8 @@ module.exports = {
 </table>
 </div>
 <p class="rwx-hint">On a phone, swipe the table sideways to see every column.</p>
-<p>One honest note. This list is about Google Search. Other assistants make their own choices, and a file that Google ignores may be read elsewhere. We keep an llms.txt file on our own site for that reason. We do not sell it as a way to rank.</p>`,
+<p>One honest note. This list is about Google Search. Other assistants make their own choices, and a file that Google ignores may be read elsewhere. We keep an llms.txt file on our own site for that reason. We do not sell it as a way to rank.</p>
+${fig(2, 'AI-made picture of the hotel manager at the desk in her small office, crossing lines off a printed quote with a pen, her laptop closed beside her.', 'Five lines crossed off a quote, after one reading of the list Google published.')}`,
     },
     {
       id: 'sort-a-quote', toc: 'Sort your quote', h2: 'Which lines on your quote are worth the money?',
@@ -123,7 +127,8 @@ ${TOOL}
 <li><strong>Keep business and product details complete.</strong> Google says Business Profiles and Merchant Center feeds help products and services to be visible in AI responses and in other results. For a local firm in Canada this is often the fastest win.</li>
 <li><strong>Measure, then decide.</strong> Google points owners to Search Console to see how people find their content through AI Overviews and AI Mode, and suggests studying the pages with a high click-through rate.</li>
 </ol>
-<p>Notice what is missing: a promise. The guide says that meeting every requirement does not mean Google will crawl, index or serve a page. An agency that guarantees a place in AI answers is promising something Google itself will not.</p>`,
+<p>Notice what is missing: a promise. The guide says that meeting every requirement does not mean Google will crawl, index or serve a page. An agency that guarantees a place in AI answers is promising something Google itself will not.</p>
+${fig(3, 'AI-made picture of a traveller in a winter coat with a small suitcase, standing on a snowy street of old stone houses and speaking a question into her phone.', 'A traveller asks her phone where to stay. The answer is built from pages it can read and quote.')}`,
     },
     {
       id: 'two-languages', toc: 'English and French', h2: 'Why does LLM SEO in Canada need two languages?',
@@ -136,7 +141,8 @@ ${TOOL}
 <li><strong>Connect the versions.</strong> Use hreflang annotations so the English and French pages point to each other.</li>
 <li><strong>One language per page.</strong> Google advises a single language for content and navigation, and against side-by-side translations.</li>
 </ul>
-<p>If you sell in Quebec, French is also a legal matter, not only a search one. Our guide to choosing an <a href="/blog/seo-company-canada/">SEO company in Canada</a> covers that rule and four others.</p>`,
+<p>If you sell in Quebec, French is also a legal matter, not only a search one. Our guide to choosing an <a href="/blog/seo-company-canada/">SEO company in Canada</a> covers that rule and four others.</p>
+${fig(4, 'AI-made picture of the front desk clerk talking with a couple in winter coats who have just arrived at the hotel, a room key on the wooden desk between them.', 'The same question arrives in French and in English. Each language needs a page of its own.')}`,
     },
     {
       id: 'our-work', toc: 'How we work', h2: 'An AI SEO agency for Canada: how TechAuditPros works',
@@ -144,6 +150,7 @@ ${TOOL}
 <p>TechAuditPros is based in Kochi, Kerala, India. We have no office in Canada. We work with Canadian businesses online, by video call, WhatsApp and email.</p>
 <p>We treat SEO, AEO and GEO as one job, as our <a href="/seo-aeo-geo/">service page</a> explains, and we start where Google's guide starts: can your pages be indexed, and do they answer real questions? Your accounts stay in your name, and we are added as users, so every number we report is one you can open yourself.</p>
 <p>For the wider picture, see our <a href="/ca/seo-services/">SEO services for Canadian businesses</a>. If you want to know which AI crawlers may read a site, and how to allow or refuse each one, our <a href="/blog/ai-seo-agency-uk/">guide to the robots, by name</a> has a file builder. And you can begin with <a href="/seo-free-trial/">two weeks of real work</a> before you decide.</p>
+${fig(5, 'AI-made picture of the hotel manager standing by the lobby window in the evening, reading a message on her phone, the front desk softly lit behind her.', 'A short message from our team in Kochi, read between two check-ins. We work by video call, WhatsApp and email.')}
 {{CTA}}`,
     },
   ],
@@ -176,5 +183,5 @@ ${TOOL}
     { label: 'Gouvernement du Québec: Obligations des commerces et des entreprises en matière de langue française (in French)', url: 'https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. Google updates its guidance, so read the linked pages for the current wording. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the hotel in Old Quebec is an example, not a client. Google updates its guidance, so read the linked pages for the current wording. Checked on 28 December 2026.',
 };
