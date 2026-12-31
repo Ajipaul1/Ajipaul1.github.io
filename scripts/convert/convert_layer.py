@@ -133,6 +133,8 @@ def home(s, notes):
 
 
 def india(s, notes):
+    if 'bh-hero' in s:  # page rebuilt 31-12-2026: it carries its own proof and price
+        return s
     s = s.replace('<section class="tap-new-hero">', '<section class="tap-new-hero cv-has-shots">', 1)
     panel = shots('Live websites we designed and built.', 'See our work', '/results/')
     r = need(put(s, 'shots', panel, re.compile(r'<section class="tap-new-hero cv-has-shots">\s*')), '/in/ first screen', notes)
