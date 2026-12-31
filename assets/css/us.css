@@ -59,7 +59,7 @@
 /* first screen: small h1, big story line, one loud button */
 .am-hero h1{ max-width:none; font:600 clamp(1.05rem,1.55vw,1.4rem)/1.3 'Outfit',sans-serif; letter-spacing:-.005em; }
 .am-hero__in{ padding-bottom:clamp(2rem,6vh,4.4rem); }
-.am-say{ position:relative; list-style:none; margin:.9rem 0 0; padding:0; max-width:12em; height:2.12em; font:300 clamp(2.7rem,min(5.4vw,10vh),6.1rem)/1.03 'Outfit',sans-serif; letter-spacing:-.035em; }
+.am-say{ position:relative; list-style:none; margin:.9rem 0 0; padding:0; max-width:9.2em; height:2.12em; font:300 clamp(2.7rem,min(5.4vw,10vh),6.1rem)/1.03 'Outfit',sans-serif; letter-spacing:-.035em; }
 .am-say li{ position:absolute; left:0; bottom:0; right:0; opacity:0; translate:0 .25em; transition:none; text-wrap:balance; } .am-say li.on{ transition:opacity .3s,translate .45s cubic-bezier(.2,.9,.3,1); }
 .am-say li.on{ opacity:1; translate:0 0; } .am-say li:last-child{ font-weight:600; color:var(--am-warm); }
 .am-hero__lede{ max-width:39rem; }

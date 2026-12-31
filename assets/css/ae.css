@@ -12,7 +12,7 @@
 .ae .eyebrow{ color:var(--ae-acc); }
 
 /* 1. first screen */
-.ae-hero{ position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:flex-end; min-height:100svh; overflow:hidden; background:var(--ae-navy); color:#fff; }
+.ae-hero{ position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:flex-end; min-height:min(92svh,58rem); overflow:hidden; background:var(--ae-navy); color:#fff; }
 .ae-hero .x-film{ position:absolute; inset:0; z-index:0; }
 .ae-hero .x-film::after{ content:""; position:absolute; inset:0; z-index:2; background:
   linear-gradient(90deg,rgba(4,24,27,.84) 0,rgba(4,24,27,.56) 30%,rgba(4,24,27,0) 56%),
@@ -193,3 +193,5 @@
   .ae-end img.ae-end__bg{ height:23rem; object-position:80% 0; } .ae-end::after{ height:23.1rem; background:linear-gradient(0deg,#06262A 2%,rgba(6,38,42,0) 45%); } .ae-end__in{ padding-top:21.5rem; }
 }
 @media (prefers-reduced-motion:reduce){ .ae-line li,.ae-ind img,.ae-pl img{ transition:none; } }
+.ae-hero .x-pause{ z-index:4; top:6.2rem; bottom:auto; }
+@media (max-width:760px){ .ae-hero .x-pause{ top:5.2rem; right:.9rem; width:2.5rem; height:2.5rem; padding:0; justify-content:center; } .ae-hero .x-pause span{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } }

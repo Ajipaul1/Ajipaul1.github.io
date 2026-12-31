@@ -12,7 +12,7 @@
 .uk .eyebrow{ color:var(--uk-acc); }
 
 /* 1. first screen */
-.uk-hero{ position:relative; isolation:isolate; display:grid; align-items:end; min-height:100svh; overflow:hidden; background:var(--uk-navy); color:#fff; }
+.uk-hero{ position:relative; isolation:isolate; display:grid; align-items:end; min-height:min(92svh,58rem); overflow:hidden; background:var(--uk-navy); color:#fff; }
 .uk-hero .x-film{ position:absolute; inset:0; z-index:0; }
 .uk-hero .x-film::after{ content:""; position:absolute; inset:0; z-index:2; background:
   linear-gradient(90deg,rgba(7,20,31,.84) 0,rgba(7,20,31,.56) 30%,rgba(7,20,31,0) 56%),
@@ -24,7 +24,7 @@
 .uk-clock span+span::before{ content:""; display:inline-block; width:2.2rem; height:1px; margin:0 1.1rem .28rem 0; background:rgba(255,255,255,.5); }
 .uk-clock b{ font-weight:600; color:#FFAB7A; }
 .uk-hero h1{ margin:1rem 0 0; font:300 clamp(2.5rem,min(4.5vw,8.8vh),5.3rem)/1.01 'Outfit',sans-serif; letter-spacing:-.032em; text-wrap:balance; }
-.uk-hero h1 b{ display:block; font-weight:600; }
+.uk-hero h1 b{ display:block; max-width:10.5em; font-weight:600; text-wrap:balance; }
 .uk-hero__lede{ margin:1.3rem 0 0; max-width:37rem; font:400 clamp(1.05rem,1.35vw,1.28rem)/1.5 'Outfit',sans-serif; color:rgba(255,255,255,.9); }
 .uk-cta{ display:flex; flex-wrap:wrap; gap:.9rem; margin-top:1.7rem; }
 .uk-hero__fine{ margin:1rem 0 0; font-size:.95rem; color:rgba(255,255,255,.76); }
@@ -236,3 +236,7 @@
   .uk-end__in{ padding-top:15rem; }
 }
 @media (prefers-reduced-motion:reduce){ .jc li::after{ transition:none; } }
+/* the film ends on white screens: the place names step aside there */
+.uk-roll{ transition:opacity .2s; } .uk-roll:has(li:nth-child(n+6).on){ opacity:0; } .uk-roll li:nth-child(n+6){ display:none; }
+.uk-hero .x-pause{ z-index:4; top:6.2rem; bottom:auto; }
+@media (max-width:760px){ .uk-hero .x-pause{ top:5.2rem; right:.9rem; width:2.5rem; height:2.5rem; padding:0; justify-content:center; } .uk-hero .x-pause span{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } }
