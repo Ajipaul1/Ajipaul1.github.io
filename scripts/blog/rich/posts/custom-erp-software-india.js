@@ -8,7 +8,7 @@
 // Four pictures, no film; each shows custom software being shaped around a Jaipur block-print export house, with other people.
 const IMG = '/assets/images/blog/custom-erp-software-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cei-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cei-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -94,8 +94,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'cei-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'cei-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a vivid magenta and orange leheriya saree with a gold border, kundan earrings and a maang tikka, laughing as she walks a young software developer with a notebook along the long block-printing tables of her textile export house in Jaipur, while two printers press wooden blocks onto cotton and a pink sandstone courtyard shows through the arches.',
-    caption: 'An AI-made picture. Custom software starts on the floor, not in a meeting room. The builder should see the work before writing a line.' },
+    alt: 'A young woman in a vivid magenta and orange leheriya saree with a gold border, kundan earrings and a maang tikka, laughing as she walks a young software developer with a notebook along the long block-printing tables of her textile export house in Jaipur, while two printers press wooden blocks onto cotton and a pink sandstone courtyard shows through the arches.',
+    caption: ' Custom software starts on the floor, not in a meeting room. The builder should see the work before writing a line.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Custom ERP software is business software written around your own way of working. You pay for the build once and a smaller amount each year for upkeep, instead of a fee per user every month. It pays when your work is unusual, your team is growing and you plan to stay for years. It does not pay for standard work or a very small team. First write a one-page note, compare the two costs year by year, and ask for the build in parts you can test.</p>`,
@@ -137,7 +137,7 @@ module.exports = {
 <li><strong>You only need accounts and tax returns.</strong> Accounting packages do that well.</li>
 <li><strong>Nobody on your side can give time to test.</strong> A custom system the owner never tested is somebody else's guess.</li>
 </ul>
-${fig(2, 'AI-made picture of the same woman in the magenta and orange leheriya saree standing beside a packing table in her Jaipur export house, smiling as two women packers in cotton salwar suits scan folded block-print fabric with tablets held away from the camera, with stacked bolts of printed cloth on shelves behind them.', 'The packing table shows whether a system fits. If the packers still write in a register, the software was built for somebody else.')}
+${fig(2, 'The same woman in the magenta and orange leheriya saree standing beside a packing table in her Jaipur export house, smiling as two women packers in cotton salwar suits scan folded block-print fabric with tablets held away from the camera, with stacked bolts of printed cloth on shelves behind them.', 'The packing table shows whether a system fits. If the packers still write in a register, the software was built for somebody else.')}
 <p>If the second list is yours, rent a package and do not feel bad about it. If the first is yours, the next question is money.</p>`,
     },
     {
@@ -167,7 +167,7 @@ ${TOOL}
 <li><strong>What it must connect to.</strong> Your accounting program, the e-invoice and e-way bill systems, the bank, a barcode printer.</li>
 <li><strong>What must not change.</strong> The thing customers like about the way you work.</li>
 </ol>
-${fig(3, 'AI-made picture of the same woman in the magenta and orange leheriya saree drawing boxes and arrows with a marker on a glass wall in her office, laughing with three members of her team, a floor supervisor, a young merchandiser and an older accounts clerk, with fabric swatches pinned on a board beside them.', 'The path of one order, drawn by the people who do the work.')}
+${fig(3, 'The same woman in the magenta and orange leheriya saree drawing boxes and arrows with a marker on a glass wall in her office, laughing with three members of her team, a floor supervisor, a young merchandiser and an older accounts clerk, with fabric swatches pinned on a board beside them.', 'The path of one order, drawn by the people who do the work.')}
 <p>Leave out screens, colours and technology. Date the note and send the same page to every company you ask, so the replies can be compared line by line.</p>`,
     },
     {
@@ -209,7 +209,7 @@ ${fig(3, 'AI-made picture of the same woman in the magenta and orange leheriya s
 </tbody>
 </table>
 </div>
-${fig(4, 'AI-made picture of the same woman in the magenta and orange leheriya saree seated at a wooden desk with her accountant, an older man in spectacles and a white kurta, both smiling as he runs a finger down an open paper register while she holds a tablet turned away from the camera, with ledgers and folded printed fabric on the shelf behind.', 'The register and the screen must give the same total. Until they do, keep both.')}
+${fig(4, 'The same woman in the magenta and orange leheriya saree seated at a wooden desk with her accountant, an older man in spectacles and a white kurta, both smiling as he runs a finger down an open paper register while she holds a tablet turned away from the camera, with ledgers and folded printed fabric on the shelf behind.', 'The register and the screen must give the same total. Until they do, keep both.')}
 <p>Job work, the e-way bill and e-invoicing are in our guide to <a href="/blog/garment-manufacturing-erp-software-india/">garment manufacturing ERP software in India</a>. Where records may be kept is in the guide to <a href="/blog/cloud-based-erp-software-india/">cloud based ERP software in India</a>.</p>`,
     },
     {
@@ -262,5 +262,5 @@ ${fig(4, 'AI-made picture of the same woman in the magenta and orange leheriya s
     { label: 'GST Council: GST sectoral series, FAQ for IT and ITES', url: 'https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-faq-it-ite.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The payment rules come from the gazette copy of the Micro, Small and Medium Enterprises Development Act, 2006 published by the Development Commissioner (MSME), the size limits from the Press Information Bureau, the invoice fields from the CBIC Tax Information Portal, and the service code and rate from papers published by the GST Council. The figures in the calculator are examples, not prices. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The payment rules come from the gazette copy of the Micro, Small and Medium Enterprises Development Act, 2006 published by the Development Commissioner (MSME), the size limits from the Press Information Bureau, the invoice fields from the CBIC Tax Information Portal, and the service code and rate from papers published by the GST Council. The figures in the calculator are examples, not prices. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
 };

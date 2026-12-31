@@ -65,8 +65,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wns-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wns-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a studio owner in a royal blue blazer running along a desert trail at golden hour, seen from a low camera, carrying a bowl wrapped in coral paper, adobe walls and mountains far behind her.',
-    caption: 'An AI-made picture. The customer is ten minutes away. The right designer for her website may not be.' },
+    alt: 'A studio owner in a royal blue blazer running along a desert trail at golden hour, seen from a low camera, carrying a bowl wrapped in coral paper, adobe walls and mountains far behind her.',
+    caption: ' The customer is ten minutes away. The right designer for her website may not be.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A "website designer near me" search lists designers by closeness. Closeness buys three real things: meetings in a room, somebody who can visit your premises, and a neighbor's knowledge of your town. It does not buy skill, honesty or a registered business. Check any designer the same way: ask which name goes on the contract, look that name up at the state's own business website, open three live sites on your phone, and keep the domain in your own name. When those four hold, a remote designer serves most small businesses as well as a local one.</p>`,
@@ -133,7 +133,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wns-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/website-designer-near-me-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks for any US website designer in 15 seconds: ask where the business is registered, match the name on the invoice, keep the domain in your name, and open three live sites. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks for any US website designer in 15 seconds: ask where the business is registered, match the name on the invoice, keep the domain in your name, and open three live sites.</figcaption>
 </figure>`,
     },
     {
@@ -217,5 +217,5 @@ ${TOOL}
     { label: 'Google Search Central: Do you need an SEO?', url: 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Mesa Clay Studio is invented, and so are the designers and details on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. Demo Mesa Clay Studio is invented, and so are the designers and details on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

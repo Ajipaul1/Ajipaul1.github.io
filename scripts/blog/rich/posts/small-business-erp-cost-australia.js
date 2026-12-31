@@ -74,7 +74,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'au-sb-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of the owner of a small tyre workshop in an Australian suburb smiling at charts on a laptop at the front counter, with tyre racks and a car on a hoist behind him',
-    caption: 'An AI-made illustration: a small business owner who knows his numbers. The screens further down are a real, working ERP.' },
+    caption: 'A small business owner who knows his numbers. The screens further down are a real, working ERP.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A small business ERP costs a monthly fee for each person who logs in, plus one-off work to set it up, bring your records across and train your team. One Australian price guide published by an ERP seller in late 2026 puts cloud ERP at about 50 to 250 Australian dollars or more per full user per month, and a small business's first-year total, setup included, at about 20,000 to 140,000 Australian dollars. Basic small-business apps advertise plans from under 30 Australian dollars a month. Compare every offer on its three-year total, which you can work out with the calculator in this guide.</p>`,
@@ -182,7 +182,7 @@ ${CALC}
   <video controls playsinline preload="none" data-sound poster="${IMG}au-sb-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/small-business-erp-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 34 seconds. It opens on an AI-made scene, then shows the real demo in Australian dollars: an invoice, daily sales, expenses, stock movements and the phone view.</figcaption>
+  <figcaption>About 34 seconds. It opens on a scene, then shows the real demo in Australian dollars: an invoice, daily sales, expenses, stock movements and the phone view.</figcaption>
 </figure>
 <figure class="rwx-pic">
   <img src="${IMG}au-sb-expenses.webp" alt="Expenses list for December with date, category, note, amount and the person who entered each one, such as rent, electricity and delivery fuel" width="1600" height="1000" loading="lazy" decoding="async" />
@@ -267,7 +267,7 @@ ${CALC}
 
   video: {
     name: 'Sell more: a small business ERP in Australian dollars',
-    description: 'A 34-second film. An AI-made opening scene shows a quiet Australian street coming to life around a small tyre workshop, then a working ERP in Australian dollars: making an invoice with 10% tax and a stock check, daily sales, expenses, stock movements and the phone view. The screens come from a live demo with sample data.',
+    description: 'A 34-second film. A opening scene shows a quiet Australian street coming to life around a small tyre workshop, then a working ERP in Australian dollars: making an invoice with 10% tax and a stock check, daily sales, expenses, stock movements and the phone view. The screens come from a live demo with sample data.',
     src: '/assets/videos/blog/small-business-erp-australia.mp4',
     poster: IMG + 'au-sb-video-poster.jpg',
     duration: 'PT34S',
@@ -289,5 +289,5 @@ ${CALC}
     { label: 'Australian Taxation Office: How Payday Super works', url: 'https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one. The screens and the film show our own live ERP demo with sample data, set to Australian dollars and a 10% tax rate and captured on 10 December 2026. Price ranges come from price guides published by companies that sell ERP in Australia, read on 10 December 2026; they are a rough range, not a quote. This guide is not financial or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens and the film show our own live ERP demo with sample data, set to Australian dollars and a 10% tax rate and captured on 10 December 2026. Price ranges come from price guides published by companies that sell ERP in Australia, read on 10 December 2026; they are a rough range, not a quote. This guide is not financial or tax advice.',
 };

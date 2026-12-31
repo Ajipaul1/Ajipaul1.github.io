@@ -33,8 +33,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sab-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sab-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a balloon pilot standing beside a wicker basket at sunrise, smiling, with a hot-air balloon filling behind her and misty hills beyond.',
-    caption: 'An AI-made picture of the idea behind this guide: a good morning starts long before sunrise, with being found. Scroll down for the sample screens and a short film.' },
+    alt: 'A balloon pilot standing beside a wicker basket at sunrise, smiling, with a hot-air balloon filling behind her and misty hills beyond.',
+    caption: 'An The idea behind this guide: a good morning starts long before sunrise, with being found. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An SEO agency for a Brisbane business does not have to be in Brisbane, but it does have to understand how Brisbane searches: by side of the river, by suburb, and from the cities around it. Most of the work, such as your Google Business Profile, your pages and your reports, can be done well from anywhere. Photos, face-to-face meetings and local sponsorships are easier with someone in town. Shortlist three agencies, put the same six checks to each on a first call, and ask the one you choose for a 90-day plan in writing before you pay.</p>`,
@@ -147,7 +147,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}sab-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-agency-brisbane.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music: a balloon pilot waits in an empty field before dawn, a granddaughter looks for a birthday surprise on her phone, and by sunrise two people are floating over misty hills. It ends with three sample screens of the work behind a morning like that. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music: a balloon pilot waits in an empty field before dawn, a granddaughter looks for a birthday surprise on her phone, and by sunrise two people are floating over misty hills. It ends with three sample screens of the work behind a morning like that. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>Two things to notice. On the first screen the business chose not to make a page for the Sunshine Coast, because it does not serve it. Saying no to a place is part of good local work. On the third screen the agency that scored six of six was the remote one, and the city office scored two. It could just as easily have gone the other way. The checks decide, not the address.</p>`,
     },
@@ -213,7 +213,7 @@ module.exports = {
 
   video: {
     name: 'Rise and be found: a short story for Brisbane business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a balloon pilot waits in an empty field before dawn, a granddaughter searches on her phone for a birthday surprise, and by sunrise she and her grandmother are floating over misty hills. On-screen words: "Some mornings, nobody books. Then someone looks you up. And the day takes off. Rise, and be found." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a balloon pilot waits in an empty field before dawn, a granddaughter searches on her phone for a birthday surprise, and by sunrise she and her grandmother are floating over misty hills. On-screen words: "Some mornings, nobody books. Then someone looks you up. And the day takes off. Rise, and be found." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/seo-agency-brisbane.mp4',
     poster: IMG + 'sab-video-poster.jpg',
     duration: 'PT42S',
@@ -236,5 +236,5 @@ module.exports = {
     { label: 'Search Console Help: Generative AI performance report (Search)', url: 'https://support.google.com/webmasters/answer/16984139?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo First Light Balloon Flights and the three agencies on its screens are made up, and the screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo First Light Balloon Flights and the three agencies on its screens are made up, and the screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
 };

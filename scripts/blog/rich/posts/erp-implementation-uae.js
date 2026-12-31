@@ -78,8 +78,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eiu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eiu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of an older master carpenter laughing as he uses a tablet, with his daughter beside him and an old leather order book on the bench.',
-    caption: 'An AI-made picture of the moment every project is really for: the person who feared the change is the one laughing. A plan, sample screens and a short film follow.' },
+    alt: 'An older master carpenter laughing as he uses a tablet, with his daughter beside him and an old leather order book on the bench.',
+    caption: 'An The moment every project is really for: the person who feared the change is the one laughing. A plan, sample screens and a short film follow.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP implementation is the work of moving a business onto a new system: agreeing how work should flow, setting the system up, cleaning the data, testing, teaching people and switching over. For a UAE business with 11 to 50 users, a sensible plan is about 14 weeks. Make the 1st of a month your first day, keep testing and teaching out of Ramadan and both Eids, and do not switch until ten real orders have passed through the system with the right totals.</p>`,
@@ -135,7 +135,7 @@ ${PLAN}
   <video controls playsinline preload="none" data-sound poster="${IMG}eiu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-implementation-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. Hassan has kept his orders in a leather book all his life. His daughter Huda asks him to take one small step. Sample screens close the film. Sound on, if you can.</figcaption>
+  <figcaption>A 42-second film in pictures and music. Hassan has kept his orders in a leather book all his life. His daughter Huda asks him to take one small step. Sample screens close the film. Sound on, if you can.</figcaption>
 </figure>
 <p>Notice the cleaning row. It starts in the second week and runs beside the set-up, a little every day. Left to the end, it would push the first day by a month.</p>`,
     },
@@ -259,7 +259,7 @@ ${PLAN}
 
   video: {
     name: 'One small step: a short story about a family business and a big change',
-    description: 'In 42 seconds, told in AI-made pictures and music: Huda wants to change how her family\'s furniture studio in Sharjah works, and her father Hassan is afraid to let go of his old order book. Maya and Leo order their first dining table, father and daughter begin with one small step, and the table is full of friends on time. On-screen words: "Big changes can feel frightening. Then someone believes in you. One small step. Then another. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Huda wants to change how her family\'s furniture studio in Sharjah works, and her father Hassan is afraid to let go of his old order book. Maya and Leo order their first dining table, father and daughter begin with one small step, and the table is full of friends on time. On-screen words: "Big changes can feel frightening. Then someone believes in you. One small step. Then another. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/erp-implementation-uae.mp4',
     poster: IMG + 'eiu-video-poster.jpg',
     duration: 'PT42S',
@@ -283,5 +283,5 @@ ${PLAN}
     { label: 'UAE Ministry of Finance: Ministerial Decision No. 66 of 2026 on the e-invoicing dates', url: 'https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Khor Walnut Studio, its records, hours and days are invented to show how a plan works; your own will differ. Holiday dates for 2027 are expected dates and depend on the sighting of the moon. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Khor Walnut Studio, its records, hours and days are invented to show how a plan works; your own will differ. Holiday dates for 2027 are expected dates and depend on the sighting of the moon. Checked on 15 December 2026.',
 };

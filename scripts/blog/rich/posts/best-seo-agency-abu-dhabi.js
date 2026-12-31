@@ -75,8 +75,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'bsa-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'bsa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a deep teal dress and a sand gold scarf running along the pale stone promenade of the Abu Dhabi Corniche at golden hour, palm trees and a glass skyline far behind across turquoise water.',
-    caption: 'An AI-made picture. A good agency gives you time back for your own business. Ask for the proofs before you hand anything over.' },
+    alt: 'A woman in a deep teal dress and a sand gold scarf running along the pale stone promenade of the Abu Dhabi Corniche at golden hour, palm trees and a glass skyline far behind across turquoise water.',
+    caption: ' A good agency gives you time back for your own business. Ask for the proofs before you hand anything over.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>There is no official best SEO agency in Abu Dhabi. The best one for your business is the agency that can show six proofs: earlier work you can check, a dated list of changes, accounts that stay in your name, live pages in Arabic and English, a plan for Abu Dhabi city, Al Ain and Al Dhafra, and a company you can look up. Count the proofs before you compare prices. Google says that nobody can guarantee first place, so treat a guarantee as a warning sign, not as a proof.</p>`,
@@ -162,7 +162,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}bsa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/best-seo-agency-abu-dhabi.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four of the six proofs in 15 seconds: earlier work you can check, accounts that stay yours, Arabic and English, and a plan for the whole emirate. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four of the six proofs in 15 seconds: earlier work you can check, accounts that stay yours, Arabic and English, and a plan for the whole emirate.</figcaption>
 </figure>`,
     },
     {
@@ -229,5 +229,5 @@ ${TOOL}
     { label: 'UAE Government portal: Abu Dhabi, the emirate and its three regions', url: 'https://u.ae/en/about-the-uae/the-seven-emirates/abu-dhabi' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Liwa Date House is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Liwa Date House is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
 };

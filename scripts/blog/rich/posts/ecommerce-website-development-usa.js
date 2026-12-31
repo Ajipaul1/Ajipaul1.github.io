@@ -84,8 +84,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ecs-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ecs-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a store owner in a berry red blazer running along a lakeside boardwalk at golden hour with a cream parcel tied in red ribbon, seen from a low camera, red maples and low mountains behind her.',
-    caption: 'An AI-made picture. Running the parcel to the carrier is the last step. The promise about when it ships was made on the product page.' },
+    alt: 'A store owner in a berry red blazer running along a lakeside boardwalk at golden hour with a cream parcel tied in red ribbon, seen from a low camera, red maples and low mountains behind her.',
+    caption: ' Running the parcel to the carrier is the last step. The promise about when it ships was made on the product page.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Ecommerce website development is the work of building an online store: product pages, cart, checkout, payments, tax, shipping and the emails after an order. In the United States, four things must be right before launch. Ship within the time you state, or within 30 days, and offer a refund when you cannot. Collect sales tax where a state requires it. Let the payment provider hold card numbers. Make the store usable by people with disabilities. Test all four with one real order.</p>`,
@@ -179,7 +179,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}ecs-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-website-development-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four launch rules for US online stores in 15 seconds: promise a shipping time you can keep, offer a choice when an order is late, watch each state's sales tax threshold, and make the store usable by everyone. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four launch rules for US online stores in 15 seconds: promise a shipping time you can keep, offer a choice when an order is late, watch each state's sales tax threshold, and make the store usable by everyone.</figcaption>
 </figure>`,
     },
     {
@@ -246,5 +246,5 @@ ${TOOL}
     { label: 'web.dev: Web Vitals', url: 'https://web.dev/articles/vitals' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development and web design company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Birchwick Candles is invented, and so are the numbers on its screens. This is general information, not legal or tax advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development and web design company ourselves, with the help of AI tools. Demo Birchwick Candles is invented, and so are the numbers on its screens. This is general information, not legal or tax advice for your case. Checked on 23 December 2026.',
 };

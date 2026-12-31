@@ -11,7 +11,7 @@
 // Four pictures, no film; each shows one shared record at work in a Halifax seafood wholesale business, with other people.
 const IMG = '/assets/images/blog/erp-system-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}eyc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}eyc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -83,8 +83,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eyc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eyc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman with wavy chestnut hair, in a navy turtleneck dress under an open mustard-yellow wool coat, laughing on a wooden wharf in Halifax harbour as she holds a tablet turned away from the camera and a fisherman in orange oilskins sets down a crate of live lobsters, with fishing boats and colourful harbour buildings behind them.',
-    caption: 'An AI-made picture. The catch is entered once on the wharf. Every later step uses that same record.' },
+    alt: 'A young woman with wavy chestnut hair, in a navy turtleneck dress under an open mustard-yellow wool coat, laughing on a wooden wharf in Halifax harbour as she holds a tablet turned away from the camera and a fisherman in orange oilskins sets down a crate of live lobsters, with fishing boats and colourful harbour buildings behind them.',
+    caption: ' The catch is entered once on the wharf. Every later step uses that same record.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An ERP system is one shared set of records for the whole business: sales, stock, purchasing, production, payroll and accounts, with each fact typed once. ERP stands for enterprise resource planning. The system can run in the cloud, on a server in your own building, or both. In Canada it must also produce your GST/HST return for the right reporting period, your payroll remittances and your T4 slips, in a form you can file electronically. Most businesses start with two or three parts, not all of them.</p>`,
@@ -124,7 +124,7 @@ module.exports = {
 </div>
 <p class="rwx-hint">Swipe sideways on a phone to read the whole table.</p>
 <p>Count the people: sales, the tank room, the packers, the driver, the bookkeeper and the owner. Six people touched one order, and it was typed once. Without a system, the same order lives in a notebook, a spreadsheet, a courier form and the accounting software, and Friday's question is which of the four is right.</p>
-${fig(2, 'AI-made picture of the same woman in her navy dress and mustard-yellow coat in the packing room of her seafood business, smiling and pointing as two workers in white aprons pack live lobsters into insulated boxes and one of them scans a plain sticker on a box with a handheld scanner.', 'An AI-made picture. The packing room works from the order sales entered. Only the true weight is added.')}`,
+${fig(2, 'The same woman in her navy dress and mustard-yellow coat in the packing room of her seafood business, smiling and pointing as two workers in white aprons pack live lobsters into insulated boxes and one of them scans a plain sticker on a box with a handheld scanner.', ' The packing room works from the order sales entered. Only the true weight is added.')}`,
     },
     {
       id: 'parts', toc: 'The parts, and a picker', h2: 'What are the parts of an ERP system?',
@@ -149,7 +149,7 @@ ${fig(2, 'AI-made picture of the same woman in her navy dress and mustard-yellow
 <p>Tick what your business does. The list below changes as you tick, and it names the part to start with. Nothing you tick leaves this page.</p>
 ${TOOL}
 <p>The order matters more than the number. A system built one part at a time is in use from the first month. A system bought whole is often still being set up a year later.</p>
-${fig(3, 'AI-made picture of the same woman in her navy dress and mustard-yellow coat in the office above the wharf, arranging plain coloured cards in groups on a wall board while her bookkeeper, an older woman in glasses, and a young salesman watch and smile, with the harbour through the window.', 'An AI-made picture. Each coloured group is one part of the system. The business decides which come first.')}`,
+${fig(3, 'The same woman in her navy dress and mustard-yellow coat in the office above the wharf, arranging plain coloured cards in groups on a wall board while her bookkeeper, an older woman in glasses, and a young salesman watch and smile, with the harbour through the window.', ' Each coloured group is one part of the system. The business decides which come first.')}`,
     },
     {
       id: 'where', toc: 'Cloud or on-premises', h2: 'Cloud, on-premises or hybrid: where does an ERP system run?',
@@ -168,7 +168,7 @@ ${fig(3, 'AI-made picture of the same woman in her navy dress and mustard-yellow
 <p class="rwx-hint">Swipe sideways on a phone to read the whole table.</p>
 <p><strong>On-premises ERP software</strong> simply means the system lives on your own server. You pay for the machine, the back-ups, the updates and the person who knows how to restore it at seven on a Monday morning. In return, a broken internet line does not stop the warehouse.</p>
 <p>Your duties as the owner of the records are the same in all three. Our guide to <a href="/blog/cloud-erp-software-canada/">cloud ERP software in Canada</a> covers the rules for records held by a supplier, with a calculator for the cost in year five.</p>
-${fig(4, 'AI-made picture of the same woman in her navy dress and mustard-yellow coat standing beside a small server cabinet in a back room of her seafood business with an IT technician in a fleece vest, who holds a laptop turned away from the camera, both smiling, with the harbour visible through a window.', 'An AI-made picture. A server on site keeps the cold store working when the internet line fails. Somebody must look after it.')}`,
+${fig(4, 'The same woman in her navy dress and mustard-yellow coat standing beside a small server cabinet in a back room of her seafood business with an IT technician in a fleece vest, who holds a laptop turned away from the camera, both smiling, with the harbour visible through a window.', ' A server on site keeps the cold store working when the internet line fails. Somebody must look after it.')}`,
     },
     {
       id: 'filing', toc: 'What the CRA expects', h2: 'What must an ERP system produce for the Canada Revenue Agency, and how often?',
@@ -263,5 +263,5 @@ ${fig(4, 'AI-made picture of the same woman in her navy dress and mustard-yellow
     { label: 'Canada Revenue Agency: When to remit (pay) payroll deductions (remitter types by average monthly withholding amount)', url: 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The pictures are AI-made, and the Halifax seafood wholesaler is an example, not a client. The filing rules come from the Canada Revenue Agency\'s own pages, read on 29 December 2026: the guide for GST/HST registrants, the page on when to file information returns, the page on filing information returns electronically, and the page on when to remit payroll deductions. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The Halifax seafood wholesaler is an example, not a client. The filing rules come from the Canada Revenue Agency\'s own pages, read on 29 December 2026: the guide for GST/HST registrants, the page on when to file information returns, the page on filing information returns electronically, and the page on when to remit payroll deductions. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
 };

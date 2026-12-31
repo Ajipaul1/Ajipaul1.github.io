@@ -7,7 +7,7 @@
 // Sources read on 28 Dec 2026. No competitor names, no prices. Four pictures, no film (owner's rule of 28 Dec 2026).
 const IMG = '/assets/images/blog/erp-software-for-manufacturing-usa/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}emu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}emu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 // Sample data for the tracing example. Invented for illustration and labelled as such on the page.
 const TOOL = `
@@ -66,8 +66,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'emu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'emu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a floral off-shoulder summer dress and a wide-brimmed Kentucky Derby hat walking between rows of oak barrels in a sunlit wooden barrel house, one hand on a barrel, with green hills and white fences through the open door.',
-    caption: 'An AI-made picture. Every barrel in the house has a date, a batch and a place. A manufacturing system exists to remember them.' },
+    alt: 'A young woman in a floral off-shoulder summer dress and a wide-brimmed Kentucky Derby hat walking between rows of oak barrels in a sunlit wooden barrel house, one hand on a barrel, with green hills and white fences through the open door.',
+    caption: ' Every barrel in the house has a date, a batch and a place. A manufacturing system exists to remember them.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software for manufacturing keeps six records in one system: what each product is made of, the steps to make it, the work orders, the stock by lot, the purchasing and the cost of each job. In the United States, check two more things before you choose. If you handle foods on the FDA's Food Traceability List, the system must trace a lot one step back and one step forward and produce the records fast. And if you have more than 10 employees, OSHA asks you to keep injury records for five years.</p>`,
@@ -90,7 +90,7 @@ module.exports = {
     {
       id: 'lot-trace', toc: 'Trace a lot', h2: 'Can your system trace one lot in a minute?',
       html: `
-${fig(2, 'AI-made picture of the same woman in the barrel house drawing a sample of amber spirit from an oak barrel with a long glass tube and holding it up to the sunlight to check it, smiling.', 'One barrel, one sample, one record. Tracing starts with knowing which lot is in front of you.')}
+${fig(2, 'The same woman in the barrel house drawing a sample of amber spirit from an oak barrel with a long glass tube and holding it up to the sunlight to check it, smiling.', 'One barrel, one sample, one record. Tracing starts with knowing which lot is in front of you.')}
 <p>Tracing has two directions. <strong>One step back:</strong> which raw lots went into this finished lot? <strong>One step forward:</strong> which customers received it? A system that holds stock by lot answers both at once. Try it with this small example of a bakery that made three lots in one week.</p>
 ${TOOL}
 <p>Press the recall button and look at what the answer saves. Without lot records, the bakery would have to call every customer and take back every product. With them, it calls three stores and leaves one lot on the shelf.</p>`,
@@ -127,7 +127,7 @@ ${TOOL}
     {
       id: 'start', toc: 'Which part first', h2: 'Which part should a manufacturer set up first?',
       html: `
-${fig(3, 'AI-made picture of the same woman in the still room of her distillery turning a brass valve wheel beside tall copper pot stills, warm light on the copper, smiling over her shoulder.', 'The steps, the machines and the hours behind every batch belong in the routing.')}
+${fig(3, 'The same woman in the still room of her distillery turning a brass valve wheel beside tall copper pot stills, warm light on the copper, smiling over her shoulder.', 'The steps, the machines and the hours behind every batch belong in the routing.')}
 <p>It depends on how you make things.</p>
 <div class="rwx-tablewrap">
 <table class="rwx-table">
@@ -139,7 +139,7 @@ ${fig(3, 'AI-made picture of the same woman in the still room of her distillery 
 </tbody>
 </table>
 </div>
-${fig(4, 'AI-made picture of the same woman at the loading door of the distillery scanning the barcode sticker on a wooden shipping crate with a handheld scanner, a tablet in her other arm, stacked crates on pallets around her and green hills outside.', 'One scan at the door, and the system knows which customer received which lot.')}
+${fig(4, 'The same woman at the loading door of the distillery scanning the barcode sticker on a wooden shipping crate with a handheld scanner, a tablet in her other arm, stacked crates on pallets around her and green hills outside.', 'One scan at the door, and the system knows which customer received which lot.')}
 <p>Set up one part, run it beside the old way for a month, and add the next when the totals agree. If your business is small, our guide to <a href="/blog/erp-software-for-small-business-usa/">ERP software for small business in the USA</a> helps you decide whether you need a system yet.</p>`,
     },
     {
@@ -179,5 +179,5 @@ ${fig(4, 'AI-made picture of the same woman at the loading door of the distiller
     { label: 'OSHA: 29 CFR 1904.33, Retention and updating', url: 'https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.33' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the lots in the tracing example are sample data. The food traceability points come from the U.S. Food and Drug Administration and the injury record points from OSHA\'s regulations. This is general information, not legal advice. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The lots in the tracing example are sample data. The food traceability points come from the U.S. Food and Drug Administration and the injury record points from OSHA\'s regulations. This is general information, not legal advice. Checked on 28 December 2026.',
 };

@@ -106,8 +106,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sua-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sua-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in an emerald green trouser suit and a warm white shirt running towards the camera on the pale stone promenade of the Sharjah lagoon at golden hour, with palm trees and white towers far behind across calm water.',
-    caption: 'An AI-made picture. A good run has a route. So do six months of search work: one piece at a time, in an order that makes sense.' },
+    alt: 'A woman in an emerald green trouser suit and a warm white shirt running towards the camera on the pale stone promenade of the Sharjah lagoon at golden hour, with palm trees and white towers far behind across calm water.',
+    caption: ' A good run has a route. So do six months of search work: one piece at a time, in an order that makes sense.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>SEO services in the UAE are six kinds of work: technical fixes, pages, the local business profile, Arabic and English versions, links, and AI answers. Buy them in that order, unless customers find you mainly on the map. Then the profile comes first. Each piece should leave you something to hold: a dated list of fixes, pages you approved, a verified profile in your own account. Nobody can pay Google for a better place, and nobody can promise first position.</p>`,
@@ -198,7 +198,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}sua-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-services-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four rules for buying SEO services in the UAE in 15 seconds: fix what Google cannot read, own your Business Profile, give Arabic and English their own addresses, and never buy links. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four rules for buying SEO services in the UAE in 15 seconds: fix what Google cannot read, own your Business Profile, give Arabic and English their own addresses, and never buy links.</figcaption>
 </figure>`,
     },
     {
@@ -266,5 +266,5 @@ ${TOOL}
     { label: 'UAE Government portal: Fact sheet (official language, internet domain)', url: 'https://u.ae/en/about-the-uae/fact-sheet' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Olive Grove Kitchen is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Olive Grove Kitchen is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
 };

@@ -70,8 +70,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wvs-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wvs-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a business owner in a navy blazer running across a brick square at golden hour with a bright orange folder, seen from a low camera, brick shopfronts and blue mountains far behind her.',
-    caption: 'An AI-made picture. The run to sign is the happy part. The reading comes first.' },
+    alt: 'A business owner in a navy blazer running across a brick square at golden hour with a bright orange folder, seen from a low camera, brick shopfronts and blue mountains far behind her.',
+    caption: ' The run to sign is the happy part. The reading comes first.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Before you sign with a web development company in the United States, settle four things in writing. First, ownership: under US copyright law the author owns the code at the start, and a transfer is valid only in writing, signed by the owner. Second, accessibility: the Department of Justice says the Americans with Disabilities Act covers what businesses open to the public offer on the web. Third, a privacy notice that matches what your forms collect. Fourth, a dated hand-over list of accounts, files and redirects.</p>`,
@@ -173,7 +173,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wvs-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-development-company-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before a US business signs with a web development company, in 15 seconds: get the code in writing, name an accessibility standard, match the privacy notice to the forms, and ask for a hand-over list. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before a US business signs with a web development company, in 15 seconds: get the code in writing, name an accessibility standard, match the privacy notice to the forms, and ask for a hand-over list.</figcaption>
 </figure>`,
     },
     {
@@ -241,5 +241,5 @@ ${TOOL}
     { label: 'Google Search Central: Site moves with URL changes', url: 'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development company and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Laurel Ridge Pottery is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development company and software company ourselves, with the help of AI tools. Demo Laurel Ridge Pottery is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

@@ -11,7 +11,7 @@
 // Five pictures, no film: a spice shop and cafe in Fort Kochi; contact with our small team is shown three ways: a video-call grid, a phone call, a message.
 const IMG = '/assets/images/blog/seo-company-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}sci-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}sci-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const Q = ['Explains the work in plain words', 'Promises no ranking position', 'Your accounts stay in your name', 'Written plan with a price before work starts', 'Names the people who will do the work', 'No bought links, no mass-made pages', 'Shows past work, and says what it cannot name', 'Reports from your own Search Console', 'You can leave with everything'];
 
@@ -84,8 +84,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sci-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sci-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a cream and gold Kerala saree with jasmine in her hair, sitting at a wooden table in her spice shop in Fort Kochi with three coloured folders in front of her, talking with her older shop manager.',
-    caption: 'An AI-made picture. Three proposals on the table. The nine questions below decide which one stays.' },
+    alt: 'A young woman in a cream and gold Kerala saree with jasmine in her hair, sitting at a wooden table in her spice shop in Fort Kochi with three coloured folders in front of her, talking with her older shop manager.',
+    caption: ' Three proposals on the table. The nine questions below decide which one stays.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span> An SEO company and an SEO agency are the same kind of firm. To choose one in India, put nine questions to each: can they explain the work in plain words, do they refuse to promise a position, do your accounts stay in your name, do you get a written plan with a price first, who does the work, do they avoid bought links, can they show past work, do the reports come from your own Search Console, and can you leave with everything. Score each firm out of nine. Google's own advice is plain: "No one can guarantee a #1 ranking on Google."</p>`,
@@ -117,7 +117,7 @@ ${US('we use the plain names. On the first call we tell you which of the three j
 <tr><th scope="row">9. What happens if we stop?</th><td class="us">You keep every account, page and file</td><td>"The content and links belong to us"</td></tr>
 </tbody></table></div>
 <p class="rwx-hint">Swipe sideways on a phone to see all three columns.</p>
-${fig(2, 'AI-made picture of the shop owner at her table with a notebook, asking questions on a video call: the laptop shows a call grid of four tiles, three members of a small marketing team each at their own desk and her own face in the fourth.', 'The first call: her questions, written down, and a small team that answers each one.')}
+${fig(2, 'The shop owner at her table with a notebook, asking questions on a video call: the laptop shows a call grid of four tiles, three members of a small marketing team each at their own desk and her own face in the fourth.', 'The first call: her questions, written down, and a small team that answers each one.')}
 ${US('ask us all nine. Our own answers are at the end of this guide, including the ones where the honest answer is "we are small".')}` },
 
     { id: 'scorecard', toc: 'The scorecard', h2: 'Score three firms side by side', html: `
@@ -149,7 +149,7 @@ ${US('read Google\'s page before our first call, and hold us to every line of it
 <li><strong>Reviews for sale.</strong> Google's policy for Maps does not allow payment, discounts or goods in return for reviews. Our guide to <a href="/blog/local-seo-services-india/">local SEO services in India</a> sets out those rules, and India's own review standard.</li>
 </ol>
 <p>The damage from these shortcuts arrives late, often after the firm has been paid and gone. That is why question 6 is asked before you sign, not after.</p>
-${fig(3, 'AI-made picture of the shop owner and her manager reading a single printed page together at the counter of the spice shop, a pen in her hand, jars of spices glowing behind them.', 'A written plan with a price is one page you can read, question and keep.')}
+${fig(3, 'The shop owner and her manager reading a single printed page together at the counter of the spice shop, a pen in her hand, jars of spices glowing behind them.', 'A written plan with a price is one page you can read, question and keep.')}
 ${US('no bought links, no pages made by the hundred, no reviews for sale. If a job cannot be explained to you in plain words, we do not do it.')}` },
 
     { id: 'india', toc: 'Choosing in India', h2: 'Four things that matter when you choose in India', html: `
@@ -160,7 +160,7 @@ ${US('no bought links, no pages made by the hundred, no reviews for sale. If a j
 <li><strong>The cost follows the work.</strong> The number of pages, locations, languages and competitors decides the hours. Our guide to <a href="/blog/seo-cost-in-india-what-drives-the-price.html">what drives the cost of SEO in India</a> explains each part, without a price list.</li>
 </ol>
 ${US('the written plan names the jobs month by month, so you can see what will be done on your site in March before you pay for March.')}
-${fig(4, 'AI-made picture of the spice shop busy with customers, the owner in her cream and gold saree smiling on a phone call, the phone at her ear, as she hands a parcel of spices to a family while her staff weigh pepper behind the counter.', 'Most of the work together happens like this: a short phone call between customers.')}` },
+${fig(4, 'The spice shop busy with customers, the owner in her cream and gold saree smiling on a phone call, the phone at her ear, as she hands a parcel of spices to a family while her staff weigh pepper behind the counter.', 'Most of the work together happens like this: a short phone call between customers.')}` },
 
     { id: 'our-answers', toc: 'Our nine answers', h2: 'Our own answers to the nine questions', html: `
 <p>TechAuditPros is a software development company, web design company and digital marketing agency in Kochi, Kerala, India. It would be odd to give you nine questions and not answer them ourselves, so here they are.</p>
@@ -179,7 +179,7 @@ ${fig(4, 'AI-made picture of the spice shop busy with customers, the owner in he
 </tbody></table></div>
 <p class="rwx-hint">Swipe sideways on a phone to see both columns.</p>
 <p>We work with businesses across India online, by video call, WhatsApp and email. We have no office outside Kochi, and we do not pretend to be bigger than we are. What a small team can give you is the same people, month after month, who know your business by name. The aim is a long partnership in which your business grows and we grow with it.</p>
-${fig(5, 'AI-made picture of the shop owner in the busy spice shop reading a message on her phone with a delighted smile, while her manager and staff serve a line of customers behind her.', 'The aim: a busier shop a year on, and the same small team one message away.')}
+${fig(5, 'The shop owner in the busy spice shop reading a message on her phone with a delighted smile, while her manager and staff serve a line of customers behind her.', 'The aim: a busier shop a year on, and the same small team one message away.')}
 {{CTA}}` },
   ],
 
@@ -210,5 +210,5 @@ ${fig(5, 'AI-made picture of the shop owner in the busy spice shop reading a mes
     { label: 'Google Business Profile Help: Tips to improve your local ranking on Google (no way to request or pay for a better local ranking)', url: 'https://support.google.com/business/answer/7091?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The pictures are AI-made, and the Fort Kochi spice shop is an example, not a client. The lines in quotation marks come from Google\'s own pages, read on 29 December 2026: the advice on hiring an SEO and the spam policies for web search. Policies change, so open the sources below before you rely on a line. The answers in the table of good and warning answers are examples we wrote, not quotations from any firm.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The Fort Kochi spice shop is an example, not a client. The lines in quotation marks come from Google\'s own pages, read on 29 December 2026: the advice on hiring an SEO and the spam policies for web search. Policies change, so open the sources below before you rely on a line. The answers in the table of good and warning answers are examples we wrote, not quotations from any firm.',
 };

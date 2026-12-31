@@ -68,8 +68,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wdp-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdp-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a Pune factory owner in an indigo jacket walking through her bright, busy machine hall with a tablet in her hand.',
-    caption: 'An AI-made picture of a factory that buyers can finally find. The checks, a cost calculator and a short film follow.' },
+    alt: 'A Pune factory owner in an indigo jacket walking through her bright, busy machine hall with a tablet in her hand.',
+    caption: 'An A factory that buyers can finally find. The checks, a cost calculator and a short film follow.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>To choose a web design company in Pune, open three of its live websites on your phone, ask who will own the domain, the code and the logins, and compare quotes over three years, not on the first invoice. The right company asks about your buyers before it talks about colours. It should also know what Indian rules your home page must follow.</p>`,
@@ -140,7 +140,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wdp-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-company-pune.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. Meera's machines stand still because nobody knows she is there. Then Maya searches for one small part, for a girl who wants to run. Sample screens close the film. Sound on, if you can.</figcaption>
+  <figcaption>A 42-second film in pictures and music. Meera's machines stand still because nobody knows she is there. Then Maya searches for one small part, for a girl who wants to run. Sample screens close the film. Sound on, if you can.</figcaption>
 </figure>`,
     },
     {
@@ -210,7 +210,7 @@ ${COST}
 
   video: {
     name: 'One small part: a short story about being found',
-    description: 'In 42 seconds, told in AI-made pictures and music: Meera runs a precision-parts factory at the foot of the hills near Pune. The work is superb and the machines stand still, because nobody can find her. Maya and Leo need one small metal joint for Tara, a girl of nine who runs on a carbon-fibre blade. One search on a phone brings them to Meera\'s door. Her old foreman makes the part, and Tara runs. On-screen words: "Great work. Nobody could find it. Then one search found her. One small part. One big day. Get found." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Meera runs a precision-parts factory at the foot of the hills near Pune. The work is superb and the machines stand still, because nobody can find her. Maya and Leo need one small metal joint for Tara, a girl of nine who runs on a carbon-fibre blade. One search on a phone brings them to Meera\'s door. Her old foreman makes the part, and Tara runs. On-screen words: "Great work. Nobody could find it. Then one search found her. One small part. One big day. Get found." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/web-design-company-pune.mp4',
     poster: IMG + 'wdp-video-poster.jpg',
     duration: 'PT42S',
@@ -233,5 +233,5 @@ ${COST}
     { label: 'MahaRERA order on QR codes in project advertisements (copy on TaxGuru)', url: 'https://taxguru.in/corporate-law/matter-non-display-quick-response-qr-code-promotions-advertisement-real-estate-projects-registered-maharera.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Sahyadri Precision and the figures in the calculator are invented. This is general information, not legal or tax advice. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Sahyadri Precision and the figures in the calculator are invented. This is general information, not legal or tax advice. Checked on 15 December 2026.',
 };

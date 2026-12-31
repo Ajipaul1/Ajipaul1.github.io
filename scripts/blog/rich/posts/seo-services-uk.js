@@ -74,8 +74,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ssu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ssu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a terracotta apron running along a Cornish beach at golden hour with a tray of turquoise tiles, a colleague jogging behind her.',
-    caption: 'An AI-made picture. Laying the tiles is the part she knows. Choosing from an SEO menu is the part this guide is for.' },
+    alt: 'A woman in a terracotta apron running along a Cornish beach at golden hour with a tray of turquoise tiles, a colleague jogging behind her.',
+    caption: ' Laying the tiles is the part she knows. Choosing from an SEO menu is the part this guide is for.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>SEO services are the separate jobs that help a business to be found on Google and inside AI answers: technical repair, content, local search, shop pages, links and digital PR, AI answers, reporting, and care during a site move. You rarely need all eight at once. Begin with the one that fixes your biggest problem, which is usually repair, and ask for something you can check every month. Google says nobody can guarantee first place, and UK advertising rules expect an agency to hold evidence for its claims.</p>`,
@@ -156,7 +156,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}ssu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-services-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you buy SEO services, in 15 seconds: see whether Google has your pages, never pay for ranking links, ask to see the evidence, and treat AI answers as part of SEO. AI made the scenes, and we wrote the words.</figcaption>
+  <figcaption>Four checks before you buy SEO services, in 15 seconds: see whether Google has your pages, never pay for ranking links, ask to see the evidence, and treat AI answers as part of SEO.</figcaption>
 </figure>`,
     },
     {
@@ -236,5 +236,5 @@ ${TOOL}
     { label: 'ASA and CAP: CAP Code, Scope of the Code', url: 'https://www.asa.org.uk/type/non_broadcast/code_folder/scope-of-the-code.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Quayside Tiling is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Quayside Tiling is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

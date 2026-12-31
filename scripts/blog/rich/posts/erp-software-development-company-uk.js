@@ -106,8 +106,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'edu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'edu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a forest-green jacket running along a dry-stone wall in the Cotswold hills at golden hour, beside neat stacks of honey-coloured cut stone on wooden pallets, while a stonemason behind her looks up and smiles.',
-    caption: 'An AI-made picture. Running the yard is the enjoyable part. The software behind it should fit the yard, and belong to it.' },
+    alt: 'A young woman in a forest-green jacket running along a dry-stone wall in the Cotswold hills at golden hour, beside neat stacks of honey-coloured cut stone on wooden pallets, while a stonemason behind her looks up and smiles.',
+    caption: ' Running the yard is the enjoyable part. The software behind it should fit the yard, and belong to it.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An ERP software development company writes ERP software to order, around one firm's own way of working. Choose one when packaged software cannot handle your core process. Before you sign, settle five things in writing. The copyright in the code passes to you, because UK guidance says the maker owns commissioned work unless you agree otherwise in writing. A data protection contract covers any personal information. The source code, database and accounts are handed over in your name. Payments follow stages you have seen working. And if the developer is abroad, you know who accounts for the VAT.</p>`,
@@ -218,7 +218,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}edu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-software-development-company-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four things to settle with an ERP developer in 15 seconds: copyright in writing, a data contract, code and keys in your name, payment by stages. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four things to settle with an ERP developer in 15 seconds: copyright in writing, a data contract, code and keys in your name, payment by stages.</figcaption>
 </figure>`,
     },
     {
@@ -283,5 +283,5 @@ ${TOOL}
     { label: 'HM Revenue and Customs: Place of supply of services, VAT Notice 741A (section 5, the reverse charge)', url: 'https://www.gov.uk/guidance/vat-place-of-supply-of-services-notice-741a' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Cotswold Stone Yard is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. Demo Cotswold Stone Yard is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
 };

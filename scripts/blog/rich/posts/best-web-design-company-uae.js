@@ -84,8 +84,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'bwa-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'bwa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in an emerald green jacket running along the Sharjah waterfront at golden hour with a roll of soft gold fabric under her arm, seen from a low camera, palms and the skyline far behind her.',
-    caption: 'An AI-made picture. The curtains are the part she knows. Choosing who builds the website is the part this guide helps with.' },
+    alt: 'A woman in an emerald green jacket running along the Sharjah waterfront at golden hour with a roll of soft gold fabric under her arm, seen from a low camera, palms and the skyline far behind her.',
+    caption: ' The curtains are the part she knows. Choosing who builds the website is the part this guide helps with.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>There is no single best web design company in the UAE. The right one depends on your trade, your customers and your languages. Shortlist three, then mark each from 0 to 2 on five things you can check yourself: speed in Google's PageSpeed Insights, where the main content should appear within 2.5 seconds; the layout on your own phone; an Arabic version with its own addresses; the domain and accounts in your company's name; and a written hand-over. The highest total out of 10 leads. A zero on ownership rules a company out.</p>`,
@@ -189,7 +189,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}bwa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/best-web-design-company-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you choose a web design company in the UAE, in 15 seconds: test the speed yourself, open it on your phone, look at the Arabic pages, and keep the domain and accounts in your name. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you choose a web design company in the UAE, in 15 seconds: test the speed yourself, open it on your phone, look at the Arabic pages, and keep the domain and accounts in your name.</figcaption>
 </figure>`,
     },
     {
@@ -257,5 +257,5 @@ ${TOOL}
     { label: 'UAE Government portal: Data protection laws', url: 'https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Al Majaz Curtains is invented, and so are the three companies and the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. Demo Al Majaz Curtains is invented, and so are the three companies and the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

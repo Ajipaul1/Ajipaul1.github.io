@@ -68,7 +68,7 @@ build('editorial-policy', 'Editorial policy', 'Editorial Policy: How We Write | 
     + card('Check the page', 'We test it on a phone and on a desktop, and show the date it was published.'))
   + sec('ai-h', 'AI and samples', 'What is real, and what is made for the page.', 'You should never have to guess.',
     card('AI tools', 'We use AI tools to help research, write, draw and film. The team decides what is published.')
-    + card('AI-made pictures', 'Lead pictures and story films in our newer guides are AI-made and described that way on the page.')
+    + card('Pictures and films', 'Our team directs the lead pictures and story films in our guides and makes them with AI tools. The people and sample businesses in them are invented.')
     + card('Sample businesses', 'Businesses in our sample screens are invented and marked SAMPLE or described as made up.')
     + card('Clients and numbers', 'Real client work is named and shown in our <a href="/results/">case studies</a>.'))
   + sec('fix-h', 'Corrections', 'Found a mistake? Tell us.', 'Rules change, and we can be wrong.',

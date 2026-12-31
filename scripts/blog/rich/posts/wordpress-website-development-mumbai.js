@@ -86,8 +86,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wwm-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wwm-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a hospital night manager in a green jacket leading her team through heavy rain with open umbrellas.',
-    caption: 'An AI-made picture of a team that knew the car was coming. Why the website mattered that night is in the short film below.' },
+    alt: 'A hospital night manager in a green jacket leading her team through heavy rain with open umbrellas.',
+    caption: 'An A team that knew the car was coming. Why the website mattered that night is in the short film below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>WordPress is the right choice in Mumbai when your own staff must publish often: notices, doctors, projects, courses, news. It is the wrong place for patient records, live stock or customer accounts; connect those instead. It stays fast with a light theme and few plugins, and safe with weekly updates, daily copies and a current PHP version. Keep the administrator login in your own name.</p>`,
@@ -147,7 +147,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wwm-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/wordpress-website-development-mumbai.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. A monsoon night in Mumbai, a road under water, and a couple on their way to the hospital. One person at the night desk changes one line on the website. Sample screens close the film.</figcaption>
+  <figcaption>A 42-second film in pictures and music. A monsoon night in Mumbai, a road under water, and a couple on their way to the hospital. One person at the night desk changes one line on the website. Sample screens close the film.</figcaption>
 </figure>`,
     },
     {
@@ -236,7 +236,7 @@ ${TOOL}
 
   video: {
     name: 'Say it once: a short story about one rainy night in Mumbai',
-    description: 'In 42 seconds, told in AI-made pictures and music: on a monsoon night in Mumbai the main road to a large hospital is under water. Maya and Leo are in a car, and their baby is on the way. Nisha, the night manager, finds the office empty, so she changes the notice on the website herself. Maya reads it on her phone: "East gate is open. We are waiting for you." The team runs out with umbrellas, and by morning a child is born. On-screen words: "Tonight the main road is under water. They need to know which gate. So Nisha told everyone. In one minute. Say it once. Reach everyone." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: on a monsoon night in Mumbai the main road to a large hospital is under water. Maya and Leo are in a car, and their baby is on the way. Nisha, the night manager, finds the office empty, so she changes the notice on the website herself. Maya reads it on her phone: "East gate is open. We are waiting for you." The team runs out with umbrellas, and by morning a child is born. On-screen words: "Tonight the main road is under water. They need to know which gate. So Nisha told everyone. In one minute. Say it once. Reach everyone." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/wordpress-website-development-mumbai.mp4',
     poster: IMG + 'wwm-video-poster.jpg',
     duration: 'PT42S',
@@ -261,5 +261,5 @@ ${TOOL}
     { label: 'CERT-In: questions and answers on the directions of 28 April 2022 (copy on TaxGuru)', url: 'https://taxguru.in/corporate-law/faqs-cyber-security-directions-28-04-2022.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Sagar Hospital is invented. This is general information, not legal or security advice for your case. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Sagar Hospital is invented. This is general information, not legal or security advice for your case. Checked on 15 December 2026.',
 };

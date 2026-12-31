@@ -29,7 +29,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'au-mf-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of the owner of a small Australian food factory in a hairnet checking jars of sauce on a filling line with a tablet, staff working behind her',
-    caption: 'An AI-made illustration: a maker who knows every batch. Real screens of a working ERP follow below.' },
+    caption: 'A maker who knows every batch. Real screens of a working ERP follow below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Manufacturing ERP software runs the whole path from buying raw materials to shipping finished goods in one system: bills of materials or recipes, production orders, stock at every stage, the cost of each batch, and the sales and accounts that follow. For an Australian maker it should also record every batch so you can trace it one step back to the supplier and one step forward to the customer. Food manufacturers, wholesalers and importers need exactly those records for the written recall plan the Food Standards Code requires.</p>`,
@@ -103,7 +103,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}au-mf-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/manufacturing-erp-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 28 seconds. It opens on an AI-made scene of a factory line running out across the sea, then shows the real demo: item history, alerts, reorder points and the phone view.</figcaption>
+  <figcaption>About 28 seconds. It opens on a scene of a factory line running out across the sea, then shows the real demo: item history, alerts, reorder points and the phone view.</figcaption>
 </figure>
 <figure class="rwx-fig">
   <div class="rwx-devices two">
@@ -183,7 +183,7 @@ module.exports = {
 
   video: {
     name: 'Crazy idea? We back it: manufacturing ERP for Australian makers',
-    description: 'A 28-second film. An AI-made opening scene shows a small Australian factory whose production line runs out of the roller door and across the sea to a cargo ship, then a working ERP in Australian dollars: an item\'s full stock history, alerts for low stock, a reorder point and the phone view. The screens come from a live demo with sample data.',
+    description: 'A 28-second film. A opening scene shows a small Australian factory whose production line runs out of the roller door and across the sea to a cargo ship, then a working ERP in Australian dollars: an item\'s full stock history, alerts for low stock, a reorder point and the phone view. The screens come from a live demo with sample data.',
     src: '/assets/videos/blog/manufacturing-erp-australia.mp4',
     poster: IMG + 'au-mf-video-poster.jpg',
     duration: 'PT28S',
@@ -206,5 +206,5 @@ module.exports = {
     { label: 'Australian Taxation Office: Simplified trading stock rules', url: 'https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/accounting-for-trading-stock/simplified-trading-stock-rules' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. The screens show our own live ERP demo for a tyre distributor with sample data, set to Australian dollars and captured on 10 December 2026; it does not include production orders, which are built for each manufacturer. Australian rules are linked to their official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens show our own live ERP demo for a tyre distributor with sample data, set to Australian dollars and captured on 10 December 2026; it does not include production orders, which are built for each manufacturer. Australian rules are linked to their official sources above; this guide is not legal or tax advice.',
 };

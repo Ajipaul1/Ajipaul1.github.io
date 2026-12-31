@@ -78,8 +78,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wdc-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a huge cable bridge being built over a wide green river in India at dawn, with cranes, barges and hundreds of workers.',
-    caption: 'An AI-made picture. The engineer who leads this site grew up on the far side of the river. The short film below is about the morning the bridge opens.' },
+    alt: 'A huge cable bridge being built over a wide green river in India at dawn, with cranes, barges and hundreds of workers.',
+    caption: ' The engineer who leads this site grew up on the far side of the river. The short film below is about the morning the bridge opens.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>To choose a website development company in India for a larger business, first get marketing, IT, legal and purchase to agree on one page. Send a two-page brief with a budget range to three to five companies. Score them on similar work, the people you met, security, care after launch and the cost of three years. Call two customers of the winner. Then sign a contract that says how you can leave.</p>`,
@@ -141,7 +141,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wdc-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/website-development-company-india.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. A girl crosses a river by boat to reach school. Years later she comes back as an engineer. Sample screens close the film.</figcaption>
+  <figcaption>A 42-second film in pictures and music. A girl crosses a river by boat to reach school. Years later she comes back as an engineer. Sample screens close the film.</figcaption>
 </figure>`,
     },
     {
@@ -217,7 +217,7 @@ ${TOOL}
 
   video: {
     name: 'The other side: a short story about a bridge',
-    description: 'In 42 seconds, told in AI-made pictures and music: as a child, Meenakshi crosses a wide river in a small boat every morning to reach her school. Thirty years later she comes back in a white helmet to lead the building of a great bridge. In the company\'s office, Maya and Leo open one clear page for workers, suppliers and the villages nearby, and four thousand people find their way to the site. On the opening morning the school children run across. On-screen words: "Her road to school was a river. Thirty years later she came back. One clear page found her people. Big things start when people find you." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: as a child, Meenakshi crosses a wide river in a small boat every morning to reach her school. Thirty years later she comes back in a white helmet to lead the building of a great bridge. In the company\'s office, Maya and Leo open one clear page for workers, suppliers and the villages nearby, and four thousand people find their way to the site. On the opening morning the school children run across. On-screen words: "Her road to school was a river. Thirty years later she came back. One clear page found her people. Big things start when people find you." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/website-development-company-india.mp4',
     poster: IMG + 'wdc-video-poster.jpg',
     duration: 'PT42S',
@@ -239,5 +239,5 @@ ${TOOL}
     { label: 'Google Search Central: moving a site with changed addresses', url: 'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Nadipaar Infra is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Nadipaar Infra is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

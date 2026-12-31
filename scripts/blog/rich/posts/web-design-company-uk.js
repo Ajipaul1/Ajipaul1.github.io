@@ -77,8 +77,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wcu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wcu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a banker in an emerald green coat alone in a grand green meeting room in London with a very long table and twelve empty chairs.',
-    caption: 'An AI-made picture. Eleanor\'s bank is excellent, and the chairs are empty. The film below tells what fills them.' },
+    alt: 'A banker in an emerald green coat alone in a grand green meeting room in London with a very long table and twelve empty chairs.',
+    caption: ' Eleanor\'s bank is excellent, and the chairs are empty. The film below tells what fills them.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>To choose a web design company in the UK, look at live websites it has built for businesses like yours, meet the people who will do the work, and get the ownership in writing. Under UK law the maker of a commissioned work usually owns the copyright unless you agree otherwise in writing. Check that the site will meet UK rules on company details, accessibility, privacy and cookies. Then call two customers before you sign.</p>`,
@@ -146,7 +146,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wcu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-company-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 76-second film with real movement, voices and a big orchestra, all AI-made. Eleanor runs a beautiful bank with twelve empty chairs. Maya and Leo have just sold the aircraft company they built, and no bank answers their question. Then one page does. Sound on, please.</figcaption>
+  <figcaption>A 76-second film with real movement, voices and a big orchestra. Eleanor runs a beautiful bank with twelve empty chairs. Maya and Leo have just sold the aircraft company they built, and no bank answers their question. Then one page does. Sound on, please.</figcaption>
 </figure>`,
     },
     {
@@ -203,7 +203,7 @@ ${TOOL}
 
   video: {
     name: 'The appointment: a short film about an empty table',
-    description: 'In 76 seconds, told with AI-made scenes, voices and orchestral music: Eleanor runs a fine private bank in London, and twelve chairs at her table stay empty. She asks one thing: what do families ask first? Maya and Leo sell their aircraft company with a cheer, and on a rainy Sunday night they do not know who to trust with the money. Three banks gave no answer. Then Maya reads the one page that does. They drive over Tower Bridge to Eleanor\'s door, and the table fills up. Two sample screens follow, and the film ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 76 seconds, told with scenes, voices and orchestral music: Eleanor runs a fine private bank in London, and twelve chairs at her table stay empty. She asks one thing: what do families ask first? Maya and Leo sell their aircraft company with a cheer, and on a rainy Sunday night they do not know who to trust with the money. Three banks gave no answer. Then Maya reads the one page that does. They drive over Tower Bridge to Eleanor\'s door, and the table fills up. Two sample screens follow, and the film ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/web-design-company-uk.mp4',
     poster: IMG + 'wcu-video-poster.jpg',
     duration: 'PT76S',
@@ -232,5 +232,5 @@ ${TOOL}
     { label: 'Competition and Markets Authority: Fake reviews guidance', url: 'https://www.gov.uk/government/publications/fake-reviews-cma208' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the scenes in the film are AI-made. The voices and the music in the film are AI-made too. Demo Larkmere is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. Demo Larkmere is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

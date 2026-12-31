@@ -32,8 +32,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sas-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sas-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a sailing instructor at the helm of a small white yacht, smiling into the wind, with blue water, sea spray and sandstone headlands behind.',
-    caption: 'An AI-made picture of the idea behind this guide: you do not need the whole ocean, only the right stretch of water. Scroll down for the sample screens and a short film.' },
+    alt: 'A sailing instructor at the helm of a small white yacht, smiling into the wind, with blue water, sea spray and sandstone headlands behind.',
+    caption: 'An The idea behind this guide: you do not need the whole ocean, only the right stretch of water. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>In Sydney, a good SEO agency starts by choosing searches you can win, not the biggest ones. Sydney people search by region and suburb, such as the Northern Beaches or the Inner West, so a business usually wins first close to home, for specific services, where it has proof such as photos and reviews. Ask any agency for its first five target searches and the reasons, and for the ones it would leave alone. A plan that promises the word "Sydney" on its own in a few months is a warning sign.</p>`,
@@ -112,7 +112,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}sas-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-agency-sydney.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music: a sailing instructor rigs an empty boat on a grey morning, Maya searches on her phone for something her young nephew will love, and by afternoon he is flying across the water with the sail full of wind. It ends with three sample screens of the work behind a day like that. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music: a sailing instructor rigs an empty boat on a grey morning, Maya searches on her phone for something her young nephew will love, and by afternoon he is flying across the water with the sail full of wind. It ends with three sample screens of the work behind a day like that. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>Look at what the school left alone: "sailing Sydney", "boat hire Sydney Harbour" and "things to do in Sydney". Big searches, but not close, not specific, or not what it does. The four it chose are smaller, and they brought 41 enquiries in the third month. The numbers are made up, but the shape is typical: narrow searches that match what you do bring people who are ready to book.</p>`,
     },
@@ -194,7 +194,7 @@ module.exports = {
 
   video: {
     name: 'Catch the wind: a short story for Sydney business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a sailing instructor rigs an empty boat on a grey morning, Maya searches on her phone for something her young nephew will love, and by afternoon he is flying across the water with the sail full of wind. On-screen words: "Some days, the sails stay down. Then someone goes looking. And the wind turns your way. Be the one they find." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a sailing instructor rigs an empty boat on a grey morning, Maya searches on her phone for something her young nephew will love, and by afternoon he is flying across the water with the sail full of wind. On-screen words: "Some days, the sails stay down. Then someone goes looking. And the wind turns your way. Be the one they find." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/seo-agency-sydney.mp4',
     poster: IMG + 'sas-video-poster.jpg',
     duration: 'PT42S',
@@ -218,5 +218,5 @@ module.exports = {
     { label: 'Search Console Help: Generative AI performance report (Search)', url: 'https://support.google.com/webmasters/answer/16984139?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo North Head Sailing School is made up, and its screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo North Head Sailing School is made up, and its screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
 };

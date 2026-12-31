@@ -90,8 +90,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'bws-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'bws-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a garden center owner in a forest green blazer running along a foothills trail at golden hour with a pot of sunflowers, seen from a low camera, the valley far below her.',
-    caption: 'An AI-made picture. One afternoon of testing saves a year of living with the wrong website.' },
+    alt: 'A garden center owner in a forest green blazer running along a foothills trail at golden hour with a pot of sunflowers, seen from a low camera, the valley far below her.',
+    caption: ' One afternoon of testing saves a year of living with the wrong website.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>The best web design company for a US business is the one whose finished client sites pass four checks you can run in one afternoon. First, Google's public speed tool shows the main content within 2.5 seconds, an answer to a tap within 200 milliseconds and a layout shift score of 0.1 or less. Second, the sites work with a keyboard and describe their pictures in text. Third, your domain and accounts stay in your name. Fourth, the scope is written down before you pay. Awards and rankings come after these.</p>`,
@@ -188,7 +188,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}bws-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/best-web-design-company-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four tests for a US web design company in 15 seconds: main content within 2.5 seconds, taps answered within 200 milliseconds, a site that works by keyboard, and the domain in your name. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four tests for a US web design company in 15 seconds: main content within 2.5 seconds, taps answered within 200 milliseconds, a site that works by keyboard, and the domain in your name.</figcaption>
 </figure>`,
     },
     {
@@ -254,5 +254,5 @@ ${TOOL}
     { label: 'Google Search Central: Do you need an SEO?', url: 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Foothills Garden Center is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. Demo Foothills Garden Center is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

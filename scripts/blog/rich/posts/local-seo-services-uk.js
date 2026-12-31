@@ -72,8 +72,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lsu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lsu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a florist in a crimson apron running across an old stone bridge at golden hour with a bouquet of crimson and cream flowers, a castle and a market town behind her.',
-    caption: 'An AI-made picture. A delivery in the last light of a bank holiday. The customer found her because the hours were right.' },
+    alt: 'A florist in a crimson apron running across an old stone bridge at golden hour with a bouquet of crimson and cream flowers, a castle and a market town behind her.',
+    caption: ' A delivery in the last light of a bank holiday. The customer found her because the hours were right.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Local SEO services help a business appear when people nearby search, in Google Search, on Maps and in AI answers. In the first three months a UK business should see nine jobs done: a verified Business Profile in its own account, a name, address and hours that follow Google's guidelines, special hours for every bank holiday, a website that states the same details, a habit of asking every customer for an honest review, and correct local listings. Nobody can buy a better local position, and fake reviews are banned in the UK.</p>`,
@@ -156,7 +156,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}lsu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/local-seo-services-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four local SEO jobs for UK businesses in 15 seconds: use your real name, set your bank holiday hours, show your company details and never fake a review. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four local SEO jobs for UK businesses in 15 seconds: use your real name, set your bank holiday hours, show your company details and never fake a review.</figcaption>
 </figure>`,
     },
     {
@@ -229,5 +229,5 @@ ${TOOL}
     { label: 'Competition and Markets Authority: Fake reviews, CMA208 (April 2025)', url: 'https://www.gov.uk/government/publications/fake-reviews-cma208' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Buttercross Flowers is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Buttercross Flowers is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

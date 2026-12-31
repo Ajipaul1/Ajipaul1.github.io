@@ -9,7 +9,7 @@
 // Five pictures, no film, redone 29 Dec on the owner's word: candid and ordinary, nobody looks at the camera, plain real rooms, the owner in her own office, and a business that can afford real marketing: a brass lamp manufacturing and export company in Chennai. Contact with our team shown as an email, a video-call grid and a phone call.
 const IMG = '/assets/images/blog/seo-services-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}ssi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}ssi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const PICK = [
   'Customers come to our shop, office or clinic, or we travel to them',
@@ -86,8 +86,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ssi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ssi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a printed cotton kurta at her office desk in a brass lamp manufacturing and export company in Chennai, reading an order book with a small brass lamp in her hand, a laptop and a tumbler of coffee beside her.',
-    caption: 'An AI-made picture. The orders are steady. The question in the office: how do more of the right buyers find the company?' },
+    alt: 'A woman in a printed cotton kurta at her office desk in a brass lamp manufacturing and export company in Chennai, reading an order book with a small brass lamp in her hand, a laptop and a tumbler of coffee beside her.',
+    caption: ' The orders are steady. The question in the office: how do more of the right buyers find the company?' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span> SEO services are the kinds of work that help a website be found in search. Google's own list has eight: a review of your site content or structure, technical advice on website development, content development, management of online business development campaigns, keyword research, SEO training, expertise in specific markets and geographies, and optimizing for generative AI. Most businesses in India should start with two, the review and the keyword research, and add the others in an order that fits how they sell.</p>`,
@@ -115,7 +115,7 @@ ${US('your written plan uses these same eight names, so you can hold it against 
 <p>Nobody needs all eight in the first month. Tick what is true for your business and the picker puts the services in order. Nothing you tick leaves this page.</p>
 ${TOOL}
 <p>The order follows one rule from Google's page: "a great time to hire is when you're considering a site redesign (the earlier, the better), or planning to launch a new site." So technical advice comes first when a build is planned, and the review and the keyword research lead every other plan.</p>
-${fig(2, 'AI-made picture of the company owner typing on her laptop at her office desk, a notebook and pen beside her, absorbed in what she is writing.', 'It starts with two or three lines in an email: the town, what you sell, what you have tried.')}
+${fig(2, 'The company owner typing on her laptop at her office desk, a notebook and pen beside her, absorbed in what she is writing.', 'It starts with two or three lines in an email: the town, what you sell, what you have tried.')}
 ${US('you send us what you ticked. We reply within 1 working day to book a 30-minute call, and the order becomes a written plan with a price.')}` },
 
     { id: 'months', toc: 'The first three months', h2: 'What the first three months of SEO services look like', html: `
@@ -129,7 +129,7 @@ ${US('you send us what you ticked. We reply within 1 working day to book a 30-mi
 </tbody></table></div>
 <p class="rwx-hint">Swipe sideways on a phone to see all three columns.</p>
 <p>Notice what the third column does not contain: a position. Google's own advice says "No one can guarantee a #1 ranking on Google." What a service can promise is the work, and the proof that it was done. Our guide to <a href="/blog/local-seo-services-india/">local SEO services in India</a> lists a proof for each monthly job.</p>
-${fig(3, 'AI-made picture of the company owner at her office desk on a video call, holding a small brass lamp towards her laptop: the screen shows a call grid of four tiles, three members of a small marketing team each at their own desk and her own face in the fourth.', 'A monthly call: she shows what is new in the workshop, and the team shows what was done on the site.')}
+${fig(3, 'The company owner at her office desk on a video call, holding a small brass lamp towards her laptop: the screen shows a call grid of four tiles, three members of a small marketing team each at their own desk and her own face in the fourth.', 'A monthly call: she shows what is new in the workshop, and the team shows what was done on the site.')}
 ${US('each month ends with a short call and a short report, taken from your own Search Console, which you can open at any time.')}` },
 
     { id: 'not', toc: 'What is not SEO', h2: 'Three things sold as SEO services that are not', html: `
@@ -158,7 +158,7 @@ ${US('every page we write opens with the answer and names its sources, the way t
 <li><strong>One language or several.</strong> Many customers in India search in their own language, or in a mix of it and English. If yours do, the keyword research must be done in those languages, by someone who reads them.</li>
 <li><strong>Your team or an outside team.</strong> If your own staff will update the site, buy training and a review, not a monthly package. If nobody has the time, an outside team does the work and your accounts still stay in your name. Our guide to <a href="/blog/seo-cost-in-india-what-drives-the-price.html">what drives the cost of SEO in India</a> explains how each choice changes the hours.</li>
 </ol>
-${fig(4, 'AI-made picture of the company owner on a phone call in the packing room, the phone at her ear, looking at a packing list while a staff member wraps a brass lamp and places it in a plain carton.', 'Orders from other cities and other countries: the reason a workshop in one street needs to be found far beyond it.')}
+${fig(4, 'The company owner on a phone call in the packing room, the phone at her ear, looking at a packing list while a staff member wraps a brass lamp and places it in a plain carton.', 'Orders from other cities and other countries: the reason a workshop in one street needs to be found far beyond it.')}
 ${US('we ask these three questions on the first call, before any plan is written.')}` },
 
     { id: 'our-work', toc: 'How we work', h2: 'How we deliver SEO services', html: `
@@ -170,7 +170,7 @@ ${US('we ask these three questions on the first call, before any plan is written
 <li><strong>A report you can check.</strong> The figures come from your own Search Console.</li>
 </ol>
 <p>The same team builds websites and business software, so the technical advice on Google's list is given by people who can also carry it out. The aim is a long partnership: we do the patient work, your business grows, and we grow with it.</p>
-${fig(5, 'AI-made picture of the workshop floor of the brass lamp company, artisans at their benches and cartons stacked on pallets, the owner showing a finished lamp to two visiting buyers.', 'The aim: bigger buyers a year on, and the same small team still working beside the company.')}
+${fig(5, 'The workshop floor of the brass lamp company, artisans at their benches and cartons stacked on pallets, the owner showing a finished lamp to two visiting buyers.', 'The aim: bigger buyers a year on, and the same small team still working beside the company.')}
 {{CTA}}` },
   ],
 
@@ -201,5 +201,5 @@ ${fig(5, 'AI-made picture of the workshop floor of the brass lamp company, artis
     { label: 'Google Business Profile Help: Guidelines for representing your business on Google (real-world name and address)', url: 'https://support.google.com/business/answer/3038177?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The pictures are AI-made, and the Chennai brass lamp company is an example, not a client. The lines in quotation marks come from Google\'s own pages, read on 29 December 2026. The plain-word column, the picker and the three-month table are our own reading of that list, not Google\'s. Pages change, so open the sources below before you rely on a line.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The Chennai brass lamp company is an example, not a client. The lines in quotation marks come from Google\'s own pages, read on 29 December 2026. The plain-word column, the picker and the three-month table are our own reading of that list, not Google\'s. Pages change, so open the sources below before you rely on a line.',
 };

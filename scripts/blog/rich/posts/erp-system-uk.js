@@ -101,8 +101,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eyu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eyu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in an emerald green apron running across the Stray in Harrogate at golden hour with a wooden tray of coral geraniums, a colleague in a coral jumper a step behind her.',
-    caption: 'An AI-made picture. Carrying the plants to a customer is the easy part. The records behind every tray have to be right as well.' },
+    alt: 'A woman in an emerald green apron running across the Stray in Harrogate at golden hour with a wooden tray of coral geraniums, a colleague in a coral jumper a step behind her.',
+    caption: ' Carrying the plants to a customer is the easy part. The records behind every tray have to be right as well.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An ERP system is one piece of software that holds a company's orders, stock, purchases, invoices and accounts as a single set of records, so nothing is typed twice. In the UK it must also keep VAT records digitally, pass figures between programs through digital links, hold records for six years and protect personal information. Three dates are ahead: Income Tax by software for more sole traders from 6 April 2027, company accounts by software only from 1 April 2028, and VAT e-invoices from 1 April 2029.</p>`,
@@ -188,7 +188,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}eyu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-system-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four UK rules for an ERP system in 15 seconds: no copy and paste for VAT, six years of records, accounts by software from 1 April 2028 and e-invoices from 1 April 2029. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four UK rules for an ERP system in 15 seconds: no copy and paste for VAT, six years of records, accounts by software from 1 April 2028 and e-invoices from 1 April 2029.</figcaption>
 </figure>`,
     },
     {
@@ -264,5 +264,5 @@ ${TOOL}
     { label: 'HMRC and Department for Business and Trade: Roadmap for e-invoicing implementation (28 October 2026)', url: 'https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap/roadmap-for-e-invoicing-implementation' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Coralbell Plants is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. Demo Coralbell Plants is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
 };

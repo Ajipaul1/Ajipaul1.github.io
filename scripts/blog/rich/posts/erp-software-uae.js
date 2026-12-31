@@ -80,8 +80,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a desert camp owner laughing with his older housekeeper on the deck of a tent, a tablet in his hands and red dunes behind them.',
-    caption: 'An AI-made picture of what a good system feels like: lighter. The test, sample screens and a short film follow.' },
+    alt: 'A desert camp owner laughing with his older housekeeper on the deck of a tent, a tablet in his hands and red dunes behind them.',
+    caption: 'An What a good system feels like: lighter. The test, sample screens and a short film follow.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software is one system that runs sales, stock, purchases, people and accounts together, so each fact is entered once. No single ERP system is best for every UAE business. To find yours, run the same real order through three systems, check the totals and the 5% VAT against answers you worked out first, score each one, and speak to two customers of the winner before you sign.</p>`,
@@ -167,7 +167,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}esu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-software-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. Omar's camp under the stars has outgrown his notebooks. Two guests sit down by the fire and listen. Sample screens close the film. Sound on, if you can.</figcaption>
+  <figcaption>A 42-second film in pictures and music. Omar's camp under the stars has outgrown his notebooks. Two guests sit down by the fire and listen. Sample screens close the film. Sound on, if you can.</figcaption>
 </figure>
 <p>Look at the small line under the dinner: "one cancelled at 14:10". Nobody phoned the kitchen. That single line is what you are paying for.</p>`,
     },
@@ -251,7 +251,7 @@ ${SCORE}
 
   video: {
     name: 'Some dreams outgrow a notebook: a short story from a desert camp',
-    description: 'In 42 seconds, told in AI-made pictures and music: Omar runs a camp of twelve tents in the dunes of Ras Al Khaimah from his notebooks, until two families arrive for the same tent. Maya and Leo sit down with him by the fire and listen. The team follows one guest from start to finish, and the long table in the dunes is full of laughter. On-screen words: "Some dreams outgrow a notebook. Then someone sits down and listens. Follow one guest. The rest follows. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Omar runs a camp of twelve tents in the dunes of Ras Al Khaimah from his notebooks, until two families arrive for the same tent. Maya and Leo sit down with him by the fire and listen. The team follows one guest from start to finish, and the long table in the dunes is full of laughter. On-screen words: "Some dreams outgrow a notebook. Then someone sits down and listens. Follow one guest. The rest follows. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/erp-software-uae.mp4',
     poster: IMG + 'esu-video-poster.jpg',
     duration: 'PT42S',
@@ -275,5 +275,5 @@ ${SCORE}
     { label: 'UAE Ministry of Finance: Corporate tax in the UAE', url: 'https://mof.gov.ae/en/public-finance/tax/corporate-tax-in-the-uae/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Saffron Dune Camp, its guests and its prices are invented to show how the test works. The scores in the card are an example, not a rating of real products. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Saffron Dune Camp, its guests and its prices are invented to show how the test works. The scores in the card are an example, not a rating of real products. Checked on 15 December 2026.',
 };

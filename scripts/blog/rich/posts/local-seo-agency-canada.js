@@ -12,7 +12,7 @@
 // company in Calgary with an office, a dispatcher and service vans (reference photos of Canadian heating companies looked at first).
 const IMG = '/assets/images/blog/local-seo-agency-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lac-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lac-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -82,8 +82,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lac-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lac-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of the owner of a heating and plumbing company in Calgary standing at a desk with her dispatcher, reading the day\'s paper schedule, white service vans standing in the snow outside the window.',
-    caption: 'An AI-made picture. Vans, staff and a full schedule. The question in the office: who looks after how the company is found?' },
+    alt: 'The owner of a heating and plumbing company in Calgary standing at a desk with her dispatcher, reading the day\'s paper schedule, white service vans standing in the snow outside the window.',
+    caption: ' Vans, staff and a full schedule. The question in the office: who looks after how the company is found?' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span> A local SEO agency keeps your business visible when people nearby search on Google Search and Google Maps. It looks after your Google Business Profile, your listings, your reviews and the location pages on your website. You need one when that work takes more hours a month than anyone on your staff can give. By our planning figures, one location needs under five hours a month. Google's own advice is short: you have the right to see your profile's numbers, nobody can promise a ranking, and the agreement belongs in writing.</p>`,
@@ -103,7 +103,7 @@ module.exports = {
 <tr><th scope="row">Do all of it in French as well</th><td>Half as much again</td></tr>
 </tbody></table></div>
 <p>The first weeks are heavier, because old mistakes have to be found and corrected. After that the list above is the job. What decides the map results themselves is set out in our guide to <a href="/blog/local-seo-canada/">local SEO in Canada</a>.</p>
-${fig(2, 'AI-made picture of a technician from the heating company in a plain dark work jacket and a toque carrying a toolbox up the snowy front steps of a suburban house, the homeowner holding the door open and a plain white van at the curb.', 'What the small jobs are for: on a cold morning, the house nearby finds this company and not another one.')}
+${fig(2, 'A technician from the heating company in a plain dark work jacket and a toque carrying a toolbox up the snowy front steps of a suburban house, the homeowner holding the door open and a plain white van at the curb.', 'What the small jobs are for: on a cold morning, the house nearby finds this company and not another one.')}
 ${US('you see the list of jobs and the count for each before any work starts.')}` },
 
     { id: 'hours', toc: 'Count the hours', h2: 'Do you need a local SEO agency? Count the hours', html: `
@@ -127,7 +127,7 @@ ${US('if the count says you can do it in house, we tell you so on the first call
 <tr><th scope="row">Price and term</th><td class="us">A monthly price in Canadian dollars, the taxes, and how you stop</td><td>A long fixed term, or a price "to be confirmed"</td></tr>
 </tbody></table></div>
 <p>The reporting line uses Google's own measures. A Business Profile shows how many people viewed it, the search terms they used, and how many asked for directions, pressed the call button or clicked through to the website. Those numbers sit in your own account, so you can check any report against them. On reviews, Canada has its own rules: our guide to choosing an <a href="/blog/seo-company-canada/">SEO company in Canada</a> covers them.</p>
-${fig(4, 'AI-made picture of the owner of the heating company standing in the van yard at dusk, leaning against a plain white van and typing a message on her phone, technicians loading pipes into another van behind her.', 'A question about one line of the quote, sent as a message from the yard. A clear quote can be read and answered like this.')}
+${fig(4, 'The owner of the heating company standing in the van yard at dusk, leaning against a plain white van and typing a message on her phone, technicians loading pipes into another van behind her.', 'A question about one line of the quote, sent as a message from the yard. A clear quote can be read and answered like this.')}
 ${US('the monthly price for Canada is published, and you can stop any month.')}` },
 
     { id: 'google-says', toc: "Google's advice", h2: "Google's own advice on letting a third party manage your profile", html: `
@@ -157,7 +157,7 @@ ${US('your Business Profile, Search Console and Analytics stay in your name, and
 <tr><th scope="row">British Columbia (Vancouver)</th><td>12.5 hours all year</td><td>9:30 pm in Kochi</td></tr>
 </tbody></table></div>
 <p>So the overlap is your morning and our evening. Between calls, the work is written down: messages and email do not need both sides awake at once.</p>
-${fig(3, 'AI-made picture of the owner of the heating company sitting in her plain office and talking on her phone, a notebook open on the desk and a wall map of the city with coloured pins behind her.', 'A morning call from Calgary. In Kochi it is evening, and the notes from the call are on her desk the next day.')}
+${fig(3, 'The owner of the heating company sitting in her plain office and talking on her phone, a notebook open on the desk and a wall map of the city with coloured pins behind her.', 'A morning call from Calgary. In Kochi it is evening, and the notes from the call are on her desk the next day.')}
 ${US('we have no office in Canada, and we say so before you ask.')}` },
 
     { id: 'first-month', toc: 'The first 30 days', h2: 'What the first 30 days with a local SEO agency should look like', html: `
@@ -180,7 +180,7 @@ ${US('the first two weeks are real work on your own site, up to 3 pages and 5 ba
 <li><strong>Nothing changes hands.</strong> Your accounts stay in your name, and we are added as users.</li>
 </ol>
 <p>Websites and business software come from this team too, which means a location page that has to be rebuilt is not handed to somebody else. What we are after is a long partnership: steady weekly work from us, a phone that rings more often for you, and growth on both sides.</p>
-${fig(5, 'AI-made picture of the owner and her dispatcher sitting together at a desk on a laptop video call split into four squares, three members of our team each at their own desk and the two of them in the fourth square.', 'The monthly call: the owner, her dispatcher and our team, going through the numbers from her own profile.')}
+${fig(5, 'The owner and her dispatcher sitting together at a desk on a laptop video call split into four squares, three members of our team each at their own desk and the two of them in the fourth square.', 'The monthly call: the owner, her dispatcher and our team, going through the numbers from her own profile.')}
 {{CTA}}` },
   ],
 
@@ -211,5 +211,5 @@ ${fig(5, 'AI-made picture of the owner and her dispatcher sitting together at a 
     { label: 'Google Business Profile Help: Guidelines for representing your business on Google', url: 'https://support.google.com/business/answer/3038177?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the Calgary heating company is an example, not a client. The minutes in the first table and in the calculator are our own planning figures, not a standard. The lines in quotation marks come from Google\'s Business Profile Help pages, read on 30 December 2026. The time gaps were worked out from the time zones: India is five and a half hours ahead of universal time all year, British Columbia and Saskatchewan do not change their clocks, and the other zones move one hour in summer. Pages change, so open the sources below before you rely on a line.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The Calgary heating company is an example, not a client. The minutes in the first table and in the calculator are our own planning figures, not a standard. The lines in quotation marks come from Google\'s Business Profile Help pages, read on 30 December 2026. The time gaps were worked out from the time zones: India is five and a half hours ahead of universal time all year, British Columbia and Saskatchewan do not change their clocks, and the other zones move one hour in summer. Pages change, so open the sources below before you rely on a line.',
 };

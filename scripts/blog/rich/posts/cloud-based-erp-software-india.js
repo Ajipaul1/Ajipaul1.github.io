@@ -6,7 +6,7 @@
 // No competitor names, no prices. Four pictures, no film; each shows a cloud ERP moment with other people.
 const IMG = '/assets/images/blog/cloud-based-erp-software-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cbi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cbi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -63,8 +63,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'cbi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'cbi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a royal blue Banarasi silk saree with a silver border, laughing as she keeps billing on a tablet at her shop counter during an evening power cut, handing a parcel to a customer while a shop assistant beside her holds up a mobile phone, with rain outside the open shutter.',
-    caption: 'An AI-made picture. The lights are out and the billing goes on, because the records are not kept in the building.' },
+    alt: 'A young woman in a royal blue Banarasi silk saree with a silver border, laughing as she keeps billing on a tablet at her shop counter during an evening power cut, handing a parcel to a customer while a shop assistant beside her holds up a mobile phone, with rain outside the open shutter.',
+    caption: ' The lights are out and the billing goes on, because the records are not kept in the building.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Cloud based ERP software runs on a server outside your building and you use it through the internet. An Indian company may keep its books this way, with conditions: the books must stay accessible in India at all times, and a back-up must be kept on servers physically located in India on a daily basis. GST adds its own: a log of every entry edited or deleted, a back-up that can be restored, and records kept until seventy-two months after the due date of the annual return. Ask any provider how it meets each one.</p>`,
@@ -101,7 +101,7 @@ module.exports = {
 </tbody>
 </table>
 </div>
-${fig(2, 'AI-made picture of the same woman walking down the aisle of a data centre in India between tall racks of servers with small blue lights, laughing as a young data centre engineer in a company shirt explains and points at a rack.', 'The cloud is a real building with real machines. For a company\'s books, the daily back-up must be in one that stands in India.')}
+${fig(2, 'The same woman walking down the aisle of a data centre in India between tall racks of servers with small blue lights, laughing as a young data centre engineer in a company shirt explains and points at a rack.', 'The cloud is a real building with real machines. For a company\'s books, the daily back-up must be in one that stands in India.')}
 <p>A provider that cannot tell you the city of its back-up server has not thought about Indian companies. That one answer sorts most of the market.</p>`,
     },
     {
@@ -114,7 +114,7 @@ ${fig(2, 'AI-made picture of the same woman walking down the aisle of a data cen
 <li><strong>Records on demand.</strong> You must produce the records on demand, authenticated by you, in hard copy or in any electronically readable format (rule 57(2)).</li>
 <li><strong>Files and passwords on demand.</strong> Where accounts are stored electronically, you must give the details of the files, their passwords and an explanation of any codes used, on demand (rule 57(3)).</li>
 </ul>
-${fig(3, 'AI-made picture of the same woman at an office desk with her chartered accountant, an older man in glasses and a white shirt, both smiling at a laptop turned away from the camera while a young assistant brings a file of papers.', 'Your accountant should see the system before you sign. If the records cannot be exported, the answer is no.')}
+${fig(3, 'The same woman at an office desk with her chartered accountant, an older man in glasses and a white shirt, both smiling at a laptop turned away from the camera while a young assistant brings a file of papers.', 'Your accountant should see the system before you sign. If the records cannot be exported, the answer is no.')}
 <p>Read the third line again. "Any electronically readable format" means the system must be able to hand your records out as files, not only show them on a screen. Test the export on the first day, not on the day an officer asks.</p>`,
     },
     {
@@ -139,7 +139,7 @@ ${TOOL}
 <li><strong>Power for the counter.</strong> A tablet runs for hours on its own battery. A desktop needs a UPS.</li>
 <li><strong>The provider's own uptime.</strong> Ask for the last twelve months of downtime, in hours, in writing.</li>
 </ol>
-${fig(4, 'AI-made picture of the same woman in the back seat of a taxi in monsoon traffic in Mumbai, smiling at her phone, while a young colleague beside her holds a tablet turned away from the camera and points at it, with rain on the window.', 'Mobile data is the second line. A system that works on a phone works in a traffic jam, and in a power cut.')}`,
+${fig(4, 'The same woman in the back seat of a taxi in monsoon traffic in Mumbai, smiling at her phone, while a young colleague beside her holds a tablet turned away from the camera and points at it, with rain on the window.', 'Mobile data is the second line. A system that works on a phone works in a traffic jam, and in a power cut.')}`,
     },
     {
       id: 'security', toc: 'Breaches and logs', h2: 'Who must report a breach, and what logs must a provider keep?',
@@ -204,5 +204,5 @@ ${fig(4, 'AI-made picture of the same woman in the back seat of a taxi in monsoo
     { label: 'CERT-In, Government of India: Directions under section 70B of the Information Technology Act, 28 April 2022', url: 'https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The GST rules come from the CBIC Tax Information Portal, the company rules from the study material of the Institute of Chartered Accountants of India, and the incident rules from the CERT-In directions. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The GST rules come from the CBIC Tax Information Portal, the company rules from the study material of the Institute of Chartered Accountants of India, and the incident rules from the CERT-In directions. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
 };

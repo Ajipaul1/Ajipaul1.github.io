@@ -76,8 +76,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'aiu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'aiu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a bike mechanic in an orange apron running along a harbourside at golden hour beside a woman riding away on her bicycle, both laughing.',
-    caption: 'An AI-made picture. She asked an assistant where to get her bike serviced. It named a workshop it had been allowed to read.' },
+    alt: 'A bike mechanic in an orange apron running along a harbourside at golden hour beside a woman riding away on her bicycle, both laughing.',
+    caption: ' She asked an assistant where to get her bike serviced. It named a workshop it had been allowed to read.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An AI SEO agency helps a business appear in AI answers, such as ChatGPT search, Perplexity and Google's AI features, as well as in ordinary search. Its first job is a decision: which robots may read your site. Robots that fetch pages for search answers, such as OAI-SearchBot and PerplexityBot, are separate from robots that collect text to train models, such as GPTBot and ClaudeBot. You can treat them differently in one small file. After that, the work is good, plain SEO. Google says no special files or tricks are needed.</p>`,
@@ -163,7 +163,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}aiu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ai-seo-agency-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four AI search checks for UK businesses in 15 seconds: ask AI about your own business, let the search robots in, treat training as a separate choice, and skip the magic files. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four AI search checks for UK businesses in 15 seconds: ask AI about your own business, let the search robots in, treat training as a separate choice, and skip the magic files.</figcaption>
 </figure>`,
     },
     {
@@ -227,5 +227,5 @@ ${TOOL}
     { label: 'Advertising Standards Authority: CAP Code, section 3, Misleading advertising', url: 'https://www.asa.org.uk/type/non_broadcast/code_section/03.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Tideway Cycles is invented, and so are the numbers on its screens. Robot names and what they do can change: check each company\'s own page. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Tideway Cycles is invented, and so are the numbers on its screens. Robot names and what they do can change: check each company\'s own page. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

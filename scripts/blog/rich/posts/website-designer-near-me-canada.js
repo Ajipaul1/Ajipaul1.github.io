@@ -41,7 +41,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'wdn-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a laughing café owner in a rust sweater and apron at a window table in a Montréal café, on a laptop video call, with a latte beside her and red maple trees along the street outside',
-    caption: 'An AI-made illustration: her designer is on the screen, not across the street, and the call still feels like coffee with a neighbour. A sample bilingual website we built follows below.' },
+    caption: 'Her designer is on the screen, not across the street, and the call still feels like coffee with a neighbour. A sample bilingual website we built follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>When you search "website designer near me", you are usually looking for trust more than distance: someone who answers, understands your customers and stays after launch. Being nearby makes a coffee meeting, photos of your premises and knowing your street easier; a remote team can match each with a phone walk-through, a shared photo list and a weekly update in shared hours. If you serve Quebec, plan French from day one: the French version must be available on terms at least as favourable as any other language. Then help customers find you, with a page per location, the same name, address and phone everywhere, a map and your hours.</p>`,
@@ -148,7 +148,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wdn-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/website-designer-near-me-canada.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 29-second film that begins with an AI-made autumn scene: maple leaves lift from a cobbled street and fly like a flock of small birds to the open door of a corner café, where the owner laughs as they swirl around her. The words on screen read &ldquo;Someone nearby is looking for you.&rdquo; and &ldquo;Be the place they find.&rdquo; Then the three sample screens play, ending on our tagline.</figcaption>
+  <figcaption>A 29-second film that begins with an autumn scene: maple leaves lift from a cobbled street and fly like a flock of small birds to the open door of a corner café, where the owner laughs as they swirl around her. The words on screen read &ldquo;Someone nearby is looking for you.&rdquo; and &ldquo;Be the place they find.&rdquo; Then the three sample screens play, ending on our tagline.</figcaption>
 </figure>
 <p>Three details carry the lessons of this guide. The language switch leads to the same page in the other language, not to the home page. The menu calls breakfast "déjeuner" and lunch "dîner", as Quebec customers say it. And the address, phone and hours are typed as text, identical on every screen, so people and search engines can read them.</p>`,
     },
@@ -222,7 +222,7 @@ module.exports = {
 
   video: {
     name: 'Near or far: a bilingual website for a Montréal café',
-    description: 'A 29-second film. An AI-made autumn scene shows maple leaves lifting from a cobbled street and flying like a flock of small birds to the open door of a corner café, where the owner laughs as they swirl around her, then the home page, French menu and "find us" screens of a sample bilingual website we built for a made-up café, ending on the TechAuditPros tagline.',
+    description: 'A 29-second film. An autumn scene shows maple leaves lifting from a cobbled street and flying like a flock of small birds to the open door of a corner café, where the owner laughs as they swirl around her, then the home page, French menu and "find us" screens of a sample bilingual website we built for a made-up café, ending on the TechAuditPros tagline.',
     src: '/assets/videos/blog/website-designer-near-me-canada.mp4',
     poster: IMG + 'wdn-video-poster.jpg',
     duration: 'PT29S',
@@ -247,5 +247,5 @@ module.exports = {
     { label: 'Office of the Privacy Commissioner of Canada: Guidelines for processing personal data across borders', url: 'https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Café Démo is a made-up business; its sample website was built by us for this guide on 11 December 2026, its address is invented and its phone number is a 555 number. Canadian and Quebec rules are linked to their official sources above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Café Démo is a made-up business; its sample website was built by us for this guide on 11 December 2026, its address is invented and its phone number is a 555 number. Canadian and Quebec rules are linked to their official sources above; this guide is not legal advice.',
 };

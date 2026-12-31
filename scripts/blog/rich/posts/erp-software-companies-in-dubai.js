@@ -82,8 +82,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esd-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esd-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a Dubai perfume maker in a plum scarf laughing with her old master perfumer, a tablet in her hands, amber bottles and roses behind them.',
-    caption: 'An AI-made picture of the day it finally works. The checks, sample screens and a short film follow.' },
+    alt: 'A Dubai perfume maker in a plum scarf laughing with her old master perfumer, a tablet in her hands, amber bottles and roses behind them.',
+    caption: 'An The day it finally works. The checks, sample screens and a short film follow.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>To choose between ERP software companies in Dubai, look up each licence in the official register, ask for the names of the people who will do the work, and compare written offers on the same twelve points. Pay in stages, each one after something you have seen working. Treat top-ten lists as a source of names only, because some are written by a company on the list.</p>`,
@@ -168,7 +168,7 @@ ${CHECK}
   <video controls playsinline preload="none" data-sound poster="${IMG}esd-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-software-companies-in-dubai.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. Noor's perfume house sends the wrong bottles to the right people. Then Maya walks in with an empty one that belonged to her grandmother. Sample screens close the film. Sound on, if you can.</figcaption>
+  <figcaption>A 42-second film in pictures and music. Noor's perfume house sends the wrong bottles to the right people. Then Maya walks in with an empty one that belonged to her grandmother. Sample screens close the film. Sound on, if you can.</figcaption>
 </figure>`,
     },
     {
@@ -244,7 +244,7 @@ ${CHECK}
 
   video: {
     name: 'A scent worth keeping: a short story about promises and trust',
-    description: 'In 42 seconds, told in AI-made pictures and music: Noor runs a perfume house beside the creek in Dubai, and the wrong bottles keep going to the wrong people. Maya and Leo arrive with a tiny empty bottle that belonged to Maya\'s grandmother. Noor listens, her team learns to follow one order well, and the lost scent comes home to Maya\'s mother. On-screen words: "Promises are easy to make. Then someone truly listens. One order, done well. Then the next. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Noor runs a perfume house beside the creek in Dubai, and the wrong bottles keep going to the wrong people. Maya and Leo arrive with a tiny empty bottle that belonged to Maya\'s grandmother. Noor listens, her team learns to follow one order well, and the lost scent comes home to Maya\'s mother. On-screen words: "Promises are easy to make. Then someone truly listens. One order, done well. Then the next. Run smarter." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/erp-software-companies-in-dubai.mp4',
     poster: IMG + 'esd-video-poster.jpg',
     duration: 'PT42S',
@@ -265,5 +265,5 @@ ${CHECK}
     { label: 'UAE government portal: National Economic Register', url: 'https://u.ae/en/information-and-services/business/important-digital-services/national-economic-register' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, an ERP company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Noor House of Perfume, the three offers and all the figures are invented to show how to compare. The payment split is our suggestion, not a legal rule. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, an ERP company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Noor House of Perfume, the three offers and all the figures are invented to show how to compare. The payment split is our suggestion, not a legal rule. Checked on 15 December 2026.',
 };

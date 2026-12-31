@@ -83,8 +83,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lau-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lau-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a lilac apron running along a riverside path in Shrewsbury at golden hour with a small curly-haired dog on a mint green lead.',
-    caption: 'An AI-made picture. The evening run by the river is hers. So is the Business Profile, whoever she hires to help with it.' },
+    alt: 'A woman in a lilac apron running along a riverside path in Shrewsbury at golden hour with a small curly-haired dog on a mint green lead.',
+    caption: ' The evening run by the river is hers. So is the Business Profile, whoever she hires to help with it.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A local SEO agency helps people nearby find your business on Google Search, on Maps and in AI answers. Choose it by its paperwork as well as its pitch. Google's own policy says you keep ownership of your Business Profile. The agency should join as a manager, must tell you about every change, and must hand back control within seven working days of your notice. In the UK, advertised results need documentary evidence, and fake reviews have been banned since April 2025. Nobody can guarantee the top place.</p>`,
@@ -180,7 +180,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}lau-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/local-seo-agency-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you sign with a UK local SEO agency, in 15 seconds: you stay the owner, proof comes before promises, no bought reviews, and seven working days to leave. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you sign with a UK local SEO agency, in 15 seconds: you stay the owner, proof comes before promises, no bought reviews, and seven working days to leave.</figcaption>
 </figure>`,
     },
     {
@@ -247,5 +247,5 @@ ${TOOL}
     { label: 'Competition and Markets Authority: Fake reviews, CMA208 (April 2025)', url: 'https://www.gov.uk/government/publications/fake-reviews-cma208' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Foxglove Dog Grooming is invented, and so are the names, dates and numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Foxglove Dog Grooming is invented, and so are the names, dates and numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

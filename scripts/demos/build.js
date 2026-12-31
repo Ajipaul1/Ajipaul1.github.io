@@ -77,7 +77,7 @@ ${talk(d.ctaH, d.ctaP)}
 <section class="dm-in dm-text"><h2 id="questions">Questions people ask</h2>${faqHtml(d.faq)}
 <h2>Read next</h2><ul class="dm-next">${d.guides.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join('')}</ul>
 <h2 id="sources">Sources</h2><ol class="rwx-sources">${d.sources.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ol>
-<p class="rwx-note">The scenes with people are AI-made pictures. The businesses and people in the demo are invented. Tax rates are examples, not advice.</p></section>
+<p class="rwx-note">The businesses and people in the demo are invented. Tax rates are examples, not advice.</p></section>
 <section class="dm-in dm-other"><h2>Other live demos</h2><div class="dm-cards">${LIST.filter(c => c.url !== url).map(card).join('')}</div></section>
 </main>
 `;

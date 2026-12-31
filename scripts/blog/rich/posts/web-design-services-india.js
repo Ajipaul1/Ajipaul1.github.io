@@ -82,8 +82,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wds-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wds-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a grand blue and cream train crossing the Rajasthan desert at sunrise with a fort on the hill behind it.',
-    caption: 'An AI-made picture. An old railway guard waved trains like this one away for forty years. The short film below is about the day he got in.' },
+    alt: 'A grand blue and cream train crossing the Rajasthan desert at sunrise with a fort on the hill behind it.',
+    caption: ' An old railway guard waved trains like this one away for forty years. The short film below is about the day he got in.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Good web design services give you ten things you can hold in your hand: a page map, designs with your real words, the finished website, pages your staff can change, forms that arrive, search basics, pages everyone can use, the files, a recorded lesson, and a year of care. Ask for a price on each line. A line without a price is a line somebody will argue about later.</p>`,
@@ -150,7 +150,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wds-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-services-india.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. A railway guard waved trains away for forty years and never travelled as a guest. One evening he finds a page he can read. Sample screens close the film.</figcaption>
+  <figcaption>A 42-second film in pictures and music. A railway guard waved trains away for forty years and never travelled as a guest. One evening he finds a page he can read. Sample screens close the film.</figcaption>
 </figure>`,
     },
     {
@@ -207,7 +207,7 @@ ${TOOL}
 
   video: {
     name: 'The guest: a short story about a railway guard',
-    description: 'In 42 seconds, told in AI-made pictures and music: Raghu waved trains away from a small desert station in Rajasthan for forty years and never travelled as a guest. He is old now and small letters are hard for him. In the railway company\'s office, Maya and Leo redesign the website with large, clear pages. One evening Raghu reads it himself and books. The next week the whole platform waves, and this time he is inside. On-screen words: "For forty years he waved it goodbye. He could not read the page. So they made it clear. Good design lets people in." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Raghu waved trains away from a small desert station in Rajasthan for forty years and never travelled as a guest. He is old now and small letters are hard for him. In the railway company\'s office, Maya and Leo redesign the website with large, clear pages. One evening Raghu reads it himself and books. The next week the whole platform waves, and this time he is inside. On-screen words: "For forty years he waved it goodbye. He could not read the page. So they made it clear. Good design lets people in." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/web-design-services-india.mp4',
     poster: IMG + 'wds-video-poster.jpg',
     duration: 'PT42S',
@@ -230,5 +230,5 @@ ${TOOL}
     { label: 'Google, web.dev: Core Web Vitals', url: 'https://web.dev/articles/vitals' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Marudhar Rail is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Marudhar Rail is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

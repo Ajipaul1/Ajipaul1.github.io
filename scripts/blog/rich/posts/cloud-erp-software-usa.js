@@ -24,7 +24,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'us-owner-cloud-erp.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a business owner in a warehouse office looking at one dashboard on a laptop, a tablet and a phone, linked by a cloud',
-    caption: 'An AI-made illustration of the idea: one system in the cloud, reached from a laptop, a tablet and a phone. Real screens of a working system follow below.' },
+    caption: 'The idea: one system in the cloud, reached from a laptop, a tablet and a phone. Real screens of a working system follow below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Cloud ERP software runs your accounting, inventory, orders, purchasing and reporting in one system that lives on a provider's servers and opens in a web browser, so there is no server to keep in your office. For a US business, the right one works out sales tax for every state you sell into, totals 1099 payments at year end, connects to your bank, shows you who can see what, and lets you take your data with you. See it working on data like yours before you sign anything.</p>`,
@@ -221,5 +221,5 @@ module.exports = {
     { label: 'State of California Department of Justice: California Consumer Privacy Act (CCPA)', url: 'https://oag.ca.gov/privacy/ccpa' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labeled as one. The screens and the video show our own live ERP demo with sample data, captured on December 9, 2026; the opening warehouse clip in the video is stock footage from Pexels. US rules are linked to their official sources above. This guide is general information, not tax, accounting or legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens and the video show our own live ERP demo with sample data, captured on December 9, 2026; the opening warehouse clip in the video is stock footage from Pexels. US rules are linked to their official sources above. This guide is general information, not tax, accounting or legal advice.',
 };

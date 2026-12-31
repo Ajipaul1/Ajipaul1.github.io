@@ -32,8 +32,8 @@ module.exports = {
   llms: 'a guide to local SEO services for United States business owners, by a team in Kochi, India with no US office: what local SEO services are; the seven parts of the service and what the owner should receive for each (Business Profile care, pages, details across the web, reviews, local questions, technical health, reporting); a month-by-month plan for the first twelve months; the Business Profile work in detail; how reviews are asked for and answered inside the FTC Consumer Reviews and Testimonials Rule, with the regulator\'s wording; what is done on the website so search engines and AI answers can read the business; what to count each month and where each number comes from; what is usually not included and what nobody can sell; when to do local SEO yourself; three sample screens for a made-up Nashville, Tennessee pet groomer (a twelve-month plan, an honest review request, a profile checkup); and how TechAuditPros works with US businesses online.',
 
   leadPic: { src: IMG + 'lss-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a pet groomer in a blue apron brushing a golden retriever on a grooming table while a couple with two beagles wait at the counter of a bright salon.',
-    caption: 'An AI-made picture of the idea behind this guide: small, steady work, and a neighborhood that finds you. Scroll down for the sample screens.' },
+    alt: 'A pet groomer in a blue apron brushing a golden retriever on a grooming table while a couple with two beagles wait at the counter of a bright salon.',
+    caption: 'An The idea behind this guide: small, steady work, and a neighborhood that finds you. Scroll down for the sample screens.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Local SEO services are the monthly work that helps nearby customers find a business on the map, in search results and in AI answers. A proper service covers seven parts: the Google Business Profile, your pages, your details across the web, reviews, answers to local questions, technical health and a report. The first month fixes what is wrong, months two and three build the base, and the rest of the year keeps it true. Reviews must be asked for honestly, never bought or written, under the FTC rule in effect since October 21, 2024.</p>`,
@@ -144,7 +144,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}lss-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/local-seo-services-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on AI-made scenes: a groomer starts her morning at the counter, greets neighbors and their dogs outside her shop, and brushes a golden retriever while customers wait, as a voice says, "Good local work is small and steady. Month by month, the neighborhood finds you." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on scenes: a groomer starts her morning at the counter, greets neighbors and their dogs outside her shop, and brushes a golden retriever while customers wait, as a voice says, "Good local work is small and steady. Month by month, the neighborhood finds you." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: nothing on these screens is clever. The plan is a list of ordinary jobs in a sensible order, the review card asks everyone the same question, and the checkup finds one small thing to fix. That is what a year of good local work looks like.</p>`,
     },
@@ -228,7 +228,7 @@ module.exports = {
 
   video: {
     name: 'Good local work is small and steady: local SEO services in the US',
-    description: 'In 29 seconds: AI-made scenes of a pet groomer starting her morning at the counter, greeting neighbors and their dogs outside her shop and brushing a golden retriever while customers wait, with the spoken line "Good local work is small and steady. Month by month, the neighborhood finds you." Then three sample screens for a made-up Nashville pet groomer: a twelve-month plan, an honest review request and a profile checkup.',
+    description: 'In 29 seconds: scenes of a pet groomer starting her morning at the counter, greeting neighbors and their dogs outside her shop and brushing a golden retriever while customers wait, with the spoken line "Good local work is small and steady. Month by month, the neighborhood finds you." Then three sample screens for a made-up Nashville pet groomer: a twelve-month plan, an honest review request and a profile checkup.',
     src: '/assets/videos/blog/local-seo-services-usa.mp4',
     poster: IMG + 'lss-video-poster.jpg',
     duration: 'PT29S',
@@ -254,5 +254,5 @@ module.exports = {
     { label: 'Search Console Help: Generative AI performance report (Search)', url: 'https://support.google.com/webmasters/answer/16984139?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on AI-made scenes. Demo Maple Paws Grooming is made up; the sample screens were built by us for this guide on 12 December 2026, and no real business is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Maple Paws Grooming is made up; the sample screens were built by us for this guide on 12 December 2026, and no real business is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
 };

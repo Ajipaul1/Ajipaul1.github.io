@@ -112,8 +112,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eim-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eim-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a navy apron running happily along a canal towpath in a green Yorkshire valley at golden hour with a marigold-yellow tea tin, a colleague a few steps behind her with a cardboard box and an old stone mill in the distance.',
-    caption: 'An AI-made picture. The tea still has to go out on the day the system changes. A good plan makes sure that it does.' },
+    alt: 'A woman in a navy apron running happily along a canal towpath in a green Yorkshire valley at golden hour with a marigold-yellow tea tin, a colleague a few steps behind her with a cardboard box and an old stone mill in the distance.',
+    caption: ' The tea still has to go out on the day the system changes. A good plan makes sure that it does.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP implementation means putting one new system in place of the separate programs and spreadsheets a business runs on. The work has six stages, from mapping how an order flows to switching over. In the UK, let the tax calendar choose the day. Go live on the first day of a VAT period. Send the last VAT return from the old system, usually due one calendar month and 7 days after the period ends. Move payroll between two paydays, and keep the old records readable for at least six years.</p>`,
@@ -215,7 +215,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}eim-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-implementation-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four UK dates for an ERP go-live in 15 seconds: start with a VAT period, send the last old return a month and 7 days later, report pay on or before payday, and keep VAT records for six years. AI made the pictures. The four lines of text are our own.</figcaption>
+  <figcaption>Four UK dates for an ERP go-live in 15 seconds: start with a VAT period, send the last old return a month and 7 days later, report pay on or before payday, and keep VAT records for six years.</figcaption>
 </figure>`,
     },
     {
@@ -282,5 +282,5 @@ ${TOOL}
     { label: 'GOV.UK: Data protection (the data protection principles)', url: 'https://www.gov.uk/data-protection' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Pennine Tea Merchants is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. Demo Pennine Tea Merchants is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
 };

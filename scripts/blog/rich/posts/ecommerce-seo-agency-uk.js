@@ -77,8 +77,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a green jumper running along a Lake District lane at golden hour with a parcel tied in green ribbon, a border collie beside her.',
-    caption: 'An AI-made picture. Carrying the parcel to the van is the easy part. First a buyer has to find the shop.' },
+    alt: 'A woman in a green jumper running along a Lake District lane at golden hour with a parcel tied in green ribbon, a border collie beside her.',
+    caption: ' Carrying the parcel to the van is the easy part. First a buyer has to find the shop.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An ecommerce SEO agency helps an online shop get found in Google and in AI answers, and helps the visit end in an order. Good work is visible: category pages with useful words, product names buyers actually type, sold-out pages that stay open, product data that shows price, stock, delivery and returns, and honest reviews. Ask for a dated list of changes every month. Nobody can guarantee first place, and in the UK fake reviews have been banned since April 2025.</p>`,
@@ -152,7 +152,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}esu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-seo-agency-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four search fixes for UK online shops in 15 seconds: name products the way buyers search, keep sold-out pages open, give Google price, stock and returns, and never use fake reviews. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four search fixes for UK online shops in 15 seconds: name products the way buyers search, keep sold-out pages open, give Google price, stock and returns, and never use fake reviews.</figcaption>
 </figure>`,
     },
     {
@@ -225,5 +225,5 @@ ${TOOL}
     { label: 'Competition and Markets Authority: Fake reviews, CMA208 (April 2025)', url: 'https://www.gov.uk/government/publications/fake-reviews-cma208' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Fellside Throws is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Fellside Throws is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

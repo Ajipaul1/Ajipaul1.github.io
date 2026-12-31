@@ -43,8 +43,8 @@ module.exports = {
   llms: 'how to choose a web design company in Canada, as a decision guide a small-business owner can start this week: a numbered seven-step method (one-page brief, shortlist of three, same brief to each, score the proposals, check the proof, check the contract, decide), what goes in the brief, seven first-call questions with what a good and a weak answer sound like, a proposal scorecard with three gates and seven criteria weighted to 100 (fit with the brief, proof, plan and people, words photos and design, ownership and contract, care after launch, three-year price) and what a low, middle and high score looks like, a worked example with three made-up proposals scoring 46, 82 and 70, a sample scorecard tool for a made-up Saskatoon landscaping company, how to read online reviews (Competition Bureau Canada), how to confirm a company exists (Corporations Canada federal search and Canada\'s Business Registries), who should register the domain (CIRA), assignment versus licence of the design (Canadian Intellectual Property Office), comparing prices fairly including the GST/HST small-supplier rule and input tax credits (Canada Revenue Agency), seven red flags, which kind of company suits trades, shops, clinics, restaurants and professional services, and how TechAuditPros works with Canadian businesses online from Kochi, India.',
 
   leadPic: { src: IMG + 'htc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a work jacket standing in a golden prairie wheat field at sunset, reaching up to an enormous glowing paper lantern while two more lanterns drift away in the sky',
-    caption: 'An AI-made picture, taken from our short film: three big choices in the sky, and one that comes to you. A sample scorecard we filled in for a made-up Saskatoon landscaper follows below.' },
+    alt: 'A woman in a work jacket standing in a golden prairie wheat field at sunset, reaching up to an enormous glowing paper lantern while two more lanterns drift away in the sky',
+    caption: 'From our short film: three big choices in the sky, and one that comes to you. A sample scorecard we filled in for a made-up Saskatoon landscaper follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>How to choose a web design company in Canada, in seven steps:</p>
@@ -149,7 +149,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}htc-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/how-to-choose-a-web-design-company-canada.mp4" type="video/mp4" />
   </video>
-  <figcaption>A short film, about 30 seconds long. First an AI-made scene: in a prairie wheat field at sunset, three enormous glowing paper lanterns float overhead, and the brightest one comes down to the owner's raised hand while a voice says "Big decisions feel heavy, until you see them clearly. Choose the team that lifts you up." Then the three sample screens and our tagline.</figcaption>
+  <figcaption>A short film, about 30 seconds long. First a scene: in a prairie wheat field at sunset, three enormous glowing paper lanterns float overhead, and the brightest one comes down to the owner's raised hand while a voice says "Big decisions feel heavy, until you see them clearly. Choose the team that lifts you up." Then the three sample screens and our tagline.</figcaption>
 </figure>
 <p>The points behind those screens:</p>
 <div class="rwx-tablewrap">
@@ -264,7 +264,7 @@ module.exports = {
 
   video: {
     name: 'See the choice clearly: how to choose a web design company in Canada',
-    description: 'A 29-second film. An AI-made scene in a prairie wheat field at sunset, where three enormous glowing paper lanterns float overhead and the brightest one descends to the owner\'s raised hand, with the spoken line "Big decisions feel heavy, until you see them clearly. Choose the team that lifts you up." and the on-screen words "See the choice clearly." and "Choose the team that lifts you."; then a sample proposal scorecard we made for a made-up Saskatoon landscaping company on a desktop, a tablet and a phone, ending on the TechAuditPros tagline.',
+    description: 'A 29-second film. A scene in a prairie wheat field at sunset, where three enormous glowing paper lanterns float overhead and the brightest one descends to the owner\'s raised hand, with the spoken line "Big decisions feel heavy, until you see them clearly. Choose the team that lifts you up." and the on-screen words "See the choice clearly." and "Choose the team that lifts you."; then a sample proposal scorecard we made for a made-up Saskatoon landscaping company on a desktop, a tablet and a phone, ending on the TechAuditPros tagline.',
     src: '/assets/videos/blog/how-to-choose-a-web-design-company-canada.mp4',
     poster: IMG + 'htc-video-poster.jpg',
     duration: 'PT29S',
@@ -291,5 +291,5 @@ module.exports = {
     { label: 'Canada Revenue Agency: Input tax credits', url: 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/calculate-prepare-report/input-tax-credit.html' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Prairie Landscaping is a made-up business, and Company A, Company B and Company C, their proposals and every score are invented; the sample scorecard, first-call checklist and result screen were designed by us for this guide on 11 December 2026. The criteria and weights are our suggestion, not an official standard. Canadian guidance is quoted word for word from the official sources listed above; none of it is legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Prairie Landscaping is a made-up business, and Company A, Company B and Company C, their proposals and every score are invented; the sample scorecard, first-call checklist and result screen were designed by us for this guide on 11 December 2026. The criteria and weights are our suggestion, not an official standard. Canadian guidance is quoted word for word from the official sources listed above; none of it is legal or tax advice.',
 };

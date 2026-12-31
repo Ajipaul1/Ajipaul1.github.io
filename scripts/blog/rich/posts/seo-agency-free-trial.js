@@ -68,8 +68,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sft-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sft-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a founder in a tailored deep teal suit and a warm orange scarf running towards a very low camera on a moorland lane at golden hour, her long shadow reaching the lens, with a Yorkshire stone town and green hills small and far behind.',
-    caption: 'An AI-made picture. Two weeks is long enough to see how an agency works. It is not long enough for anybody to promise a ranking.' },
+    alt: 'A founder in a tailored deep teal suit and a warm orange scarf running towards a very low camera on a moorland lane at golden hour, her long shadow reaching the lens, with a Yorkshire stone town and green hills small and far behind.',
+    caption: ' Two weeks is long enough to see how an agency works. It is not long enough for anybody to promise a ranking.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Yes. A few SEO agencies offer a free trial with real SEO work, not only an audit, and TechAuditPros is one. For 14 days our team works on your website: keyword research for your business and your cities, fixes on up to 3 key pages, up to 5 backlinks from real websites that fit your business, a Google Business Profile check and a 6-month plan. No card. No passwords. You keep the work. It is for businesses with a live website in the USA, the UK, Canada, the UAE or Australia. Ten places a month.</p>`,
@@ -148,7 +148,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}sft-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-agency-free-trial.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you accept a free SEO trial, in 15 seconds: the work list, real changes, no card and no passwords, and keeping the work. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you accept a free SEO trial, in 15 seconds: the work list, real changes, no card and no passwords, and keeping the work.</figcaption>
 </figure>`,
     },
     {
@@ -223,5 +223,5 @@ ${TOOL}
     { label: 'Google Business Profile Help: Business Profile third-party policies', url: 'https://support.google.com/business/answer/7353941' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Marigold Lane Flowers is invented, and so are the numbers on its screens. The trial and the monthly prices are our own offer, as published on our trial page and price pages. This is general information, not legal advice for your case. Checked on 24 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Marigold Lane Flowers is invented, and so are the numbers on its screens. The trial and the monthly prices are our own offer, as published on our trial page and price pages. This is general information, not legal advice for your case. Checked on 24 December 2026.',
 };

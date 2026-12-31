@@ -8,7 +8,7 @@
 const IMG = '/assets/images/blog/custom-erp-software-usa/';
 // Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford custom software: a trailer manufacturer in Elkhart, Indiana, with a plant, an office and staff. Reference photos of Elkhart trailer plants looked at first.
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}ceu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}ceu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const CLAUSES = [
   ['The copyright', 'A written transfer of the copyright in the code written for you, signed by the developer.', 'Without it, the developer stays the owner of what they wrote.'],
@@ -85,8 +85,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ceu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ceu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of the owner of a trailer manufacturer in Elkhart, Indiana, in a grey work shirt and safety glasses, pointing to a weld on a half-built steel trailer frame beside his operations manager, who holds a clipboard, more frames in a row behind them.',
-    caption: 'An AI-made picture. Their plant, their stock, their way of working. Software built for one business should belong to that business too.' },
+    alt: 'The owner of a trailer manufacturer in Elkhart, Indiana, in a grey work shirt and safety glasses, pointing to a weld on a half-built steel trailer frame beside his operations manager, who holds a clipboard, more frames in a row behind them.',
+    caption: ' Their plant, their stock, their way of working. Software built for one business should belong to that business too.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>In the United States, paying an outside company to write custom ERP software does not by itself make you the owner of the code. The U.S. Copyright Office explains that a commissioned work is "made for hire" only if it falls within nine listed categories, and computer programs are not named among them. So ask for a written transfer of the copyright, signed by the developer, before work starts, together with the source code and the accounts in your name.</p>`,
@@ -101,7 +101,7 @@ module.exports = {
 <li><strong>You order it from outside, and four tests are all met.</strong> The work must fall within one of nine categories listed in the law, there must be a written agreement, the agreement must say the work is made for hire, and all parties must sign it.</li>
 </ul>
 <p>The nine categories are: a contribution to a collective work, part of a motion picture or other audiovisual work, a translation, a supplementary work, a compilation, an instructional text, a test, answer material for a test, and an atlas. Computer programs are not named in that list. The Copyright Office adds that a work which fails any of the tests is not a work made for hire.</p>
-${fig(3, 'AI-made picture of the owner of the trailer plant unlocking the side door of the plant in the early morning, a ring of keys in his hand.', 'The keys in his own hand. With software, the keys are the copyright, the source code and the accounts.')}
+${fig(3, 'The owner of the trailer plant unlocking the side door of the plant in the early morning, a ring of keys in his hand.', 'The keys in his own hand. With software, the keys are the copyright, the source code and the accounts.')}
 <p>So what moves the ownership to you? A transfer. Section 204(a) of the Copyright Act says a transfer of copyright ownership is not valid unless it is</p>
 <blockquote><p>in writing and signed by the owner of the rights conveyed</p></blockquote>
 <p>In plain words: "we paid for it" is not enough. Ask for a signed, written transfer of the copyright in the code written for you. This page is general information, not legal advice, so have a US attorney read the contract before you sign.</p>
@@ -110,7 +110,7 @@ ${fig(3, 'AI-made picture of the owner of the trailer plant unlocking the side d
     {
       id: 'in-writing', toc: 'Seven points in writing', h2: 'What should a custom ERP contract say?',
       html: `
-${fig(5, 'AI-made picture of the owner signing a printed agreement at the table in the plant office, his operations manager beside him and an open laptop on the table.', 'The agreement comes before the code. Seven points, signed, on the table.')}
+${fig(5, 'The owner signing a printed agreement at the table in the plant office, his operations manager beside him and an open laptop on the table.', 'The agreement comes before the code. Seven points, signed, on the table.')}
 <p>Seven points. Ask every developer for them, in writing, before any work begins. A good developer will not be surprised by any of them.</p>
 <div class="rwx-tablewrap">
 <table class="rwx-table">
@@ -125,7 +125,7 @@ ${clauseRows}
     {
       id: 'build-or-buy', toc: 'Build or buy', h2: 'When is custom ERP software the right choice?',
       html: `
-${fig(2, 'AI-made picture of a welder in a mask and gloves welding the steel frame of a trailer on the plant floor, a printed drawing clipped to a stand beside him.', 'A trailer built to one customer\'s drawing. Custom software is the same idea: made to fit one business.')}
+${fig(2, 'A welder in a mask and gloves welding the steel frame of a trailer on the plant floor, a printed drawing clipped to a stand beside him.', 'A trailer built to one customer\'s drawing. Custom software is the same idea: made to fit one business.')}
 <p>Not always. A packaged product is usually quicker to start, and it is the right choice when your work is like everybody else's. Custom software earns its cost when your way of working is the reason customers choose you, and no product fits it.</p>
 <p>Answer these six lines honestly. Four are about fit. Two are about whether your business is ready for any new system.</p>
 ${TOOL}
@@ -156,7 +156,7 @@ ${TOOL}
 <p>TechAuditPros is based in Kochi, Kerala, India. We have no office in the United States, and we say so plainly. We work with US businesses online, by video call, WhatsApp and email. The same team builds websites and business software.</p>
 <p>We start with questions about how you work, then send a written plan with a price. You can see working systems before you talk to us: the <a href="/demo/">live demos</a> include a <a href="/demo/tyre-erp/">tire distributor ERP</a> you can click through. Our page on <a href="/us/erp/">custom ERP software development for US businesses</a> sets out what we build, and you can ask for <a href="/erp-free-trial/">a two-week trial of the software</a> before you decide. Your accounts stay in your name, and we are added as users.</p>
 <p>Put the seven points above to us, as you would to anybody. If you are still choosing between hosted and installed systems, read our guide to <a href="/blog/cloud-erp-software-usa/">cloud ERP software in the USA</a>.</p>
-${fig(4, 'AI-made picture of the owner standing in the yard of the plant beside a row of finished trailers, reading a message on his phone.', 'Between two jobs on the floor, a message from our team in Kochi. Most of the work together happens like this.')}
+${fig(4, 'The owner standing in the yard of the plant beside a row of finished trailers, reading a message on his phone.', 'Between two jobs on the floor, a message from our team in Kochi. Most of the work together happens like this.')}
 {{CTA}}`,
     },
   ],
@@ -189,5 +189,5 @@ ${fig(4, 'AI-made picture of the owner standing in the yard of the plant beside 
     { label: 'Streamlined Sales Tax Governing Board: Remote Seller State Guidance', url: 'https://www.streamlinedsalestax.org/for-businesses/remote-seller-faqs/remote-seller-state-guidance' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the Elkhart trailer manufacturer is an example, not a client. The copyright points come from the U.S. Copyright Office and the record periods from the Internal Revenue Service. This is general information, not legal or tax advice. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The Elkhart trailer manufacturer is an example, not a client. The copyright points come from the U.S. Copyright Office and the record periods from the Internal Revenue Service. This is general information, not legal or tax advice. Checked on 28 December 2026.',
 };

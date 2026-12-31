@@ -7,7 +7,7 @@
 // the meeting, the demo in the warehouse, the written plan, the signing.
 const IMG = '/assets/images/blog/erp-software-development-company-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}edi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}edi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const CHECKS = [
   'They asked how your business runs before they spoke about price.',
@@ -68,8 +68,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'edi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'edi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a cream Kerala kasavu saree with a broad gold border, jhumka earrings and jasmine in her hair, laughing as she points at a wall screen showing coloured boxes joined by arrows, while three software developers with laptops listen at a glass table, with palm trees and backwaters outside.',
-    caption: 'An AI-made picture. The first meeting should be about how your business runs. The boxes and arrows are your work, not their product.' },
+    alt: 'A young woman in a cream Kerala kasavu saree with a broad gold border, jhumka earrings and jasmine in her hair, laughing as she points at a wall screen showing coloured boxes joined by arrows, while three software developers with laptops listen at a glass table, with palm trees and backwaters outside.',
+    caption: ' The first meeting should be about how your business runs. The boxes and arrows are your work, not their product.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Choose an ERP software development company in India by what it does before you pay. A good one asks how your business runs, lets you click a working system, sends a written plan in priced parts, and signs a paper that gives you the copyright in the code. That last point matters: under the Copyright Act, 1957, the software company is the first owner of what its staff write, and an assignment to you is valid only in writing and signed. Use the ten checks below and count the score.</p>`,
@@ -94,7 +94,7 @@ module.exports = {
     {
       id: 'checks', toc: 'Ten checks', h2: 'Which ten checks tell you an ERP developer can be trusted?',
       html: `
-${fig(2, 'AI-made picture of the same woman in her own warehouse between tall shelves of boxed stock, laughing as she tries a system on a tablet, while a young software developer beside her points at the shelves and a warehouse worker behind them lifts a carton.', 'Check two: a working system in your own hands, in your own warehouse, before any quote.')}
+${fig(2, 'The same woman in her own warehouse between tall shelves of boxed stock, laughing as she tries a system on a tablet, while a young software developer beside her points at the shelves and a warehouse worker behind them lifts a carton.', 'Check two: a working system in your own hands, in your own warehouse, before any quote.')}
 <p>Tick each point the company has already met. Not what it promises to do later: what it has done so far.</p>
 ${TOOL}
 <p>Checks 1 to 4 show how the company works. Checks 5 to 8 decide whether the system is yours. Checks 9 and 10 are the two places where Indian rules reach inside the software, and the next section explains them.</p>`,
@@ -116,7 +116,7 @@ ${TOOL}
 </tbody>
 </table>
 </div>
-${fig(3, 'AI-made picture of the same woman seated at a desk in the software office beside a young woman developer, both looking at a printed plan she holds, laughing, with a second developer leaning in and two monitors turned away from the camera.', 'A written plan, in parts, each with its own price. If it is not on paper, it was not promised.')}
+${fig(3, 'The same woman seated at a desk in the software office beside a young woman developer, both looking at a printed plan she holds, laughing, with a second developer leaning in and two monitors turned away from the camera.', 'A written plan, in parts, each with its own price. If it is not on paper, it was not promised.')}
 <p>This is general information, not legal advice. Before you sign, have a lawyer read the assignment clause. It is one page, and it decides who owns the system your business runs on.</p>`,
     },
     {
@@ -141,7 +141,7 @@ ${fig(3, 'AI-made picture of the same woman seated at a desk in the software off
 <li><strong>One contract for everything.</strong> Large systems that are built and paid for in one piece are the ones that fail.</li>
 <li><strong>"We do not need to write that down."</strong> You do.</li>
 </ul>
-${fig(4, 'AI-made picture of the same woman shaking hands across a table with the lead of the software team, a signed paper agreement and a pen on the table between them, while two developers behind them smile and clap.', 'The handshake comes after the paper, not in place of it.')}`,
+${fig(4, 'The same woman shaking hands across a table with the lead of the software team, a signed paper agreement and a pen on the table between them, while two developers behind them smile and clap.', 'The handshake comes after the paper, not in place of it.')}`,
     },
     {
       id: 'our-work', toc: 'How we work', h2: 'ERP software development company in India: how TechAuditPros works',
@@ -179,5 +179,5 @@ ${fig(4, 'AI-made picture of the same woman shaking hands across a table with th
     { label: 'Press Information Bureau, Government of India: DPDP Rules, 2025 notified', url: 'https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The ownership rules come from the Copyright Act, 1957 as published by the Copyright Office, the audit trail rule from the journal of the Institute of Chartered Accountants of India, the data protection rule from the Act as published by the Ministry of Electronics and Information Technology, and its dates from the Press Information Bureau. This is general information, not legal advice, so have a lawyer read your contract. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The ownership rules come from the Copyright Act, 1957 as published by the Copyright Office, the audit trail rule from the journal of the Institute of Chartered Accountants of India, the data protection rule from the Act as published by the Ministry of Electronics and Information Technology, and its dates from the Press Information Bureau. This is general information, not legal advice, so have a lawyer read your contract. Checked on 29 December 2026.',
 };

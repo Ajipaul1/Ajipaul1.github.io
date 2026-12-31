@@ -68,8 +68,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ewm-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ewm-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a very large warehouse near Mumbai in the festival rush, with conveyor belts full of parcels and two managers walking through the middle.',
-    caption: 'An AI-made picture of a festival week. Somewhere on these shelves is one red sari, and the short film below is about the person who is looking for it.' },
+    alt: 'A very large warehouse near Mumbai in the festival rush, with conveyor belts full of parcels and two managers walking through the middle.',
+    caption: 'An A festival week. Somewhere on these shelves is one red sari, and the short film below is about the person who is looking for it.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>For ecommerce website development in Mumbai, choose a company that starts with your stock, not with your home page. The website, the warehouse and the billing should share one live count, so the last piece is never sold twice. The store must also show the details Indian consumer rules ask for, never keep card numbers, and print the right GST on every bill. Rehearse it all before the festival rush.</p>`,
@@ -122,7 +122,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}ewm-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-website-development-mumbai.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. A mother in Mumbai once sold her wedding sari to pay for school. Years later her daughter finds the same one in an online store, with one piece left. Sample screens close the film.</figcaption>
+  <figcaption>A 42-second film in pictures and music. A mother in Mumbai once sold her wedding sari to pay for school. Years later her daughter finds the same one in an online store, with one piece left. Sample screens close the film.</figcaption>
 </figure>`,
     },
     {
@@ -216,7 +216,7 @@ ${TOOL}
 
   video: {
     name: 'One left: a short story about a red sari',
-    description: 'In 42 seconds, told in AI-made pictures and music: in Mumbai, Lakshmi sells her red wedding sari so that her little girl Asha can go to a good school. Twenty years later Asha is an airline captain. One night at the airport she sees the same sari in an online store, with one piece left. In a huge warehouse in the festival rush, Maya and Leo find it on its shelf, exactly where the screen says. On Diwali morning Lakshmi opens the box. On-screen words: "She sold her wedding sari for a school bag. Years later: one left. And it was really there. One left. One very big day." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: in Mumbai, Lakshmi sells her red wedding sari so that her little girl Asha can go to a good school. Twenty years later Asha is an airline captain. One night at the airport she sees the same sari in an online store, with one piece left. In a huge warehouse in the festival rush, Maya and Leo find it on its shelf, exactly where the screen says. On Diwali morning Lakshmi opens the box. On-screen words: "She sold her wedding sari for a school bag. Years later: one left. And it was really there. One left. One very big day." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/ecommerce-website-development-mumbai.mp4',
     poster: IMG + 'ewm-video-poster.jpg',
     duration: 'PT42S',
@@ -238,5 +238,5 @@ ${TOOL}
     { label: 'GST Council: questions and answers on the rate changes of 22 September 2025', url: 'https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Utsav Silks is invented. This is general information, not legal or tax advice for your case. Checked on 15 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Utsav Silks is invented. This is general information, not legal or tax advice for your case. Checked on 15 December 2026.',
 };

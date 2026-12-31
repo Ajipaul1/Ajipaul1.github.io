@@ -32,8 +32,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lla-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lla-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a surf instructor in a navy rash vest standing beside a row of upright surfboards at sunset, smiling out at the sea while children run along the sand behind her.',
-    caption: 'An AI-made picture of the idea behind this guide: the right people found her today. Scroll down for the sample screens and a short film.' },
+    alt: 'A surf instructor in a navy rash vest standing beside a row of upright surfboards at sunset, smiling out at the sea while children run along the sand behind her.',
+    caption: 'An The idea behind this guide: the right people found her today. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>LLM SEO is the work of helping large language models, the engines behind ChatGPT, Gemini, Copilot and Google's AI features, describe your business correctly and name it when it fits. For an Australian small business it comes down to five steps: write one page of plain facts, make every profile and listing agree with it, repeat the key facts in structured data, answer real customer questions on your pages, and check each month what the assistants say. Most wrong answers come from details that disagree, and those are yours to fix.</p>`,
@@ -164,7 +164,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}lla-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/llm-seo-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music. A surf instructor waits on an empty beach. A father searches on his phone for his daughter, they walk down through the dunes, and she stands up on a wave for the first time. It closes with three sample screens that show the work behind a moment like that: the facts check, the fix log and a search results chart for a made-up business. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music. A surf instructor waits on an empty beach. A father searches on his phone for his daughter, they walk down through the dunes, and she stands up on a wave for the first time. It closes with three sample screens that show the work behind a moment like that: the facts check, the fix log and a search results chart for a made-up business. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice on the first screen: the website was right about almost everything. The wrong AI answers traced back to the profile and one old listing. That is the usual pattern, and it is good news, because those are quick to fix.</p>`,
     },
@@ -219,7 +219,7 @@ module.exports = {
 
   video: {
     name: 'Be the answer: a short story for Australian business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a surf instructor waits on an empty beach at dawn, a father searches on his phone for his daughter, they walk down through the dunes, and the girl stands up on a wave for the first time while her father cheers. On-screen words: "Some days, nobody comes. Then someone asks. And the answer is you. Be the answer." Three sample screens then show the work behind the story: a facts check, a fix log and a sample search results chart for a made-up business. It ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a surf instructor waits on an empty beach at dawn, a father searches on his phone for his daughter, they walk down through the dunes, and the girl stands up on a wave for the first time while her father cheers. On-screen words: "Some days, nobody comes. Then someone asks. And the answer is you. Be the answer." Three sample screens then show the work behind the story: a facts check, a fix log and a sample search results chart for a made-up business. It ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/llm-seo-australia.mp4',
     poster: IMG + 'lla-video-poster.jpg',
     duration: 'PT42S',
@@ -243,5 +243,5 @@ module.exports = {
     { label: 'OpenAI: Overview of OpenAI Crawlers', url: 'https://developers.openai.com/api/docs/bots' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Tidewater Surf School is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its details are invented to show the method. Quotes from Google and OpenAI were checked against their pages on 11 December 2026. This guide is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Tidewater Surf School is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its details are invented to show the method. Quotes from Google and OpenAI were checked against their pages on 11 December 2026. This guide is general information, not legal advice.',
 };

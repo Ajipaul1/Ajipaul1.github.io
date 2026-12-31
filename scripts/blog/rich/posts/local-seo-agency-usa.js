@@ -33,8 +33,8 @@ module.exports = {
   llms: 'a guide to picking and working with a local SEO agency for United States business owners, by a team in Kochi, India with no US office: what a local SEO agency is and the three places local searches are answered (map results, ordinary results, AI answers); how Google chooses local results, in its own words (relevance, distance, prominence) and what an agency can and cannot change; the work an agency does week to week; seven questions that test local skill, with good and weak answers; what stays the same and what is kept separate when a business has several locations, with Google Business Profile guidelines quoted; tactics to refuse (extra words in the business name, addresses where the business is not, bought or rewarded reviews) with the Google and FTC rule behind each; contract terms that matter (profile ownership, phone numbers, scope per location, handover); the owner\'s part in the monthly work; whether the agency has to be nearby; three sample screens for a made-up Sacramento, California barbershop with three shops; and how TechAuditPros works with US businesses online.',
 
   leadPic: { src: IMG + 'lsa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a barber in his sixties finishing a haircut for a smiling customer in the chair while a woman in a camel coat waits by the front window, with an autumn street outside.',
-    caption: 'An AI-made picture of the idea behind this guide: be the shop your neighbors find and walk into. Scroll down for the sample screens.' },
+    alt: 'A barber in his sixties finishing a haircut for a smiling customer in the chair while a woman in a camel coat waits by the front window, with an autumn street outside.',
+    caption: 'An The idea behind this guide: be the shop your neighbors find and walk into. Scroll down for the sample screens.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A local SEO agency helps a business show up when nearby people search: on the map, in the ordinary results and in AI answers. Pick one that can explain how local results work, keeps your Google Business Profile in your name, treats each location as its own place with its own page and details, and puts the monthly work in writing. Refuse anything that bends Google's rules or the FTC's rule on reviews, because the risk lands on your business, not on the agency.</p>`,
@@ -160,7 +160,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}lsa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/local-seo-agency-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on AI-made scenes: a neighbor on the sidewalk looks up from her phone, a barber welcomes a couple at his door, and a haircut is under way inside, while a voice says, "Your neighbors are already looking. Be the place the path leads to." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on scenes: a neighbor on the sidewalk looks up from her phone, a barber welcomes a couple at his door, and a haircut is under way inside, while a voice says, "Your neighbors are already looking. Be the place the path leads to." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: the name is identical on all three shops, and almost everything else is different. The mistakes on the first screen are ordinary ones, an old phone number and holiday hours nobody updated. They are exactly what a monthly check is for.</p>`,
     },
@@ -230,7 +230,7 @@ module.exports = {
 
   video: {
     name: 'Your neighbors are already looking: picking a local SEO agency in the US',
-    description: 'In 29 seconds: AI-made scenes of a neighbor looking up from her phone on the sidewalk, a barber welcoming a couple at his door and a haircut under way inside, with the spoken line "Your neighbors are already looking. Be the place the path leads to." Then three sample screens for a made-up Sacramento barbershop with three shops: a details check for every shop, a location page for one shop and that shop\'s monthly report.',
+    description: 'In 29 seconds: scenes of a neighbor looking up from her phone on the sidewalk, a barber welcoming a couple at his door and a haircut under way inside, with the spoken line "Your neighbors are already looking. Be the place the path leads to." Then three sample screens for a made-up Sacramento barbershop with three shops: a details check for every shop, a location page for one shop and that shop\'s monthly report.',
     src: '/assets/videos/blog/local-seo-agency-usa.mp4',
     poster: IMG + 'lsa-video-poster.jpg',
     duration: 'PT29S',
@@ -255,5 +255,5 @@ module.exports = {
     { label: 'FTC\'s Endorsement Guides: What People Are Asking', url: 'https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on AI-made scenes. Demo Oak Street Barbers and its three shops are made up; the sample screens were built by us for this guide on 12 December 2026, and no real business or agency is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Oak Street Barbers and its three shops are made up; the sample screens were built by us for this guide on 12 December 2026, and no real business or agency is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
 };

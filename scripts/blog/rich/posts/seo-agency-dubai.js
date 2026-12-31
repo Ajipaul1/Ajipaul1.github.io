@@ -83,8 +83,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'sad-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'sad-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a man in his forties in a sand-coloured linen suit, a turquoise shirt and a terracotta pocket square, running towards the camera along an open beach walk in Dubai at golden hour, with a calm sea and tall glass towers far behind.',
-    caption: 'An AI-made picture. With the agreement settled, an owner can run at his own business and leave the search work in safe hands.' },
+    alt: 'A man in his forties in a sand-coloured linen suit, a turquoise shirt and a terracotta pocket square, running towards the camera along an open beach walk in Dubai at golden hour, with a calm sea and tall glass towers far behind.',
+    caption: ' With the agreement settled, an owner can run at his own business and leave the search work in safe hands.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Before you hire an SEO agency in Dubai, read the agreement for eight clauses: your accounts stay in your name, a list of who has access, one report a month, a notice period, who writes and who approves, rules on links, a handover when you leave, and what the fee covers. Then expect three stages: days 1 to 30 for reading and planning, days 31 to 60 for repairs, and days 61 to 90 for new pages and a review. Google's own advice is to walk away from anybody who guarantees first place.</p>`,
@@ -174,7 +174,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}sad-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/seo-agency-dubai.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you sign with an SEO agency in Dubai, in 15 seconds: keep every account in your name, give reading access first, rule out bought links, and plan days 1 to 90. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you sign with an SEO agency in Dubai, in 15 seconds: keep every account in your name, give reading access first, rule out bought links, and plan days 1 to 90.</figcaption>
 </figure>`,
     },
     {
@@ -243,5 +243,5 @@ ${TOOL}
     { label: 'TDRA, .ae Domain Administration: .aeDA policies', url: 'https://tdra.gov.ae/en/aeda/ae-policies' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Marina Bakehouse is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Marina Bakehouse is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
 };

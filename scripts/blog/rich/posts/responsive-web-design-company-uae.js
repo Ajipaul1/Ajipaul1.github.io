@@ -23,7 +23,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'uae-owner-three-screens.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a business owner in a Gulf city office looking at one website on a laptop, a tablet and a phone',
-    caption: 'An illustration of the idea, made with an AI image tool: one website, rearranged for a laptop, a tablet and a phone. The real screens are in the section below.' },
+    caption: 'The idea in one picture: one website, rearranged for a laptop, a tablet and a phone. The real screens are in the section below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A responsive web design company builds one website that rearranges itself to fit every screen, from a 390-pixel phone to a wide desktop monitor, with no separate mobile site. In the UAE, pick a company that can show you its own work on a real phone, plans Arabic right-to-left layouts from the start, commits to Google's speed targets in writing, and makes you the owner of the domain, the code and the hosting account.</p>`,
@@ -190,5 +190,5 @@ module.exports = {
     { label: 'TDRA: .ae Domain Administration', url: 'https://tdra.gov.ae/en/aeda' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one. The screenshots and the video show a real website we built, captured on 9 December 2026. Rules and thresholds are linked to their official sources above.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screenshots and the video show a real website we built, captured on 9 December 2026. Rules and thresholds are linked to their official sources above.',
 };

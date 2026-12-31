@@ -86,8 +86,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'emu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'emu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a forest green work jacket running along a moorland path on Dartmoor at golden hour with a copper lamp in her hands, a colleague in a copper-coloured jumper running a step behind.',
-    caption: 'An AI-made picture. Carrying the lamp to the customer takes an evening. The record of how it was made has to be there for years.' },
+    alt: 'A woman in a forest green work jacket running along a moorland path on Dartmoor at golden hour with a copper lamp in her hands, a colleague in a copper-coloured jumper running a step behind.',
+    caption: ' Carrying the lamp to the customer takes an evening. The record of how it was made has to be there for years.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Manufacturing ERP software is one system that records every job in a factory: the bill of materials, purchasing, stock and batches, production orders, quality checks, costing and despatch. In the UK those records also answer the rules. Technical documentation for UKCA or CE marked products is typically kept for 10 years after each item goes on the market. Consumer goods carry a product reference or batch where that is reasonable. Year-end stock counts and invoices are kept for six years or more. Begin with the module that cures your worst daily problem.</p>`,
@@ -174,7 +174,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}emu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-software-for-manufacturing-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four record rules for UK factories in 15 seconds: keep the technical file, mark the batch on the product, log every safety complaint, and keep the year-end stock count. AI made the scenes, and we wrote the words.</figcaption>
+  <figcaption>Four record rules for UK factories in 15 seconds: keep the technical file, mark the batch on the product, log every safety complaint, and keep the year-end stock count.</figcaption>
 </figure>`,
     },
     {
@@ -244,5 +244,5 @@ ${TOOL}
     { label: 'Department for Business and Trade: Made Smarter Adoption, impact and process evaluation (30 July 2026)', url: 'https://www.gov.uk/government/publications/made-smarter-adoption-impact-and-process-evaluation' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Tamar Lamp Works is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company ourselves, with the help of AI tools. Demo Tamar Lamp Works is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

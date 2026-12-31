@@ -37,7 +37,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'ec-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling coffee roaster in an apron packing plain coffee bags into delivery boxes on a timber bench in a small Hobart roastery, with shelves of coffee bags behind',
-    caption: 'An AI-made illustration: the orders came in overnight, and they are packed before the courier calls. A sample online store we built follows below.' },
+    caption: 'The orders came in overnight, and they are packed before the courier calls. A sample online store we built follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Start with how you sell, not with the software. A hosted store builder suits most small shops; open-source, headless or fully custom builds suit bigger or unusual ones. Put your effort into clear product pages, a short checkout and accurate stock. In Australia, show the total price including GST and any compulsory charges, do not add card surcharges (not allowed since 1 October 2026), let your payment provider handle card data under PCI DSS, and write a returns page that respects the consumer guarantees. Test every order path on a phone before launch.</p>`,
@@ -91,7 +91,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}ec-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-website-development-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 30 seconds. It opens on an AI-made scene at dusk: plain coffee bags lift off the shelves of a small roastery and fly out of the door like a flock of birds over a harbour town, and one lands gently on a doorstep, with the captions "Shop closes at five?" and "Your online store doesn't." It then shows the sample store on a desktop, a tablet and a phone.</figcaption>
+  <figcaption>About 30 seconds. It opens on a scene at dusk: plain coffee bags lift off the shelves of a small roastery and fly out of the door like a flock of birds over a harbour town, and one lands gently on a doorstep, with the captions "Shop closes at five?" and "Your online store doesn't." It then shows the sample store on a desktop, a tablet and a phone.</figcaption>
 </figure>
 <p>Hold any proposal up against these screens. Where is the delivery estimate? Where is the stock count? Does the shopper see the full total before the pay button?</p>`,
     },
@@ -267,7 +267,7 @@ module.exports = {
 
   video: {
     name: 'Shop closes at five? Your online store doesn\'t: ecommerce for Australian businesses',
-    description: 'A 30-second film. An AI-made opening scene at dusk shows plain coffee bags lifting off the shelves of a small roastery and flying out of the door like a flock of birds over a harbour city, landing gently on doorsteps, with the captions "Shop closes at five?" and "Your online store doesn\'t.", then a sample online store we built for a made-up Hobart coffee roaster on a desktop, a tablet and a phone.',
+    description: 'A 30-second film. A opening scene at dusk shows plain coffee bags lifting off the shelves of a small roastery and flying out of the door like a flock of birds over a harbour city, landing gently on doorsteps, with the captions "Shop closes at five?" and "Your online store doesn\'t.", then a sample online store we built for a made-up Hobart coffee roaster on a desktop, a tablet and a phone.',
     src: '/assets/videos/blog/ecommerce-website-development-australia.mp4',
     poster: IMG + 'ec-video-poster.jpg',
     duration: 'PT29S',
@@ -297,5 +297,5 @@ module.exports = {
     { label: 'Consumer Affairs Victoria: Products missing or damaged in transit', url: 'https://www.consumer.vic.gov.au/shopping/refunds-and-returns/problems-with-a-product/items-missing-or-damaged-in-transit' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Coffee Roasters is a made-up business; its sample online store was built by us for this guide on 10 December 2026, and its names, orders and figures are invented. Australian rules are linked to their official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Coffee Roasters is a made-up business; its sample online store was built by us for this guide on 10 December 2026, and its names, orders and figures are invented. Australian rules are linked to their official sources above; this guide is not legal or tax advice.',
 };

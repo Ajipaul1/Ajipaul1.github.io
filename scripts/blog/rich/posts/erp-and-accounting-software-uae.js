@@ -67,8 +67,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eau-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eau-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a chocolate maker and her colleague laughing over a tablet beside shelves of gift boxes.',
-    caption: 'An AI-made picture of the idea behind this guide: the craft gets your best hours, and the numbers look after themselves. Scroll down for the sample screens and a short film.' },
+    alt: 'A chocolate maker and her colleague laughing over a tablet beside shelves of gift boxes.',
+    caption: 'An The idea behind this guide: the craft gets your best hours, and the numbers look after themselves. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Choose accounting software if you mainly need invoices, expenses, bank records and VAT figures. Choose an ERP if the same order is typed more than once, or if stock, buying, production or several branches have to agree with the accounts. Many UAE businesses use both: the ERP runs the work and passes finished entries to the accounting software. Either way, from 2027 most invoices between UAE businesses must travel as structured data through an accredited provider, so ask about that before you buy.</p>`,
@@ -132,7 +132,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}eau-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-and-accounting-software-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music: a chocolate maker works late over her papers, Maya and Leo choose her chocolates for their wedding, and this time everything is ready. It ends with three sample screens of the work behind a day like that. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music: a chocolate maker works late over her papers, Maya and Leo choose her chocolates for their wedding, and this time everything is ready. It ends with three sample screens of the work behind a day like that. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>Look at the right-hand side of the first screen. Four things need the owner, and nobody had to go looking for them. That short list is the part of an ERP people miss most when it is gone. If you would like to press the buttons yourself, our <a href="/demo/tyre-erp/">live demo</a> is a working ERP for a tyre business, with sample data and no sign-up.</p>`,
     },
@@ -269,7 +269,7 @@ ${DATES}
 
   video: {
     name: 'Run smarter: a short story for UAE business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a chocolate maker in Abu Dhabi works late over her papers, Maya and Leo choose her chocolates for their wedding, and this time everything is ready, so she is there to enjoy the evening with her family. On-screen words: "Some nights, the numbers keep you late. Then a big order arrives. This time, everything is ready. Run smarter." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a chocolate maker in Abu Dhabi works late over her papers, Maya and Leo choose her chocolates for their wedding, and this time everything is ready, so she is there to enjoy the evening with her family. On-screen words: "Some nights, the numbers keep you late. Then a big order arrives. This time, everything is ready. Run smarter." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/erp-and-accounting-software-uae.mp4',
     poster: IMG + 'eau-video-poster.jpg',
     duration: 'PT42S',
@@ -299,5 +299,5 @@ ${DATES}
     { label: 'UAE government portal: Payment of wages', url: 'https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/payment-of-wages' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Mangrove Chocolate House is made up, and the screens are samples we built. The e-invoicing dates and fines were read in the decisions published by the UAE Ministry of Finance, on 15 December 2026. This guide is not tax, legal or accounting advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Mangrove Chocolate House is made up, and the screens are samples we built. The e-invoicing dates and fines were read in the decisions published by the UAE Ministry of Finance, on 15 December 2026. This guide is not tax, legal or accounting advice.',
 };

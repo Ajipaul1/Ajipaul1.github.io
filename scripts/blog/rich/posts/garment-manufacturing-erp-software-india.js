@@ -7,7 +7,7 @@
 // Four pictures, no film (owner's rule of 28 Dec 2026). Every picture shows the topic: the factory, the cloth, the bundles.
 const IMG = '/assets/images/blog/garment-manufacturing-erp-software-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}gmi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}gmi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const CSS = `
 <style>
@@ -86,8 +86,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'gmi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'gmi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in an emerald green silk saree with a gold border, gold jhumka earrings and jasmine in her hair, walking and laughing between two rows of sewing machines in a bright garment factory, a tablet in her hand, with tall stacks of colourful fabric rolls and workers at the machines behind her.',
-    caption: 'An AI-made picture. The owner, the machines and the cloth: a garment system has to know all three.' },
+    alt: 'A young woman in an emerald green silk saree with a gold border, gold jhumka earrings and jasmine in her hair, walking and laughing between two rows of sewing machines in a bright garment factory, a tablet in her hand, with tall stacks of colourful fabric rolls and workers at the machines behind her.',
+    caption: ' The owner, the machines and the cloth: a garment system has to know all three.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Garment manufacturing ERP software is one system that follows a style from the buyer's order to the packed carton: fabric by the roll, cutting by the bundle, stitching by the line, job work by the challan and dispatch by size and colour. General ERP software usually fails on two things a garment unit lives on: the sizes and colours of every style, and the cloth that is out with job workers. In India the system must also remember the GST rule that inputs sent for job work are brought back within one year.</p>`,
@@ -103,7 +103,7 @@ module.exports = {
 <li><strong>Each size eats a different amount.</strong> An extra large uses more cloth than a small, so the cloth needed depends on the size mix of the order.</li>
 <li><strong>The work leaves the building.</strong> Printing, embroidery, washing and even stitching go out to job workers and come back days later, sometimes short.</li>
 </ul>
-${fig(2, 'AI-made picture of the same woman at the long cutting table of her garment factory, a yellow measuring tape around her neck, one hand on a thick stack of purple fabric layers with paper pattern pieces on it, a cutting machine beside her and racks of colourful fabric rolls behind.', 'The cutting table. This is where the cloth you bought becomes the pieces you can sell, or becomes waste.')}
+${fig(2, 'The same woman at the long cutting table of her garment factory, a yellow measuring tape around her neck, one hand on a thick stack of purple fabric layers with paper pattern pieces on it, a cutting machine beside her and racks of colourful fabric rolls behind.', 'The cutting table. This is where the cloth you bought becomes the pieces you can sell, or becomes waste.')}
 <p>Many units also pay by the piece, so the count of pieces at each machine is not only production data. It is the wage sheet.</p>`,
     },
     {
@@ -125,7 +125,7 @@ ${fig(2, 'AI-made picture of the same woman at the long cutting table of her gar
 </tbody>
 </table>
 </div>
-${fig(3, 'AI-made picture of the same woman in the stitching hall of her garment factory scanning the tag on a bundle of cut cloth with a small handheld scanner, at a tall rack of tied bundles sorted by colour, with rows of sewing machines and workers behind her.', 'One tag on every bundle. Scan it at each step and the system knows where the order is.')}
+${fig(3, 'The same woman in the stitching hall of her garment factory scanning the tag on a bundle of cut cloth with a small handheld scanner, at a tall rack of tied bundles sorted by colour, with rows of sewing machines and workers behind her.', 'One tag on every bundle. Scan it at each step and the system knows where the order is.')}
 <p>The bundle tag joins records 4 to 8. It is scanned when the bundle is cut, when it goes out, when it comes back, when it is stitched and when it is packed. Without it, people count by hand at every step, and the counts never agree.</p>`,
     },
     {
@@ -172,7 +172,7 @@ ${JWC}
 </tbody>
 </table>
 </div>
-${fig(4, 'AI-made picture of the same woman in the dispatch area of her garment factory beside a long rail of finished shirts on hangers in several colours, a tablet in her hand, with open cartons of folded packed garments on a table and a worker sealing a carton behind her.', 'Dispatch. The last check is the first one the buyer makes: the right sizes, in the right colours, in every carton.')}
+${fig(4, 'The same woman in the dispatch area of her garment factory beside a long rail of finished shirts on hangers in several colours, a tablet in her hand, with open cartons of folded packed garments on a table and a worker sealing a carton behind her.', 'Dispatch. The last check is the first one the buyer makes: the right sizes, in the right colours, in every carton.')}
 <p>Add one part, run the old way and the new way side by side for one month, and add the next part only when the totals agree.</p>`,
     },
     {
@@ -212,5 +212,5 @@ ${fig(4, 'AI-made picture of the same woman in the dispatch area of her garment 
     { label: 'National Informatics Centre: e-Invoice System, notified turnover with dates', url: 'https://einvoice1.gst.gov.in/Others/EinvEnabled' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The job work rules come from the GST Council flyer, section 143 of the CGST Act and a CBIC circular; the e-way bill and e-invoice lines come from the National Informatics Centre portals. This is general information, not tax advice, so confirm the rules for your unit with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The job work rules come from the GST Council flyer, section 143 of the CGST Act and a CBIC circular; the e-way bill and e-invoice lines come from the National Informatics Centre portals. This is general information, not tax advice, so confirm the rules for your unit with your accountant. Checked on 29 December 2026.',
 };

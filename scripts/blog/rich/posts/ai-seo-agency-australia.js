@@ -31,8 +31,8 @@ module.exports = {
   llms: 'a proof-first guide to choosing an AI SEO agency for Australian business owners, by a team in Kochi, India with no Australian office: what an AI SEO agency is; a 20-minute check an owner can run alone (ten customer questions asked in four assistants, counted on one sheet); the four jobs worth paying for (be readable by crawlers, be correct everywhere, be the answer on your own pages, be mentioned by others); good proof against weak proof; Australian rules on reviews and claims with the ACCC guidance linked; whether the agency needs to be in your city; what decides the cost without quoting prices; what the agency needs from the owner; three sample screens for a made-up Melbourne florist',
 
   leadPic: { src: IMG + 'aia-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a florist in her fifties in a green apron standing in her shop doorway in warm evening light, smiling as customers walk away with flowers.',
-    caption: 'An AI-made picture of the idea behind this guide: the right people found the shop today. Scroll down for the sample screens and a short film.' },
+    alt: 'A florist in her fifties in a green apron standing in her shop doorway in warm evening light, smiling as customers walk away with flowers.',
+    caption: 'An The idea behind this guide: the right people found the shop today. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An AI SEO agency helps your business get named when people ask Google's AI features, ChatGPT and other assistants for a recommendation. Before you hire one in Australia, write down ten questions your customers ask, put them to four assistants and count how often you are named. Then ask each agency how it would change that count, what it will fix first and what proof it will show each month. Choose the one that explains its work plainly, leaves every account in your name and promises effort and reporting, not positions.</p>`,
@@ -182,7 +182,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}aia-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ai-seo-agency-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 39-second film is a short story told in AI-made pictures and music. A florist waits through a quiet morning. A man nearby searches on his phone, walks in and leaves with a bouquet for his grandmother. By evening the shop is full. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 39-second film is a short story told in pictures and music. A florist waits through a quiet morning. A man nearby searches on his phone, walks in and leaves with a bouquet for his grandmother. By evening the shop is full. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice on the first screen: the questions did not change between the two checks. Only the pages and details behind them did. The biggest gains came from plain facts, the delivery suburbs and the cut-off time for same-day orders, not from anything clever.</p>`,
     },
@@ -221,7 +221,7 @@ module.exports = {
 
   video: {
     name: 'Be the business they find: a short story for Australian business owners',
-    description: 'In 39 seconds, told in AI-made pictures and music: a florist waits through a quiet morning, a man nearby searches on his phone and walks into her shop, his grandmother receives the flowers, and by evening the shop is full. On-screen words: "Some mornings are quiet. Then someone nearby searches. And finds you. Be the business they find." It ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 39 seconds, told in pictures and music: a florist waits through a quiet morning, a man nearby searches on his phone and walks into her shop, his grandmother receives the flowers, and by evening the shop is full. On-screen words: "Some mornings are quiet. Then someone nearby searches. And finds you. Be the business they find." It ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/ai-seo-agency-australia.mp4',
     poster: IMG + 'aia-video-poster.jpg',
     duration: 'PT39S',
@@ -247,5 +247,5 @@ module.exports = {
     { label: 'ACCC: Online reviews for product and services', url: 'https://www.accc.gov.au/business/advertising-and-promotions/online-reviews-for-product-and-services' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Wattle Lane Flowers is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its numbers are invented to show the method. Quotes from Google and OpenAI were checked against their pages on 11 December 2026. Australian guidance is linked to its official source above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Wattle Lane Flowers is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its numbers are invented to show the method. Quotes from Google and OpenAI were checked against their pages on 11 December 2026. Australian guidance is linked to its official source above; this guide is not legal advice.',
 };

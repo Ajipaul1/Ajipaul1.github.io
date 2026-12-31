@@ -71,8 +71,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ecu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ecu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a yellow raincoat running along a golden ridge above Edinburgh at sunrise with two dogs, the castle in mist behind.',
-    caption: 'An AI-made picture. Isla has an idea on the hill above Edinburgh: sell fifty watches to the whole world, from one small workshop.' },
+    alt: 'A young woman in a yellow raincoat running along a golden ridge above Edinburgh at sunrise with two dogs, the castle in mist behind.',
+    caption: ' Isla has an idea on the hill above Edinburgh: sell fifty watches to the whole world, from one small workshop.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Ecommerce website development in the UK should start with the checkout. Before anybody orders, UK rules want the total price with unavoidable charges, the delivery cost, a button that clearly says the buyer pays, a chance to correct mistakes, and your contact details. Optional extras need the buyer's own consent. Online customers can usually cancel within 14 days of receiving the item. Build that part first, test it on a phone, then design the rest of the shop around it.</p>`,
@@ -147,7 +147,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}ecu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-website-development-company-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checkout rules for UK online shops in 15 seconds: the total price first, no surprise at the pay button, 14 days to cancel, and a refund within 14 days. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checkout rules for UK online shops in 15 seconds: the total price first, no surprise at the pay button, 14 days to cancel, and a refund within 14 days.</figcaption>
 </figure>`,
     },
     {
@@ -208,5 +208,5 @@ ${TOOL}
     { label: 'Office for National Statistics: Retail sales, October 2026', url: 'https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Corrie Watches is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. Demo Corrie Watches is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

@@ -10,7 +10,7 @@
 // Four pictures, no film; each shows records reached from anywhere, with other people.
 const IMG = '/assets/images/blog/cloud-erp-software-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cec-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}cec-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -78,8 +78,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'cec-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'cec-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman with long blonde hair in a deep red fitted wool dress and an open cream shearling-collar coat, smiling as she checks the day\'s bookings on a tablet with a guide in a parka beside a snowmobile, outside a log lodge in the Yukon in winter, with sled dogs and a small ski plane on the frozen lake behind them.',
-    caption: 'An AI-made picture. The bookings are not in the lodge office. They are wherever the owner and her guide happen to be standing.' },
+    alt: 'A young woman with long blonde hair in a deep red fitted wool dress and an open cream shearling-collar coat, smiling as she checks the day\'s bookings on a tablet with a guide in a parka beside a snowmobile, outside a log lodge in the Yukon in winter, with sled dogs and a small ski plane on the frozen lake behind them.',
+    caption: ' The bookings are not in the lodge office. They are wherever the owner and her guide happen to be standing.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Cloud ERP software runs your stock, billing and accounts on a provider's servers, reached through the internet. A Canadian business may use it, and stays responsible for the records. The Income Tax Act asks that records be kept at your place of business or residence in Canada, unless the Minister designates another place, and in an electronically readable format. The federal privacy law keeps you answerable for personal information a provider processes. Settle the location, the contract, the year-five cost and the way out before you sign.</p>`,
@@ -114,7 +114,7 @@ module.exports = {
 <li><strong>Safeguards.</strong> How the data is protected against loss, theft and unauthorized access.</li>
 <li><strong>News.</strong> How quickly you are told when something goes wrong.</li>
 </ul>
-${fig(2, 'AI-made picture of the same woman in the deep red wool dress at a heavy wooden desk in a log lodge office with a fire burning behind, laughing with her bookkeeper, an older woman in a knitted cardigan, over a laptop turned away from the camera, with snow at the window.', 'The bookkeeper sees the same records as the owner. Who else can open them is a question for the contract.')}
+${fig(2, 'The same woman in the deep red wool dress at a heavy wooden desk in a log lodge office with a fire burning behind, laughing with her bookkeeper, an older woman in a knitted cardigan, over a laptop turned away from the camera, with snow at the window.', 'The bookkeeper sees the same records as the owner. Who else can open them is a question for the contract.')}
 <p>Some provinces have privacy laws of their own. A privacy lawyer can tell you which law covers your business.</p>`,
     },
     {
@@ -178,7 +178,7 @@ ${TOOL}
 </tbody>
 </table>
 </div>
-${fig(3, 'AI-made picture of the same woman in the deep red wool dress and cream shearling-collar coat inside a small plane hangar in winter, smiling at a rugged tablet turned away from the camera while a bush pilot in a flight jacket points at it, with a small ski plane and a portable satellite dish behind them and snow falling outside the open door.', 'No office, no cable, and the flight list is still up to date. A second link is the whole winter plan.')}
+${fig(3, 'The same woman in the deep red wool dress and cream shearling-collar coat inside a small plane hangar in winter, smiling at a rugged tablet turned away from the camera while a bush pilot in a flight jacket points at it, with a small ski plane and a portable satellite dish behind them and snow falling outside the open door.', 'No office, no cable, and the flight list is still up to date. A second link is the whole winter plan.')}
 <p>The Canadian Centre for Cyber Security gives a rule for the last row. It calls it the 3-2-1 rule: have 3 copies of your information (1 original and 2 backups), saved on 2 different media types, with 1 copy kept off site. It also says to test your backups to make sure they work. Ask the provider which of the three copies it keeps, and which are yours to make.</p>`,
     },
     {
@@ -191,7 +191,7 @@ ${fig(3, 'AI-made picture of the same woman in the deep red wool dress and cream
 <li><strong>Take a final copy, and check it.</strong> The totals in the files should match the reports you saved before leaving.</li>
 <li><strong>Ask for deletion, in writing.</strong> PIPEDA's schedule says personal information that is no longer required should be destroyed, erased or made anonymous (clause 4.5.3). Once your copy is safe, ask the provider to confirm that its copies are gone, backups included.</li>
 </ol>
-${fig(4, 'AI-made picture of the same woman in the deep red wool dress sitting by a stone fireplace in the log lodge in the evening, smiling as she reviews the day with her lodge manager, a man in a wool sweater holding a tablet turned away from the camera, while green northern lights show through the large window behind them.', 'A yearly export test fits into one quiet evening. Do it while you are happy with the provider.')}
+${fig(4, 'The same woman in the deep red wool dress sitting by a stone fireplace in the log lodge in the evening, smiling as she reviews the day with her lodge manager, a man in a wool sweater holding a tablet turned away from the camera, while green northern lights show through the large window behind them.', 'A yearly export test fits into one quiet evening. Do it while you are happy with the provider.')}
 <p>Repeat the export test once a year. It turns the exit from a hope into a routine.</p>`,
     },
     {
@@ -234,5 +234,5 @@ ${fig(4, 'AI-made picture of the same woman in the deep red wool dress sitting b
     { label: 'Canadian Centre for Cyber Security: Tips for backing up your information (ITSAP.40.002)', url: 'https://www.cyber.gc.ca/en/guidance/tips-backing-your-information-itsap40002' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The pictures are AI-made. The tax and privacy rules come from the consolidated federal Acts and Regulations published by the Department of Justice Canada, the reading of who reports a breach from the Office of the Privacy Commissioner of Canada, the Quebec rule from the guide of the Commission d\'accès à l\'information, and the backup rule from the Canadian Centre for Cyber Security. This is general information, not legal or tax advice, so check your own case with your accountant and a privacy lawyer. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The tax and privacy rules come from the consolidated federal Acts and Regulations published by the Department of Justice Canada, the reading of who reports a breach from the Office of the Privacy Commissioner of Canada, the Quebec rule from the guide of the Commission d\'accès à l\'information, and the backup rule from the Canadian Centre for Cyber Security. This is general information, not legal or tax advice, so check your own case with your accountant and a privacy lawyer. Checked on 29 December 2026.',
 };

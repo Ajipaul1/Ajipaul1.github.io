@@ -41,8 +41,8 @@ module.exports = {
   llms: 'how a Canadian maker or small retailer can plan ecommerce website development: the eight jobs of an online store, a sample store for a made-up Vancouver pottery studio on desktop, tablet and phone, a table of what a store must show before the customer pays under British Columbia\'s distance sales rules (Consumer Protection BC: legal name, description, delivery, itemized price, taxes and shipping, total, return and refund policies, a copy of the contract within 15 days, cancellation and refund within 15 days), GST/HST and provincial sales tax by the place of supply and the small supplier threshold of 30,000 Canadian dollars (Canada Revenue Agency), product pages, sale price claims (Competition Bureau) and merchant listing structured data (Google Search Central), a three-step checkout, payments through a payment provider, order emails and CASL, shipping zones across Canada, duties on low-value parcels to the United States since 29 August 2025 (Trade Commissioner Service) and export declarations (CBSA), French for Quebec customers, returns pages, stock counts, privacy policies (Office of the Privacy Commissioner of Canada), eight build steps from catalogue to first order, a launch checklist, and how TechAuditPros works with Canadian businesses online from Kochi, India.',
 
   leadPic: { src: IMG + 'ecc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a potter in an apron shaping a bowl at her wheel on a small round wooden floor that floats above a sea of clouds at sunrise, while parcels wrapped in brown paper drift down on tiny white parachutes toward the land and water below',
-    caption: 'An AI-made picture, taken from our short film: one small studio, and parcels on their way to customers far below. A sample online store we built follows below.' },
+    alt: 'A potter in an apron shaping a bowl at her wheel on a small round wooden floor that floats above a sea of clouds at sunrise, while parcels wrapped in brown paper drift down on tiny white parachutes toward the land and water below',
+    caption: 'From our short film: one small studio, and parcels on their way to customers far below. A sample online store we built follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Ecommerce website development in Canada is more than a catalogue and a cart. A store that works shows each price, shipping, the taxes and the total before the customer pays, and charges GST/HST, plus provincial sales tax where it applies, by the province the parcel goes to. It states its returns policy up front and emails a copy of the order. Add true stock counts, a three-step checkout, payments handled by a payment provider, clear rates for Canada and the United States and a plain privacy policy, then place real test orders on a phone before launch.</p>`,
@@ -80,7 +80,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}ecc-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ecommerce-website-development-canada.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 29 seconds. It opens on an AI-made scene: a potter works at her wheel on a small wooden floor floating above the clouds, and parcels wrapped in brown paper drift down on tiny parachutes toward the land below, while a voice says "What you make with your hands deserves to travel. Send it from coast to coast." The three sample screens and the tagline card follow.</figcaption>
+  <figcaption>About 29 seconds. It opens on a scene: a potter works at her wheel on a small wooden floor floating above the clouds, and parcels wrapped in brown paper drift down on tiny parachutes toward the land below, while a voice says "What you make with your hands deserves to travel. Send it from coast to coast." The three sample screens and the tagline card follow.</figcaption>
 </figure>
 <p>Three choices worth copying:</p>
 <ul class="rwx-checks">
@@ -230,7 +230,7 @@ module.exports = {
 
   video: {
     name: 'Made by hand, sent coast to coast: ecommerce website development for Canadian makers',
-    description: 'A 29-second film. It opens on an AI-made scene of a potter at her wheel on a small wooden floor floating above the clouds at sunrise, with wrapped parcels drifting down on tiny parachutes, the spoken line "What you make with your hands deserves to travel. Send it from coast to coast." and the on-screen words "Made with your hands." and "Sent from coast to coast." It then shows the shop page, product page and checkout of a sample online store we built for a made-up Vancouver pottery studio, and ends on the TechAuditPros tagline.',
+    description: 'A 29-second film. It opens on a scene of a potter at her wheel on a small wooden floor floating above the clouds at sunrise, with wrapped parcels drifting down on tiny parachutes, the spoken line "What you make with your hands deserves to travel. Send it from coast to coast." and the on-screen words "Made with your hands." and "Sent from coast to coast." It then shows the shop page, product page and checkout of a sample online store we built for a made-up Vancouver pottery studio, and ends on the TechAuditPros tagline.',
     src: '/assets/videos/blog/ecommerce-website-development-canada.mp4',
     poster: IMG + 'ecc-video-poster.jpg',
     duration: 'PT29S',
@@ -258,5 +258,5 @@ module.exports = {
     { label: 'Google Search Central: Merchant listing (Product, Offer) structured data', url: 'https://developers.google.com/search/docs/appearance/structured-data/merchant-listing' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Clay Studio is a made-up business; its sample online store was built by us for this guide on 11 December 2026, and its names, prices, stock counts and shipping rates are invented. Canadian rules are linked to their official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Clay Studio is a made-up business; its sample online store was built by us for this guide on 11 December 2026, and its names, prices, stock counts and shipping rates are invented. Canadian rules are linked to their official sources above; this guide is not legal or tax advice.',
 };

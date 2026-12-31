@@ -73,8 +73,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wsu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wsu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a herd of deer running across the lawn of a honey stone manor at sunrise, with a misty lake and green hills behind.',
-    caption: 'An AI-made picture. Six in the morning at the manor, and no guest awake to see it. A website should open with this.' },
+    alt: 'A herd of deer running across the lawn of a honey stone manor at sunrise, with a misty lake and green hills behind.',
+    caption: ' Six in the morning at the manor, and no guest awake to see it. A website should open with this.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Web design services usually cover seven jobs: words and page plan, photography, page design, building, connecting your systems, search, and care after launch. You rarely need all of them at once. Buy the one that fixes today's problem, and buy in that order, because good design cannot rescue unclear words, and search cannot rescue a page that nobody understands. If five or more things hurt, ask for the price of a new website as well.</p>`,
@@ -122,7 +122,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wsu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-services-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>A film of one minute and 45 seconds, with real movement, voices and a big orchestra, all AI-made. Beatrix inherits twenty-two rooms and a piano nobody plays. Every night she counts the keys, and all of them are still there. Then seven words on her website change the weekend of forty-four people. Sound on, please.</figcaption>
+  <figcaption>A film of one minute and 45 seconds, with real movement, voices and a big orchestra. Beatrix inherits twenty-two rooms and a piano nobody plays. Every night she counts the keys, and all of them are still there. Then seven words on her website change the weekend of forty-four people. Sound on, please.</figcaption>
 </figure>`,
     },
     {
@@ -180,7 +180,7 @@ ${TOOL}
 
   video: {
     name: 'The long weekend: a short film about twenty-two keys',
-    description: 'In one minute and 45 seconds, told with AI-made scenes, voices and orchestral music: Beatrix inherits a country house with twenty-two rooms, and every night she counts the keys on the board. In New York, a couple get engaged and cannot find one place where both families can stay. Beatrix stops selling a room and writes seven words: take the whole house for a weekend. The couple read it, every key goes out, and somebody plays the piano. Two sample screens follow, and the film ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In one minute and 45 seconds, told with scenes, voices and orchestral music: Beatrix inherits a country house with twenty-two rooms, and every night she counts the keys on the board. In New York, a couple get engaged and cannot find one place where both families can stay. Beatrix stops selling a room and writes seven words: take the whole house for a weekend. The couple read it, every key goes out, and somebody plays the piano. Two sample screens follow, and the film ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/web-design-services-uk.mp4',
     poster: IMG + 'wsu-video-poster.jpg',
     duration: 'PT105S',
@@ -203,5 +203,5 @@ ${TOOL}
     { label: 'National Cyber Security Centre: guide for small organisations', url: 'https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the scenes in the film are AI-made. The voices and the music in the film are AI-made too. Demo Wynfold Manor is invented. Checked on 17 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. Demo Wynfold Manor is invented. Checked on 17 December 2026.',
 };

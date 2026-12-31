@@ -40,7 +40,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'wdc-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling baker in a flour-dusted apron at the counter of a small harbour-town bakery at dawn, looking down at a tablet, with fresh bread on the shelves and fishing boats in the harbour behind her',
-    caption: 'An AI-made illustration: the bread is ready at dawn, and now the website is too. A sample site we made for a made-up Halifax bakery follows below.' },
+    caption: 'The bread is ready at dawn, and now the website is too. A sample site we made for a made-up Halifax bakery follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A good web design company in Canada delivers more than a pretty home page. For a small business you should receive a written plan, the words and photos sorted, designs you approve for phone and desktop, a site built on a private preview, accessibility testing, privacy notices and consent wording that fit Canadian law, a careful launch, and care after launch. Ask for each of these in writing, check that the domain and logins are in your name, and test any site the company has built with your own phone and keyboard.</p>`,
@@ -98,7 +98,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wdc-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-company-canada.mp4" type="video/mp4" />
   </video>
-  <figcaption>A film of about 30 seconds. First an AI-made dawn scene: a baker in a small harbour-town bakery claps the flour from her hands, and it rises as a ribbon of golden light that circles her and drifts out of the open window over the harbour. The words on screen read &ldquo;Ready before sunrise.&rdquo; and &ldquo;Let the whole town find it.&rdquo; Next come the three sample screens, and our tagline closes it.</figcaption>
+  <figcaption>A film of about 30 seconds. First a dawn scene: a baker in a small harbour-town bakery claps the flour from her hands, and it rises as a ribbon of golden light that circles her and drifts out of the open window over the harbour. The words on screen read &ldquo;Ready before sunrise.&rdquo; and &ldquo;Let the whole town find it.&rdquo; Next come the three sample screens, and our tagline closes it.</figcaption>
 </figure>
 <p>Look at the small decisions. Prices are shown in full before anyone orders. Fully booked pick-up times are greyed out instead of failing later. The allergy box says what the kitchen handles and promises a call, and the order page says why it asks for a phone number. The sign-up box on the home page starts unticked. None of this costs extra to design when it is planned from week one.</p>`,
     },
@@ -213,7 +213,7 @@ module.exports = {
 
   video: {
     name: 'Fresh from the oven, now online: what a web design company in Canada should deliver',
-    description: 'A 29-second film. An AI-made dawn scene inside a small harbour-town bakery, where a baker claps the flour from her hands and it rises as a ribbon of golden light that drifts out of the open window over the harbour, then a sample website we made for a made-up Halifax bakery on a desktop, a tablet and a phone, ending on the TechAuditPros tagline.',
+    description: 'A 29-second film. A dawn scene inside a small harbour-town bakery, where a baker claps the flour from her hands and it rises as a ribbon of golden light that drifts out of the open window over the harbour, then a sample website we made for a made-up Halifax bakery on a desktop, a tablet and a phone, ending on the TechAuditPros tagline.',
     src: '/assets/videos/blog/web-design-company-canada.mp4',
     poster: IMG + 'wdc-video-poster.jpg',
     duration: 'PT29S',
@@ -239,5 +239,5 @@ module.exports = {
     { label: 'Google Search Central: SEO starter guide', url: 'https://developers.google.com/search/docs/fundamentals/seo-starter-guide' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Harbour Bakery is a made-up business; its sample home page, cake order page and phone menu were designed by us for this guide on 11 December 2026, its bakes are simple drawings, its phone number is a 555 number, and it shows no reviews. Canadian guidance is quoted from and linked to its official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Harbour Bakery is a made-up business; its sample home page, cake order page and phone menu were designed by us for this guide on 11 December 2026, its bakes are simple drawings, its phone number is a 555 number, and it shows no reviews. Canadian guidance is quoted from and linked to its official sources above; this guide is not legal or tax advice.',
 };

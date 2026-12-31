@@ -45,7 +45,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'wdv-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling heating technician in a navy toque and winter jacket reading his phone on a snowy Winnipeg street at dusk, a tool bag on his shoulder, the warm lit windows of a house behind him and a white service van parked on the street',
-    caption: 'An AI-made illustration: the day\'s bookings reach his phone before he reaches the door. A sample web app we built follows below.' },
+    caption: 'The day\'s bookings reach his phone before he reaches the door. A sample web app we built follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>You need a web development company, not only a designer, once work runs through your website: customers book a time, get a price, sign in or send details your office acts on. Good development shows real open times and the whole price, and sends each request straight to the office. In Canada, also ask where customer data is stored, who reports a breach under PIPEDA, how reminder texts meet CASL and whether quotes show the full price. Then get the code, hosting and every login in your business's name.</p>`,
@@ -95,7 +95,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wdv-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-development-company-canada.mp4" type="video/mp4" />
   </video>
-  <figcaption>A film of roughly 29 seconds. It opens on an AI-made winter street at dusk: a heating technician walks through the falling snow, and the windows of the houses behind him light up warm, one after another. The words on screen read &ldquo;Good work lights up a street.&rdquo; and &ldquo;A good website fills the week.&rdquo; Then come the sample booking screens and the closing tagline card.</figcaption>
+  <figcaption>A film of roughly 29 seconds. It opens on a winter street at dusk: a heating technician walks through the falling snow, and the windows of the houses behind him light up warm, one after another. The words on screen read &ldquo;Good work lights up a street.&rdquo; and &ldquo;A good website fills the week.&rdquo; Then come the sample booking screens and the closing tagline card.</figcaption>
 </figure>
 <p>Look past the colours to the decisions underneath, each one development work:</p>
 <ul class="rwx-checks">
@@ -229,7 +229,7 @@ module.exports = {
 
   video: {
     name: 'Windows light up: web development for Canadian service businesses',
-    description: 'A 29-second film. It opens on an AI-made winter street at dusk where a heating technician walks through softly falling snow and the windows of the houses behind him glow warm one by one, then shows a sample booking and quote web app we built for a made-up Winnipeg furnace company on a desktop, a tablet and a phone, and ends on our tagline.',
+    description: 'A 29-second film. It opens on a winter street at dusk where a heating technician walks through softly falling snow and the windows of the houses behind him glow warm one by one, then shows a sample booking and quote web app we built for a made-up Winnipeg furnace company on a desktop, a tablet and a phone, and ends on our tagline.',
     src: '/assets/videos/blog/web-development-company-canada.mp4',
     poster: IMG + 'wdv-video-poster.jpg',
     duration: 'PT29S',
@@ -257,5 +257,5 @@ module.exports = {
     { label: 'Canadian Intellectual Property Office: Copyright, learn the basics', url: 'https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/copyright-learn-basics/copyright-learn-basics-protect-your-original-works-learn-why-copyright-matters' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Heating Co. is a made-up business; its sample web app was built by us for this guide on 11 December 2026, and its names, prices, bookings and phone numbers are invented. Canadian rules are linked to their official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Heating Co. is a made-up business; its sample web app was built by us for this guide on 11 December 2026, and its names, prices, bookings and phone numbers are invented. Canadian rules are linked to their official sources above; this guide is not legal or tax advice.',
 };

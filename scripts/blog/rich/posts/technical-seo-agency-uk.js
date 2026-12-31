@@ -115,8 +115,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'tsu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'tsu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a navy jumper and a sunflower-yellow scarf running along a sandy beach at golden hour, holding up a key on a yellow ribbon, with two children running behind her and a harbour town on the cliff.',
-    caption: 'An AI-made picture. The key is ready for the guests. A technical audit checks that Google can get through the door as well.' },
+    alt: 'A woman in a navy jumper and a sunflower-yellow scarf running along a sandy beach at golden hour, holding up a key on a yellow ribbon, with two children running behind her and a harbour town on the cliff.',
+    caption: ' The key is ready for the guests. A technical audit checks that Google can get through the door as well.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>To choose the right technical SEO agency, ask to see an audit before you sign, and read it against Google's own documentation. A good technical audit has six chapters: crawling and robots.txt, indexing and canonical pages, redirects and site moves, Core Web Vitals, JavaScript rendering, and structured data. Every finding names the pages, the work and a realistic gain. Expect a short urgent list and a long harmless one. Google's pass marks for speed are 2.5 seconds, 200 milliseconds and 0.1, and nobody can promise first place.</p>`,
@@ -194,7 +194,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}tsu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/technical-seo-agency-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks on a technical SEO audit in 15 seconds: read access only, Poor speed first, redirects for a year, harmless 404s left alone. AI made the scenes, and the words are ours.</figcaption>
+  <figcaption>Four checks on a technical SEO audit in 15 seconds: read access only, Poor speed first, redirects for a year, harmless 404s left alone.</figcaption>
 </figure>`,
     },
     {
@@ -266,5 +266,5 @@ ${TOOL}
     { label: 'Google Search Central: General structured data guidelines', url: 'https://developers.google.com/search/docs/appearance/structured-data/sd-policies' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Gorse Cottages is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Gorse Cottages is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

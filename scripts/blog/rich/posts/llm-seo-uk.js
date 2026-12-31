@@ -95,8 +95,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lmu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lmu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a bookseller in a violet cardigan running across a riverside meadow at golden hour with a stack of books tied in lime-green ribbon, a colleague in a lime-green scarf a step behind her and a stone-built English town beyond.',
-    caption: 'An AI-made picture. Her regulars could describe the shop in their sleep. A machine only has what is written down.' },
+    alt: 'A bookseller in a violet cardigan running across a riverside meadow at golden hour with a stack of books tied in lime-green ribbon, a colleague in a lime-green scarf a step behind her and a stone-built English town beyond.',
+    caption: ' Her regulars could describe the shop in their sleep. A machine only has what is written down.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>LLM SEO means helping large language models, the software behind ChatGPT, Gemini and Google's AI answers, describe your business correctly and name it when it fits. For a UK business the work is mostly about facts. Write one plain paragraph: name, town, what you do, since when. Then make it match in five public places: your website, the Companies House register, your Google Business Profile, your reviews and the press. Google says you need no special files and no rewriting for AI. Then ask the assistants about yourself once a month.</p>`,
@@ -181,7 +181,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}lmu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/llm-seo-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four fact checks for UK businesses in 15 seconds: write one plain paragraph, match the public register, show your company details, and ask the assistants every month. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four fact checks for UK businesses in 15 seconds: write one plain paragraph, match the public register, show your company details, and ask the assistants every month.</figcaption>
 </figure>`,
     },
     {
@@ -262,5 +262,5 @@ ${TOOL}
     { label: 'Google Business Profile Help: Guidelines for representing your business on Google', url: 'https://support.google.com/business/answer/3038177?hl=en-GB' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Violet Door Books is invented, and so are the names, streets and numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Violet Door Books is invented, and so are the names, streets and numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

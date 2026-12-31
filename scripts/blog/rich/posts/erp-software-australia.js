@@ -27,7 +27,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'au-owner-erp.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a business owner in a warehouse office in Australia looking at a dashboard on a laptop, with stock shelves behind her',
-    caption: 'An AI-made illustration of the idea: the whole business on one screen. Real screens of a working ERP follow below.' },
+    caption: 'The idea: the whole business on one screen. Real screens of a working ERP follow below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software, often called an ERP system, runs your accounts, stock, orders, purchasing and reporting in one place, so a sale entered once updates the stock count and the books together. For an Australian business the right one records GST on every line so the BAS is a report rather than a weekend, works with payroll that reports to the ATO through Single Touch Payroll and pays super on payday, keeps personal information the way the Privacy Act expects, and lets you take your data with you. See it working on data like yours before you sign anything.</p>`,
@@ -80,7 +80,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}au-erp-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-set-up-for-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 33 seconds. It opens on an AI-made scene, then shows the real demo set to Australian dollars and 10% tax: finance, supplier bills, access by role and the phone view. Every screen after the opening is the working demo.</figcaption>
+  <figcaption>About 33 seconds. It opens on a scene, then shows the real demo set to Australian dollars and 10% tax: finance, supplier bills, access by role and the phone view. Every screen after the opening is the working demo.</figcaption>
 </figure>
 <p>Two screens are worth a closer look, because they answer questions Australian buyers ask early.</p>
 <figure class="rwx-pic">
@@ -194,7 +194,7 @@ module.exports = {
 
   video: {
     name: 'Run smarter: an ERP set up for an Australian business',
-    description: 'A 33-second film. An AI-made opening scene shows a calm Australian warehouse running itself, then a working ERP set to Australian dollars and a 10% tax rate: the settings, profit and loss, supplier bills, access by role and the same system on a phone. The screens come from a live demo with sample data.',
+    description: 'A 33-second film. A opening scene shows a calm Australian warehouse running itself, then a working ERP set to Australian dollars and a 10% tax rate: the settings, profit and loss, supplier bills, access by role and the same system on a phone. The screens come from a live demo with sample data.',
     src: '/assets/videos/blog/erp-set-up-for-australia.mp4',
     poster: IMG + 'au-erp-video-poster.jpg',
     duration: 'PT33S',
@@ -222,5 +222,5 @@ module.exports = {
     { label: 'Australian Taxation Office: Record keeping for business', url: 'https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one. The screens and the video show our own live ERP demo with sample data, set to Australian dollars and a 10% tax rate and captured on 10 December 2026. Australian rules are linked to their official sources above; this guide is not tax or legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens and the video show our own live ERP demo with sample data, set to Australian dollars and a 10% tax rate and captured on 10 December 2026. Australian rules are linked to their official sources above; this guide is not tax or legal advice.',
 };

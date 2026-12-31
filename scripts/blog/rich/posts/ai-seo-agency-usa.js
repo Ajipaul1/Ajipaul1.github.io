@@ -35,8 +35,8 @@ module.exports = {
   llms: 'a buyer\'s guide to choosing an AI SEO agency for United States business owners, by a team in Kochi, India with no US office: what an SEO agency is and what the AI part adds; when a business does not need one; what the work should include each month; the eight questions Google says to ask, quoted word for word, with what a good and a weak answer sound like; five more questions about AI crawlers, measurement in Search Console, AI-written pages and who does the writing; red flags in official wording from Google and the FTC (no guaranteed number one ranking, no paying for local ranking, no fake or bought reviews); three sample screens for a made-up Denver, Colorado bakery (three proposals compared, a promise check, a first-month report); what to get in writing, including who owns the website, the Search Console and the Business Profile; what the first 90 days should look like; and how TechAuditPros works with US businesses online.',
 
   leadPic: { src: IMG + 'asa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a bakery owner in a flour-dusted apron and a consultant looking at a tablet on the counter, as a ribbon of golden light flows from it out through the open door toward people on the sidewalk.',
-    caption: 'An AI-made picture of the idea behind this guide: the right partner shows you the work, and then the path to your door appears. Scroll down for the sample screens.' },
+    alt: 'A bakery owner in a flour-dusted apron and a consultant looking at a tablet on the counter, as a ribbon of golden light flows from it out through the open door toward people on the sidewalk.',
+    caption: 'An The idea behind this guide: the right partner shows you the work, and then the path to your door appears. Scroll down for the sample screens.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An AI SEO agency is a search agency that also works on how AI answers, such as Google's AI Overviews and ChatGPT, find and describe your business. To choose one, ask the eight questions Google publishes for hiring a search professional, ask to see the exact work planned for your first month, and walk away from any guarantee of a ranking or an AI mention. Keep your website, your Search Console and your Business Profile in your own name, and pick the partner whose plan you can read and check.</p>`,
@@ -164,7 +164,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}asa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ai-seo-agency-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on an AI-made scene: a bakery owner and a consultant look at a tablet on the counter, a ribbon of golden light flows from it out through the door, and people follow it in, while a voice says, "The right partner shows you the work. Then the path to your door appears." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on a scene: a bakery owner and a consultant look at a tablet on the counter, a ribbon of golden light flows from it out through the door, and people follow it in, while a voice says, "The right partner shows you the work. Then the path to your door appears." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: the proposal with the lowest total was also the one with the biggest promise. And the first-month report on the phone contains no ranking at all. It lists work, and one honest starting number to measure against later.</p>`,
     },
@@ -219,7 +219,7 @@ module.exports = {
 
   video: {
     name: 'The right partner shows you the work: choosing an AI SEO agency in the US',
-    description: 'In 29 seconds: an AI-made scene of a bakery owner and a consultant at a tablet, a ribbon of golden light flowing out of the door and people following it in, with the spoken line "The right partner shows you the work. Then the path to your door appears." Then three sample screens for a made-up Denver bakery: three proposals compared on Google\'s eight questions, a promise check, and a first-month report that lists the work done.',
+    description: 'In 29 seconds: a scene of a bakery owner and a consultant at a tablet, a ribbon of golden light flowing out of the door and people following it in, with the spoken line "The right partner shows you the work. Then the path to your door appears." Then three sample screens for a made-up Denver bakery: three proposals compared on Google\'s eight questions, a promise check, and a first-month report that lists the work done.',
     src: '/assets/videos/blog/ai-seo-agency-usa.mp4',
     poster: IMG + 'asa-video-poster.jpg',
     duration: 'PT29S',
@@ -245,5 +245,5 @@ module.exports = {
     { label: 'FTC: Consumer Reviews and Testimonials Rule: Questions and Answers', url: 'https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Crumb Bakery and its three proposals are made up; the sample screens were built by us for this guide on 12 December 2026, and no real agency is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Crumb Bakery and its three proposals are made up; the sample screens were built by us for this guide on 12 December 2026, and no real agency is shown. Google and FTC wording is quoted from the official pages linked above, read on 11 December 2026. This guide is general information, not legal advice.',
 };

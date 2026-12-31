@@ -35,8 +35,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'hcsa-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'hcsa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a ski instructor standing on a quiet groomed slope at sunrise among snow gums, skis on his shoulder, looking out over the mountains.',
-    caption: 'An AI-made picture of the idea behind this guide: choose carefully once, and the busy days take care of themselves. Scroll down for the sample screens and a short film.' },
+    alt: 'A ski instructor standing on a quiet groomed slope at sunrise among snow gums, skis on his shoulder, looking out over the mountains.',
+    caption: 'An The idea behind this guide: choose carefully once, and the busy days take care of themselves. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Choose an SEO agency with a short, written process rather than a sales call. Send three agencies the same one-page brief. Compare their proposals on the same seven lines: your goal, the first searches and why, your busy season, the first thirty days in jobs, how results are counted, terms, and references. Ring two of the chosen agency's clients. Sign monthly terms that leave you owning every account, give access as a manager rather than sharing passwords, and judge the first month by whether the listed jobs were done.</p>`,
@@ -146,7 +146,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}hcsa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/how-to-choose-an-seo-agency-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music: a ski instructor waits on a quiet slope at dawn, Maya and Leo plan a winter trip for her young nephew, and soon he is skiing down through the snow gums with his arms out wide. It ends with three sample screens of the work behind a season like that. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music: a ski instructor waits on a quiet slope at dawn, Maya and Leo plan a winter trip for her young nephew, and soon he is skiing down through the snow gums with his arms out wide. It ends with three sample screens of the work behind a season like that. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>Look at line three on the first screen. The school's bookings depend on families who plan in autumn, months before the snow. Only one agency noticed and promised pages live by April. That single line told the owner more than the rest of the proposals put together.</p>`,
     },
@@ -240,7 +240,7 @@ module.exports = {
 
   video: {
     name: 'Be found first: a short story for Australian business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a ski instructor waits on a quiet slope at dawn, Maya and Leo plan a winter trip for her young nephew on a laptop, and soon he is skiing down through the snow gums with his arms out wide. On-screen words: "Some mornings, the slopes are quiet. Then someone plans their trip. And they find you first. Be found first." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a ski instructor waits on a quiet slope at dawn, Maya and Leo plan a winter trip for her young nephew on a laptop, and soon he is skiing down through the snow gums with his arms out wide. On-screen words: "Some mornings, the slopes are quiet. Then someone plans their trip. And they find you first. Be found first." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/how-to-choose-an-seo-agency-australia.mp4',
     poster: IMG + 'hcsa-video-poster.jpg',
     duration: 'PT42S',
@@ -262,5 +262,5 @@ module.exports = {
     { label: 'Google Business Profile Help: Tips to improve your local ranking on Google', url: 'https://support.google.com/business/answer/7091?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Snowgum Ski School and the three agencies on its screens are made up, and the screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. This guide is not legal advice. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Snowgum Ski School and the three agencies on its screens are made up, and the screens are samples we built. Quotations from Google were checked against the linked pages in December 2026. This guide is not legal advice. We are in Kochi, India and say so plainly; nothing here is a promise of a ranking.',
 };

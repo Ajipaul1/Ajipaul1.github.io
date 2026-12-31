@@ -36,8 +36,8 @@ module.exports = {
   llms: 'a plain technical guide to LLM SEO for United States business owners, by a team in Kochi, India with no US office: what LLM SEO means; the three kinds of AI crawler (search crawlers, training crawlers and user-request fetchers) with a table naming OAI-SearchBot, GPTBot and ChatGPT-User, Claude-SearchBot, ClaudeBot and Claude-User, PerplexityBot and Perplexity-User, and Googlebot with the Google-Extended token, each described in its maker\'s own words; how robots.txt controls each one, line by line, how long changes take, and why user-request fetchers may ignore it; what a language model can read on a page (real text, not facts inside pictures) and Google\'s advice on semantic HTML and JavaScript; what structured data does; the truth about llms.txt (a proposal, not required by Google); three sample screens for a made-up Austin, Texas plant shop (a crawler access check, a before-and-after of what a machine reads, a week of crawler visits from the server log); a one-hour check in six steps; what LLM SEO cannot do; and how TechAuditPros works with US businesses online.',
 
   leadPic: { src: IMG + 'llm-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a plant shop owner in a canvas apron standing among shelves of green plants, as a ribbon of golden light moves along the rows and out through the open door toward customers on the sidewalk.',
-    caption: 'An AI-made picture of the idea behind this guide: a shop that is easy to read is easy to recommend. Scroll down for the sample screens we built for a shop like his.' },
+    alt: 'A plant shop owner in a canvas apron standing among shelves of green plants, as a ribbon of golden light moves along the rows and out through the open door toward customers on the sidewalk.',
+    caption: 'An The idea behind this guide: a shop that is easy to read is easy to recommend. Scroll down for the sample screens we built for a shop like his.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>LLM SEO is the technical work of making your website easy for large language models to read and safe for them to quote. Three kinds of AI agent visit a site: search crawlers that find pages for AI answers, training crawlers that collect text for future models, and fetchers that open one page because a user asked. Each obeys its own line in your robots.txt file, so you can welcome the search crawlers and decline the training ones. After that, the work is plain: keep your key facts in real text, describe the business with structured data, and check your server log to see who actually came.</p>`,
@@ -158,7 +158,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}llm-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/llm-seo-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on an AI-made scene: a ribbon of golden light moves along the shelves of a plant shop as if reading them, then flows out of the door and brings customers in, while a voice says, "When your business is easy to read, it is easy to recommend." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on a scene: a ribbon of golden light moves along the shelves of a plant shop as if reading them, then flows out of the door and brings customers in, while a voice says, "When your business is easy to read, it is easy to recommend." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: the problem on the first screen was not an AI rule at all. It was an old line that hid one folder from every crawler. On the second screen nothing about the shop changed except where its facts live. On the third, the two training crawlers show zero visits because the owner chose that, and the search crawlers are all present.</p>`,
     },
@@ -208,7 +208,7 @@ module.exports = {
 
   video: {
     name: 'Easy to read, easy to recommend: an LLM SEO check for a US plant shop',
-    description: 'In 29 seconds: an AI-made scene of a plant shop where a ribbon of golden light moves along the shelves as if reading them, then flows out of the door and brings customers in, with the spoken line "When your business is easy to read, it is easy to recommend." Then three sample screens for a made-up Austin plant shop: a crawler access check of its robots.txt file, a before-and-after of what a machine can read, and a week of crawler visits from the server log.',
+    description: 'In 29 seconds: a scene of a plant shop where a ribbon of golden light moves along the shelves as if reading them, then flows out of the door and brings customers in, with the spoken line "When your business is easy to read, it is easy to recommend." Then three sample screens for a made-up Austin plant shop: a crawler access check of its robots.txt file, a before-and-after of what a machine can read, and a week of crawler visits from the server log.',
     src: '/assets/videos/blog/llm-seo-usa.mp4',
     poster: IMG + 'llm-video-poster.jpg',
     duration: 'PT29S',
@@ -236,5 +236,5 @@ module.exports = {
     { label: 'llms-txt: The /llms.txt file (public proposal)', url: 'https://llmstxt.org/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Fern Plant Shop is a made-up business; its sample screens were built by us for this guide on 12 December 2026, its address is invented, its phone number is a 555 number and its visit counts are invented. OpenAI, Anthropic, Perplexity and Google wording is quoted from the official pages linked above, read on 11 December 2026. Crawler names and rules change, so check those pages before you act; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Fern Plant Shop is a made-up business; its sample screens were built by us for this guide on 12 December 2026, its address is invented, its phone number is a 555 number and its visit counts are invented. OpenAI, Anthropic, Perplexity and Google wording is quoted from the official pages linked above, read on 11 December 2026. Crawler names and rules change, so check those pages before you act; this guide is not legal advice.',
 };

@@ -7,7 +7,7 @@
 // Sources read on 28 Dec 2026. No competitor names, no prices. Four pictures, no film (owner's rule of 28 Dec 2026).
 const IMG = '/assets/images/blog/erp-software-for-small-business-usa/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esu-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -55,8 +55,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a red polka-dot 1950s halter dress, a white apron and a red bandana stepping out of the door of her chrome roadside diner with a tray of two milkshakes, laughing, with an empty desert road and red rock mesas under a clear sky behind her.',
-    caption: 'An AI-made picture. A roadside diner is a small business with stock, staff, suppliers and a till. So is yours.' },
+    alt: 'A young woman in a red polka-dot 1950s halter dress, a white apron and a red bandana stepping out of the door of her chrome roadside diner with a tray of two milkshakes, laughing, with an empty desert road and red rock mesas under a clear sky behind her.',
+    caption: ' A roadside diner is a small business with stock, staff, suppliers and a till. So is yours.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A small business in the USA needs ERP software when typing the same numbers again, and arguing about which total is right, costs more than a system would. ERP keeps orders, stock, purchasing and accounts in one place with one set of numbers. If your accounting software and one spreadsheet still work, you do not need it yet. When you do, start with the one part that hurts most, and make sure the system can give your accountant the figures for the IRS dates: each quarter, and 31 January.</p>`,
@@ -71,7 +71,7 @@ module.exports = {
     {
       id: 'signs', toc: 'Do you need it?', h2: 'Does your small business need ERP software yet?',
       html: `
-${fig(2, 'AI-made picture of the same woman behind the chrome counter of her busy diner, laughing, with a coffee pot in one hand and a fan of blank paper order slips in the other, more slips pinned on a rail behind her and customers in red booths by the window.', 'Every order on a paper slip, then typed again at night. That second typing is what a system removes.')}
+${fig(2, 'The same woman behind the chrome counter of her busy diner, laughing, with a coffee pot in one hand and a fan of blank paper order slips in the other, more slips pinned on a rail behind her and customers in red booths by the window.', 'Every order on a paper slip, then typed again at night. That second typing is what a system removes.')}
 <p><strong>Five signs that you do.</strong></p>
 <ul>
 <li>The same order is typed more than once: on paper, in a spreadsheet, then in the accounts.</li>
@@ -110,7 +110,7 @@ ${TOOL}
     {
       id: 'records', toc: 'What it must store', h2: 'What must a small business system store?',
       html: `
-${fig(3, 'AI-made picture of the same woman sitting in a red leather booth of her empty diner in the evening, laughing at an open shoebox overflowing with blank paper receipts spilled across the table, a cup of coffee beside her and the desert dusk outside the window.', 'The shoebox of receipts. A system keeps each paper beside the entry it supports.')}
+${fig(3, 'The same woman sitting in a red leather booth of her empty diner in the evening, laughing at an open shoebox overflowing with blank paper receipts spilled across the table, a cup of coffee beside her and the desert dusk outside the window.', 'The shoebox of receipts. A system keeps each paper beside the entry it supports.')}
 <p>The IRS names the kinds of records a business should keep: gross receipts, purchases, expenses, travel and gift expenses, assets and employment taxes. It also asks you to keep the supporting documents behind them, such as sales slips, paid bills, invoices, receipts, deposit slips and canceled checks, in an orderly fashion and in a safe place.</p>
 <p>That is a good test for any ERP software for small business. For each entry, can you open the document behind it? A photograph of the receipt, attached to the expense on the day it happens, replaces the shoebox.</p>
 <p>How long to keep them, and how sales tax differs from state to state, are covered in our guide to <a href="/blog/custom-erp-software-usa/">custom ERP software in the USA</a>.</p>`,
@@ -126,7 +126,7 @@ ${fig(3, 'AI-made picture of the same woman sitting in a red leather booth of he
 <li><strong>Keep what works.</strong> If your accountant is happy with the accounting software, keep it and connect the new part to it.</li>
 <li><strong>Run both for one month.</strong> Old way and new way side by side, until the totals agree.</li>
 </ol>
-${fig(5, 'AI-made picture of the same woman at the chrome counter of her diner taking an order on a tablet, a small receipt printer and a card reader beside her, a smiling customer on a red stool and the desert outside the windows.', 'One order, typed once, on a tablet. No slips to copy at night.')}
+${fig(5, 'The same woman at the chrome counter of her diner taking an order on a tablet, a small receipt printer and a card reader beside her, a smiling customer on a red stool and the desert outside the windows.', 'One order, typed once, on a tablet. No slips to copy at night.')}
 <p>After that month you will know two things: whether the system fits the way you work, and which part to add next.</p>`,
     },
     {
@@ -164,5 +164,5 @@ ${fig(5, 'AI-made picture of the same woman at the chrome counter of her diner t
     { label: 'Internal Revenue Service: What kind of records should I keep', url: 'https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The size rule comes from the U.S. Small Business Administration and the dates and record types from the Internal Revenue Service. This is general information, not tax advice, so confirm the dates with your accountant. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The size rule comes from the U.S. Small Business Administration and the dates and record types from the Internal Revenue Service. This is general information, not tax advice, so confirm the dates with your accountant. Checked on 28 December 2026.',
 };

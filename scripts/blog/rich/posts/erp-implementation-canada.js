@@ -8,7 +8,7 @@
 const IMG = '/assets/images/blog/erp-implementation-canada/';
 
 // Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford real software: a steel fabrication shop in Hamilton with an office, staff and a shop floor. Reference photos of Hamilton metal fabrication shops looked at first.
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}eic-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}eic-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const f = (n) => n.toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const BASE = 1000;
@@ -72,8 +72,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'eic-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'eic-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of the owner and the office manager of a steel fabrication shop in Hamilton, Ontario, both in safety glasses, studying a large printed plan on a steel work table, steel beams on racks and a welder at work far behind them.',
-    caption: 'An AI-made picture. The shop keeps working while its system changes. So the switch is planned around the work, and around the tax period.' },
+    alt: 'The owner and the office manager of a steel fabrication shop in Hamilton, Ontario, both in safety glasses, studying a large printed plan on a steel work table, steel beams on racks and a welder at work far behind them.',
+    caption: ' The shop keeps working while its system changes. So the switch is planned around the work, and around the tax period.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP implementation is the work of moving a business from its old tools to one new system: agreeing what it must do, setting it up, moving the data, testing, training people and switching over. In Canada four decisions matter most. Keep six years of records readable. Switch at the start of a GST/HST reporting period, and move payroll at 1 January. Set up the tax of every province you sell to, and French where Quebec is involved. Then test real invoices against the Canada Revenue Agency's rates before go-live.</p>`,
@@ -104,7 +104,7 @@ module.exports = {
 <li><strong>Move what is live, and keep the rest readable.</strong> Bring across customers, suppliers, products, open orders, unpaid invoices and this year's entries. Keep the old system, or a read-only copy of its data, until the six years have passed.</li>
 </ul>
 <p>Most smaller firms choose the second. The mistake is a third path that nobody chooses on purpose: moving one year, switching off the old system to save its licence, and finding out during a review that the 2022 invoices cannot be opened. Decide which path you are on in the first week, and write it down.</p>
-${fig(2, 'AI-made picture of the office manager of the fabrication shop lifting a ring binder out of a row of archive boxes on a metal shelf in the records room.', 'Old invoices still have to open after the switch. Decide early where they will live.')}`,
+${fig(2, 'The office manager of the fabrication shop lifting a ring binder out of a row of archive boxes on a metal shelf in the records room.', 'Old invoices still have to open after the switch. Decide early where they will live.')}`,
     },
     {
       id: 'when-to-switch', toc: 'When to switch', h2: 'When is the right day to go live in Canada?',
@@ -114,7 +114,7 @@ ${fig(2, 'AI-made picture of the office manager of the fabrication shop lifting 
 <p><strong>The payroll boundary.</strong> If the new system will run payroll, the best day is 1 January. T4 slips cover a calendar year, and the agency's guide for employers says you must give employees their slips by the last day of February following that year. A switch in July means that one slip is built from two sets of figures.</p>
 <p><strong>The business boundary.</strong> Avoid your busiest season, and avoid the week of your stock count. A quiet first week is worth more than an early date.</p>
 <p>When the three boundaries do not fall on the same day, switch sales and stock at a tax boundary, and leave payroll in the old tool until the new year.</p>
-${fig(3, 'AI-made picture of the owner of the fabrication shop standing at a large wall planner in the shop office, marking one day with a pen.', 'Choosing the day. Sales and stock switch at a tax boundary, payroll waits for the new year.')}`,
+${fig(3, 'The owner of the fabrication shop standing at a large wall planner in the shop office, marking one day with a pen.', 'Choosing the day. Sales and stock switch at a tax boundary, payroll waits for the new year.')}`,
     },
     {
       id: 'what-to-set-up', toc: 'The Canadian setup', h2: 'What has to be set up differently for Canada?',
@@ -143,7 +143,7 @@ ${saleRows}
 <p>Test 7 is the one that catches most faults. The GST/HST figure is 130.00 + 50.00 + 50.00 + 50.00 + 140.00, less the 130.00 on the credit note. Quebec's QST and British Columbia's PST are different taxes and belong on their own lines.</p>
 ${TOOL}
 <p>Your ticks stay in your browser. A provincial sales tax has its own list of what is taxable, so check your real products with your accountant as well.</p>
-${fig(4, 'AI-made picture of the office manager and a shop worker in coveralls at a desk in the shop office, comparing two printed invoices line by line beside a computer.', 'A real invoice from the new system, checked line by line against the old one before go-live.')}`,
+${fig(4, 'The office manager and a shop worker in coveralls at a desk in the shop office, comparing two printed invoices line by line beside a computer.', 'A real invoice from the new system, checked line by line against the old one before go-live.')}`,
     },
     {
       id: 'who-does-what', toc: 'Who does what', h2: 'Who should do what during the project?',
@@ -162,7 +162,7 @@ ${fig(4, 'AI-made picture of the office manager and a shop worker in coveralls a
 <p>TechAuditPros builds business software in Kochi, Kerala, India. We have no office in Canada. We work with Canadian businesses online, by video call, WhatsApp and email.</p>
 <p>You can see working systems before any decision, in our <a href="/demo/">live demos</a>, and you can ask for <a href="/erp-free-trial/">a two-week trial of the software</a> set up around your own way of working. Our page on <a href="/ca/erp/">custom ERP development for Canada</a> describes what we build. The same team builds websites and handles search, so your shop, your site and your system can share one set of data.</p>
 <p>We are not accountants, and we do not give tax advice. We build the system so that your accountant's answers can be entered as settings, and tested, as in the eight tests above.</p>
-${fig(5, 'AI-made picture of the owner of the fabrication shop on a phone call in the shop office, the shop floor visible through the window behind him.', 'One question about the plan, settled on a short call. Most of a project runs on calls and messages like this one.')}
+${fig(5, 'The owner of the fabrication shop on a phone call in the shop office, the shop floor visible through the window behind him.', 'One question about the plan, settled on a short call. Most of a project runs on calls and messages like this one.')}
 {{CTA}}`,
     },
   ],
@@ -194,5 +194,5 @@ ${fig(5, 'AI-made picture of the owner of the fabrication shop on a phone call i
     { label: 'Gouvernement du Québec: Obligations des commerces et des entreprises en matière de langue française (in French)', url: 'https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The pictures are AI-made, and the Hamilton fabrication shop is an example, not a client. The figures in the tests are worked from the rates published by the Canada Revenue Agency. This is general information, not tax or legal advice: check your own case with your accountant. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The Hamilton fabrication shop is an example, not a client. The figures in the tests are worked from the rates published by the Canada Revenue Agency. This is general information, not tax or legal advice: check your own case with your accountant. Checked on 28 December 2026.',
 };

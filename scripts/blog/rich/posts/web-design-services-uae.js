@@ -85,8 +85,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wsa-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wsa-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a dive instructor in a coral rash vest running along a quiet beach on the east coast of the UAE at golden hour with a pair of fins, while a colleague in a headscarf walks behind with a diving mask.',
-    caption: 'An AI-made picture. The reef needs no introduction. The website does, and in the UAE it should make one in two languages.' },
+    alt: 'A dive instructor in a coral rash vest running along a quiet beach on the east coast of the UAE at golden hour with a pair of fins, while a colleague in a headscarf walks behind with a diving mask.',
+    caption: ' The reef needs no introduction. The website does, and in the UAE it should make one in two languages.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Web design services for a UAE business should deliver eight things: page designs made for the phone first, words in English and Arabic, a mirrored right-to-left Arabic layout, a .ae domain held in your own name, forms that ask for consent, prices that include VAT, clear seller details, and a search set-up that Google and AI answers can read. Some of these are law, not taste. UAE consumer law asks for consumer information in Arabic, the VAT law puts the tax inside the advertised price, and the data protection law starts from consent.</p>`,
@@ -185,7 +185,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wsa-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-services-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four web design checks for UAE firms in 15 seconds: add Arabic for consumers, show prices with VAT, ask before you collect, and hold your own .ae domain. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four web design checks for UAE firms in 15 seconds: add Arabic for consumers, show prices with VAT, ask before you collect, and hold your own .ae domain.</figcaption>
 </figure>`,
     },
     {
@@ -253,5 +253,5 @@ ${TOOL}
     { label: 'W3C: Structural markup and right-to-left text in HTML', url: 'https://www.w3.org/International/questions/qa-html-dir' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Coral Bay Dive Centre is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. Demo Coral Bay Dive Centre is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

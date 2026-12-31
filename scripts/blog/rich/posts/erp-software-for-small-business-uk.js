@@ -70,8 +70,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'ebu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'ebu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a teal apron running along the sands at Whitby at golden hour with a wooden crate of raspberry-pink and teal enamel mugs, a colleague jogging behind her.',
-    caption: 'An AI-made picture. The dash to a customer is the enjoyable part. The record behind it should only be typed once.' },
+    alt: 'A woman in a teal apron running along the sands at Whitby at golden hour with a wooden crate of raspberry-pink and teal enamel mugs, a colleague jogging behind her.',
+    caption: ' The dash to a customer is the enjoyable part. The record behind it should only be typed once.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software for small business joins orders, stock and money in one system, so that each sale is typed once. A small UK firm is ready for it when the same sale is typed three times, several people change one sheet, or mistakes begin to reach customers. Until then a tidy spreadsheet is enough, and HMRC still accepts spreadsheets that pass their figures on by digital link. Start with three parts: orders, stock, and money in and out. The cost depends mostly on how many people log in, how many parts you need and how clean your records are.</p>`,
@@ -161,7 +161,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}ebu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/erp-software-for-small-business-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four ERP facts for small UK firms in 15 seconds: count the retyping, start with three parts, link your VAT figures digitally, and know your Making Tax Digital date. AI made the scenes; the four lines are our own.</figcaption>
+  <figcaption>Four ERP facts for small UK firms in 15 seconds: count the retyping, start with three parts, link your VAT figures digitally, and know your Making Tax Digital date.</figcaption>
 </figure>`,
     },
     {
@@ -234,5 +234,5 @@ ${TOOL}
     { label: 'GOV.UK: Data protection and your business', url: 'https://www.gov.uk/data-protection-your-business' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company and digital marketing agency ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Kittiwake Enamel is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software company and digital marketing agency ourselves, with the help of AI tools. Demo Kittiwake Enamel is invented, and so are the numbers on its screens. This is general information, not legal advice or tax advice for your case. Checked on 23 December 2026.',
 };

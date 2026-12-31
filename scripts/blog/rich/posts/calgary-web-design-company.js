@@ -46,8 +46,8 @@ module.exports = {
   llms: 'what a Calgary business owner should know before hiring a web design company, written by a team that states first that it is in Kochi, India, with no Calgary or Canadian office: a table comparing a Calgary studio you can visit, a Canadian remote agency and an overseas team, with honest drawbacks of each; what a Calgary website needs (a winter and summer season switch, seasonal and Alberta holiday hours, stock and pick-up times shown for today); the City of Calgary standard address format with its quadrant qualifier (NE, NW, SE, SW) and how to keep name, address and phone identical everywhere; service-area pages for Airdrie, Cochrane, Okotoks, Chestermere and Canmore that are not doorway pages (Google Search Central spam policies); a sample two-season website for a made-up ski and bike rental shop on desktop, tablet and phone; Alberta rules with official quotes (the Personal Information Protection Act, including telling people when a service provider outside Canada is used; 5% GST and no provincial sales tax; City of Calgary business registration, location approval, home occupation classes and the non-resident surcharge; the Internet Sales Contract Regulation); a checklist of 10 things a Calgary website should have; a 6-week launch plan timed to a season; and how TechAuditPros works with Calgary businesses online across a 12.5-hour time difference.',
 
   leadPic: { src: IMG + 'cgy-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a cheerful rental shop owner standing in the middle of a street that is snowy winter on his left and green summer on his right, holding skis in one hand and a bicycle in the other, with his wooden shop and the mountains behind him',
-    caption: 'An AI-made picture, taken from our short film: winter on one side of the road, summer on the other, and one shop ready for both. Scroll down for the two-season sample site we made for a shop like his.' },
+    alt: 'A cheerful rental shop owner standing in the middle of a street that is snowy winter on his left and green summer on his right, holding skis in one hand and a bicycle in the other, with his wooden shop and the mountains behind him',
+    caption: 'From our short film: winter on one side of the road, summer on the other, and one shop ready for both. Scroll down for the two-season sample site we made for a shop like his.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A Calgary web design company should build for how the city works: an address written with its quadrant (NW, NE, SW or SE) the same way everywhere, pages that change with the winter and summer seasons, honest pages for the nearby places you serve, and prices shown with 5% GST only, since Alberta has no provincial sales tax. It should also know Alberta's privacy law (PIPA) and the City's business rules. You can hire a Calgary studio you can visit, a Canadian remote agency or an overseas team. We are the third kind: based in Kochi, India, with no Canadian office.</p>`,
@@ -127,7 +127,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}cgy-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/calgary-web-design-company.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on an AI-made scene: one street, deep winter on the left and bright summer on the right, and a shop owner standing on the line with skis in one hand and a bike in the other, while a voice says "Every season brings new people to your door. Be ready for every one of them." The three sample screens follow, and our tagline closes it.</figcaption>
+  <figcaption>This 29-second film opens on a scene: one street, deep winter on the left and bright summer on the right, and a shop owner standing on the line with skis in one hand and a bike in the other, while a voice says "Every season brings new people to your door. Be ready for every one of them." The three sample screens follow, and our tagline closes it.</figcaption>
 </figure>
 <p>What to notice: the season switch sits above everything else, because a returning customer needs it first. The reservation page puts GST on its own line and lets the customer change any line before confirming. And the offers box starts empty while the customer ticks the waiver box: consent is asked for, never assumed.</p>`,
     },
@@ -209,7 +209,7 @@ module.exports = {
 
   video: {
     name: 'Two seasons, one website: a sample site for a Calgary rental shop',
-    description: 'In 29 seconds: an AI-made scene of one street that is winter on the left and summer on the right, where a rental shop owner stands on the line holding skis and a bicycle, with the spoken line "Every season brings new people to your door. Be ready for every one of them." and the on-screen words "Every season brings new people." and "Be ready for every one of them."; then the home page, the reservation page and the Find us page of the two-season sample site we made for an invented Calgary ski and bike rental shop; then the TechAuditPros tagline.',
+    description: 'In 29 seconds: a scene of one street that is winter on the left and summer on the right, where a rental shop owner stands on the line holding skis and a bicycle, with the spoken line "Every season brings new people to your door. Be ready for every one of them." and the on-screen words "Every season brings new people." and "Be ready for every one of them."; then the home page, the reservation page and the Find us page of the two-season sample site we made for an invented Calgary ski and bike rental shop; then the TechAuditPros tagline.',
     src: '/assets/videos/blog/calgary-web-design-company.mp4',
     poster: IMG + 'cgy-video-poster.jpg',
     duration: 'PT29S',
@@ -237,5 +237,5 @@ module.exports = {
     { label: 'Google Search Central: Spam policies for Google web search (doorway abuse)', url: 'https://developers.google.com/search/docs/essentials/spam-policies' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Ridge Rentals is a made-up business; its sample website was built by us for this guide on 11 December 2026, its address is invented and its phone number is a 555 number. City of Calgary, Alberta and federal rules are linked to their official sources above; this guide is not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Ridge Rentals is a made-up business; its sample website was built by us for this guide on 11 December 2026, its address is invented and its phone number is a 555 number. City of Calgary, Alberta and federal rules are linked to their official sources above; this guide is not legal or tax advice.',
 };

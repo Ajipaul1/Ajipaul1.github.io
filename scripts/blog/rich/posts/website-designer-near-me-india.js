@@ -75,8 +75,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wdn-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdn-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a very large container ship passing an Indian lighthouse at dusk, with a small girl on the rocks holding up a lamp.',
-    caption: 'An AI-made picture. The captain on that ship is her father. The short film below is about the one evening he was near.' },
+    alt: 'A very large container ship passing an Indian lighthouse at dusk, with a small girl on the rocks holding up a lamp.',
+    caption: ' The captain on that ship is her father. The short film below is about the one evening he was near.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A website designer near you is the right choice when the work needs somebody in your building often. For a small, clear website, one good freelancer is enough. For a large one that connects to stock, bookings or accounts, choose a team, and then distance matters less than answers. Whoever you pick, sign one page that gives you the design and the code, because Indian copyright law does not do that for you.</p>`,
@@ -148,7 +148,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wdn-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/website-designer-near-me-india.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second film in AI-made pictures and music. A captain's daughter follows her father's ship on a paper map. One evening the family page says he will pass her village. Sample screens close the film.</figcaption>
+  <figcaption>A 42-second film in pictures and music. A captain's daughter follows her father's ship on a paper map. One evening the family page says he will pass her village. Sample screens close the film.</figcaption>
 </figure>`,
     },
     {
@@ -213,7 +213,7 @@ ${TOOL}
 
   video: {
     name: 'Near: a short story about a ship and a lamp',
-    description: 'In 42 seconds, told in AI-made pictures and music: Tara, nine, lives in a fishing village in Kerala and moves a paper boat across a map, because her father Arjun is the captain of a very large ship. In the shipping company\'s office, Maya and Leo open a page for crew families. One evening the page says that his ship will pass the village. Tara runs to the lighthouse with a lamp. High on the bridge, her father sees the small light and answers. On-screen words: "Her father is always far away. Tonight the map said: near. So she ran with a lamp. Near is knowing where to look." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Tara, nine, lives in a fishing village in Kerala and moves a paper boat across a map, because her father Arjun is the captain of a very large ship. In the shipping company\'s office, Maya and Leo open a page for crew families. One evening the page says that his ship will pass the village. Tara runs to the lighthouse with a lamp. High on the bridge, her father sees the small light and answers. On-screen words: "Her father is always far away. Tonight the map said: near. So she ran with a lamp. Near is knowing where to look." Three sample screens follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/website-designer-near-me-india.mp4',
     poster: IMG + 'wdn-video-poster.jpg',
     duration: 'PT42S',
@@ -236,5 +236,5 @@ ${TOOL}
     { label: '.IN Registry: public domain search', url: 'https://www.registry.in/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top and the pictures in the film are AI-made. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Neelkadal Lines is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Neelkadal Lines is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

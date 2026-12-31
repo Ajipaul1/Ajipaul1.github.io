@@ -104,7 +104,7 @@ function bodyHtml() {
   b += '<!-- clt-upgrade v1 -->\n' + STYLE + '\n';
   b += '<section class="tap-section" id="city-body">\n    <div class="container">\n';
 
-  b += '        <figure class="clt-fig">\n            <img src="/assets/images/in/calicut-boutique-morning.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A boutique owner in Kozhikode slides open the glass door of her shop early in the morning, after rain">\n            <figcaption>A good morning starts with customers who already found you. Picture made with AI.</figcaption>\n        </figure>\n';
+  b += '        <figure class="clt-fig">\n            <img src="/assets/images/in/calicut-boutique-morning.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="A boutique owner in Kozhikode slides open the glass door of her shop early in the morning, after rain">\n            <figcaption>A good morning starts with customers who already found you.</figcaption>\n        </figure>\n';
 
   b += '        <div class="clt-facts">\n            <h2 class="section-title">The short version for a busy Kozhikode owner</h2>\n            <ul>\n' +
     '                <li>Google ranks local businesses on three things: how well your profile matches the search, how near you are to the person searching, and how well known you are. That is Google&rsquo;s own ' + a('local', 'explanation of local ranking') + '.</li>\n' +

@@ -37,8 +37,8 @@ module.exports = {
   llms: 'a plain guide to AI search optimization for United States business owners, written by a team that says first that it is in Kochi, India, with no US office: what AI search optimization is and how it relates to SEO, AEO, GEO and LLM SEO; how AI answers choose sources (query fan-out, search crawlers, passages that state a fact plainly); what Google\'s own guide to generative AI features asks for, quoted, including that no new machine readable files or AI text files are needed; a table of what changes and what stays between classic search results and AI answers; three sample screens for a made-up Columbus, Ohio coffee shop (an AI visibility check, an answer-first page and a drawn sample AI answer); a 30-day plan in five steps; how to measure with the Search Console generative AI performance report (impressions and clicks in AI Overviews and AI Mode); the owner\'s controls (snippet controls, the Search Console toggle and what opting out costs, Google-Extended, separate search and training crawlers); what nobody can promise, with Google\'s and the FTC\'s wording; and how TechAuditPros works with US businesses online across a 10.5 to 13.5 hour time difference.',
 
   leadPic: { src: IMG + 'aso-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a coffee shop owner standing in her doorway on a small-town American main street in the evening, as ribbons of golden light rise from the phones of people on the sidewalk and join into one glowing path that leads to her door.',
-    caption: 'An AI-made picture of the idea behind this guide: people ask their phones where to go, and the answer leads them to one door. Scroll down for the sample screens we built for a shop like hers.' },
+    alt: 'A coffee shop owner standing in her doorway on a small-town American main street in the evening, as ribbons of golden light rise from the phones of people on the sidewalk and join into one glowing path that leads to her door.',
+    caption: 'An The idea behind this guide: people ask their phones where to go, and the answer leads them to one door. Scroll down for the sample screens we built for a shop like hers.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>AI search optimization is the work of making your business easy for AI answers to find, understand and name: in Google's AI Overviews and AI Mode, and in assistants such as ChatGPT, Claude, Perplexity, Gemini and Copilot. It is not a trick and it is not a new file. Google says a page <q>must be indexed and eligible to be shown in Google Search with a snippet</q>, so it begins with ordinary good search work. Then it adds plain answers to real questions, business facts that match everywhere, open doors for the right AI crawlers, and a monthly check of how often you appear.</p>`,
@@ -110,7 +110,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}aso-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/ai-search-optimization-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on an AI-made scene: people on a main street look at their phones, and ribbons of golden light join into one path that leads to a coffee shop door, while a voice says, "People ask AI where to go now. Be the answer it gives." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on a scene: people on a main street look at their phones, and ribbons of golden light join into one path that leads to a coffee shop door, while a voice says, "People ask AI where to go now. Be the answer it gives." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: the check on the left is done by hand, by asking each question and writing down who was named. It needs no paid tool. The page in the middle states the opening time, the milk options and the address as plain sentences, so each small search from the fan-out finds its answer. The phone screen is the goal, and it is honest to say it will not appear every time.</p>`,
     },
@@ -188,7 +188,7 @@ module.exports = {
 
   video: {
     name: 'Be the answer AI gives: AI search optimization for a US coffee shop',
-    description: 'In 29 seconds: an AI-made scene of a small-town main street where ribbons of golden light rise from people\'s phones and join into one path leading to a coffee shop door, with the spoken line "People ask AI where to go now. Be the answer it gives." Then three sample screens for a made-up Columbus coffee shop: an AI visibility check across twelve customer questions, an answer-first page and a drawn sample AI answer.',
+    description: 'In 29 seconds: a scene of a small-town main street where ribbons of golden light rise from people\'s phones and join into one path leading to a coffee shop door, with the spoken line "People ask AI where to go now. Be the answer it gives." Then three sample screens for a made-up Columbus coffee shop: an AI visibility check across twelve customer questions, an answer-first page and a drawn sample AI answer.',
     src: '/assets/videos/blog/ai-search-optimization-usa.mp4',
     poster: IMG + 'aso-video-poster.jpg',
     duration: 'PT29S',
@@ -218,5 +218,5 @@ module.exports = {
     { label: 'Federal Trade Commission: The Consumer Reviews and Testimonials Rule, questions and answers', url: 'https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Lane Coffee is a made-up business; its sample screens were built by us for this guide on 11 December 2026, its address is invented, its phone number is a 555 number and the AI answer shown is our own drawing. Google, OpenAI, Perplexity and FTC wording is quoted from the official pages linked above, read on 11 December 2026; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Lane Coffee is a made-up business; its sample screens were built by us for this guide on 11 December 2026, its address is invented, its phone number is a 555 number and the AI answer shown is our own drawing. Google, OpenAI, Perplexity and FTC wording is quoted from the official pages linked above, read on 11 December 2026; this guide is not legal advice.',
 };

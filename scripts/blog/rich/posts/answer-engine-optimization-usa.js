@@ -33,8 +33,8 @@ module.exports = {
   llms: 'a practical guide to answer engine optimization (AEO) for United States business owners, by a team in Kochi, India with no US office: what answer engine optimization is; how an answer engine builds an answer, including Google\'s description of query fan-out; the answer-first pattern (the question as the heading, the reply in the first two sentences, then proof and the next step); three answers for a made-up Seattle bike shop rewritten before and after; where to find real customer questions; which format fits which type of question (definition, steps, table, yes or no, a range, a local answer); what makes an answer safe to quote; mistakes that undo the work, with Google\'s wording on scaled content and on special AI files; how to check the result by hand and in the Search Console generative AI report; a one-hour first exercise; three sample screens (one answer marked up, four answer shapes, a week of questions counted); and how TechAuditPros works with US businesses online.',
 
   leadPic: { src: IMG + 'aeo-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a bearded bike mechanic in a canvas apron fixing a wheel on a repair stand while a smiling cyclist in a dark coat stands beside him in a small workshop.',
-    caption: 'An AI-made picture of the idea behind this guide: someone nearby asked a question, and the answer led to this workshop. Scroll down for the sample screens.' },
+    alt: 'A bearded bike mechanic in a canvas apron fixing a wheel on a repair stand while a smiling cyclist in a dark coat stands beside him in a small workshop.',
+    caption: 'An The idea behind this guide: someone nearby asked a question, and the answer led to this workshop. Scroll down for the sample screens.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Answer engine optimization, or AEO, means writing your pages so that AI answers and assistants can take a correct, complete reply from them. The method is simple: collect the questions customers really ask, use each question as a heading, give the answer in the first two sentences with the numbers in it, and then add the detail. Keep the facts true and current. No special file or secret format is required. The page must be indexed, clear and worth quoting.</p>`,
@@ -151,7 +151,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}aeo-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/answer-engine-optimization-usa.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 29-second film opens on AI-made scenes: a cyclist with a flat tire asks her phone a question, walks her bike to a nearby workshop where the owner welcomes her, and watches him fix the wheel, as a voice says, "Someone nearby just asked a question. Make sure the answer leads to you." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 29-second film opens on scenes: a cyclist with a flat tire asks her phone a question, walks her bike to a nearby workshop where the owner welcomes her, and watches him fix the wheel, as a voice says, "Someone nearby just asked a question. Make sure the answer leads to you." Then come the three sample screens. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice: the new answer on the first screen is longer than the old one, and better for it. Answer-first does not mean short. It means the reader is never made to wait for the part they came for.</p>`,
     },
@@ -215,7 +215,7 @@ module.exports = {
 
   video: {
     name: 'Someone nearby just asked a question: answer engine optimization for US businesses',
-    description: 'In 29 seconds: AI-made scenes of a cyclist with a flat tire asking her phone a question, walking her bike to a nearby workshop where the owner welcomes her, and watching him fix the wheel, with the spoken line "Someone nearby just asked a question. Make sure the answer leads to you." Then three sample screens for a made-up Seattle bike shop: one answer before and after, four answer shapes on a page and a week of real questions counted.',
+    description: 'In 29 seconds: scenes of a cyclist with a flat tire asking her phone a question, walking her bike to a nearby workshop where the owner welcomes her, and watching him fix the wheel, with the spoken line "Someone nearby just asked a question. Make sure the answer leads to you." Then three sample screens for a made-up Seattle bike shop: one answer before and after, four answer shapes on a page and a week of real questions counted.',
     src: '/assets/videos/blog/answer-engine-optimization-usa.mp4',
     poster: IMG + 'aeo-video-poster.jpg',
     duration: 'PT29S',
@@ -240,5 +240,5 @@ module.exports = {
     { label: 'Perplexity: Perplexity Crawlers', url: 'https://docs.perplexity.ai/guides/bots' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on AI-made scenes. Demo Greenway Cycles is made up; its answers, times and sample screens were written and built by us for this guide on 12 December 2026, and no real business is shown. Google, OpenAI and Perplexity wording is quoted from the official pages linked above, read on 11 December 2026. The writing advice is our own practice and is marked as such.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Greenway Cycles is made up; its answers, times and sample screens were written and built by us for this guide on 12 December 2026, and no real business is shown. Google, OpenAI and Perplexity wording is quoted from the official pages linked above, read on 11 December 2026. The writing advice is our own practice and is marked as such.',
 };

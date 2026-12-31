@@ -9,7 +9,7 @@
 // Four pictures, no film; each shows a manufacturing software moment with other people.
 const IMG = '/assets/images/blog/erp-software-for-manufacturing-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}emc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}emc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -69,8 +69,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'emc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'emc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman with sleek dark hair in a low ponytail, in an ivory silk blouse, charcoal trousers and a long open rust-coloured wool coat, clear safety glasses pushed up on her head, laughing with a machinist beside a CNC machine as he holds a tablet turned away from the camera, with racks of aluminum bar behind them and autumn maples outside the open dock door.',
-    caption: 'An AI-made picture. The machinist knows what the job took. The system is there so the office knows it too, in the same minute.' },
+    alt: 'A young woman with sleek dark hair in a low ponytail, in an ivory silk blouse, charcoal trousers and a long open rust-coloured wool coat, clear safety glasses pushed up on her head, laughing with a machinist beside a CNC machine as he holds a tablet turned away from the camera, with racks of aluminum bar behind them and autumn maples outside the open dock door.',
+    caption: ' The machinist knows what the job took. The system is there so the office knows it too, in the same minute.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software for manufacturing is one system that follows material from the receiving door to the shipping dock: what came in, which lot went into which job, what each machine made and who received it. A Canadian manufacturer should also check that it can produce the records federal rules ask for: who you bought from and sold to, kept six years for consumer products; food traceability records within 24 hours; and the proof behind a certification of origin for at least five years.</p>`,
@@ -93,7 +93,7 @@ module.exports = {
 </table>
 </div>
 <p>Each row is one scan or one tap, done where the work happens. If somebody has to type the day's work into an office computer at five o'clock, the records fall behind the floor. Ask to see all five done on a tablet or a scanner, standing up.</p>
-${fig(2, 'AI-made picture of the same woman in her ivory silk blouse and long rust-coloured wool coat leading a short morning meeting on the plant floor, pointing at a whiteboard covered in rows of coloured magnetic blocks while three machinists in work shirts listen and one of them laughs.', 'The morning meeting: which job is on which machine today. The board and the system should agree.')}`,
+${fig(2, 'The same woman in her ivory silk blouse and long rust-coloured wool coat leading a short morning meeting on the plant floor, pointing at a whiteboard covered in rows of coloured magnetic blocks while three machinists in work shirts listen and one of them laughs.', 'The morning meeting: which job is on which machine today. The board and the system should agree.')}`,
     },
     {
       id: 'reorder', toc: 'Reorder point calculator', h2: 'When should you reorder a part or a material?',
@@ -103,7 +103,7 @@ ${fig(2, 'AI-made picture of the same woman in her ivory silk blouse and long ru
 <p>Lead time is the days from sending the order to having the material on your rack. Safety stock is the extra days you hold in case the truck is late. Try one part.</p>
 ${TOOL}
 <p>Do this for the twenty parts that stop the line. Then read the second half of the answer again: a reorder point set three years ago knows nothing about a lead time that has grown.</p>
-${fig(3, 'AI-made picture of the same woman in the parts crib of the plant, clear safety glasses pushed up on her head, scanning the label on a steel bin with a handheld scanner while the storekeeper, an older man in a navy work jacket, holds the bin out for her and smiles, with tall shelves of labelled bins behind them.', 'One scan at the bin. The count in the system is only as good as the last scan.')}
+${fig(3, 'The same woman in the parts crib of the plant, clear safety glasses pushed up on her head, scanning the label on a steel bin with a handheld scanner while the storekeeper, an older man in a navy work jacket, holds the bin out for her and smiles, with tall shelves of labelled bins behind them.', 'One scan at the bin. The count in the system is only as good as the last scan.')}
 <p>Good software keeps the three numbers on every item, works out the reorder point, and adds the item to a buying list the morning its stock crosses the line.</p>`,
     },
     {
@@ -141,7 +141,7 @@ ${fig(3, 'AI-made picture of the same woman in the parts crib of the plant, clea
 <p>Many Canadian plants sell into the United States, and many buy material there. Each direction has its own rule.</p>
 <p><strong>Selling: the certification of origin.</strong> To claim the lower CUSMA tariff, goods need a certification of origin. The Canada Border Services Agency says it has no prescribed format: it is a set of minimum data elements, which may be given on an invoice or any other document. One of them is the tariff classification of the good at the 6-digit level.</p>
 <p>The paper is the easy part. Article 5.8 of the agreement says an exporter or producer that completes a certification keeps all records needed to show the good is originating, for five years after the certification was completed, or longer if the country sets a longer period. That means the purchase, cost, value, shipping and payment for the good and for all materials used to make it, and the production itself. Records may be electronic if they can be promptly retrieved and printed.</p>
-${fig(4, 'AI-made picture of the same woman at the shipping dock of the plant in her long rust-coloured wool coat, checking a wrapped pallet of boxed metal parts against a clipboard of papers with a truck driver in a plaid jacket, both smiling, with bright red and orange autumn maples outside the open dock door.', 'At the dock door, the pallet, the papers and the system should agree before the truck leaves.')}
+${fig(4, 'The same woman at the shipping dock of the plant in her long rust-coloured wool coat, checking a wrapped pallet of boxed metal parts against a clipboard of papers with a truck driver in a plaid jacket, both smiling, with bright red and orange autumn maples outside the open dock door.', 'At the dock door, the pallet, the papers and the system should agree before the truck leaves.')}
 <p><strong>Buying: imported material.</strong> The agency's Memorandum D17-1-21 says importers keep, for six years following the importation, all records that relate to the origin, marking, purchase, importation, costs and value of commercial goods, the payment for them, and their sale or other disposal in Canada.</p>
 <p>For software this comes to one thing: the bill of materials and the purchase records must stay joined to the shipment. If you can open an order shipped four years ago and see which materials went into it and where they came from, the proof is there. Ask your customs broker which period applies to your own exports.</p>`,
     },
@@ -209,5 +209,5 @@ ${fig(4, 'AI-made picture of the same woman at the shipping dock of the plant in
     { label: 'Competition Bureau Canada: Guide to the Consumer Packaging and Labelling Act and Regulations', url: 'https://competition-bureau.canada.ca/en/how-we-foster-competition/education-and-outreach/publications/guide-consumer-packaging-and-labelling-act-and-regulations' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The pictures are AI-made. The record rules come from the pages of Health Canada, the Canadian Food Inspection Agency, Global Affairs Canada, the Canada Border Services Agency, the Canadian Centre for Occupational Health and Safety and the Competition Bureau listed above. Not every rule applies to every plant. This is general information, not legal or customs advice, so check your own case with your lawyer or customs broker. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The record rules come from the pages of Health Canada, the Canadian Food Inspection Agency, Global Affairs Canada, the Canada Border Services Agency, the Canadian Centre for Occupational Health and Safety and the Competition Bureau listed above. Not every rule applies to every plant. This is general information, not legal or customs advice, so check your own case with your lawyer or customs broker. Checked on 29 December 2026.',
 };

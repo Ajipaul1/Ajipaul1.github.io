@@ -69,8 +69,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'crw-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'crw-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a founder in a tailored royal blue coat and a yellow scarf running towards a very low camera on a path through golden prairie grass at golden hour, her long shadow reaching the lens, with a city skyline and snowy foothills small and far behind.',
-    caption: 'An AI-made picture. A low price gets you to the start line. The seven checks below decide whether you finish with a website that is yours.' },
+    alt: 'A founder in a tailored royal blue coat and a yellow scarf running towards a very low camera on a path through golden prairie grass at golden hour, her long shadow reaching the lens, with a city skyline and snowy foothills small and far behind.',
+    caption: ' A low price gets you to the start line. The seven checks below decide whether you finish with a website that is yours.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>The cheapest reliable website design is the lowest fixed price that still leaves the domain and the website in your name, with the date and the rounds of changes in writing. In 2026, published guides put a small business website at ₹10,000 to ₹50,000 in India, $700 to $2,000 for a budget package in the USA and £1,500 to £3,000 from an independent designer in the UK. Our starter website (up to 5 pages) starts at ₹7,999, $399, £299, CA$399, AED 1,199 or A$499: one-off, and live 7 working days after your text and photos arrive.</p>`,
@@ -154,7 +154,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}crw-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/cheapest-reliable-website-design.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you buy a cheap website, in 15 seconds: the domain, the written price and date, the rounds of changes, and the phone test. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you buy a cheap website, in 15 seconds: the domain, the written price and date, the rounds of changes, and the phone test.</figcaption>
 </figure>`,
     },
     {
@@ -232,5 +232,5 @@ ${TOOL}
     { label: 'web.dev: Web Vitals', url: 'https://web.dev/articles/vitals' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Blue Hive Honey is invented, and so are the dates and details on its screens. Our own prices are the ones on our price pages, and the going rates come from price guides and price lists published in 2026, so treat them as a guide. This is general information, not legal advice for your case. Checked on 24 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design company and software company ourselves, with the help of AI tools. Demo Blue Hive Honey is invented, and so are the dates and details on its screens. Our own prices are the ones on our price pages, and the going rates come from price guides and price lists published in 2026, so treat them as a guide. This is general information, not legal advice for your case. Checked on 24 December 2026.',
 };

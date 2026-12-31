@@ -8,7 +8,7 @@
 const IMG = '/assets/images/blog/ai-seo-agency-canada/';
 
 // Pictures redone 30 Dec 2026 on the owner's word (rule 8): candid and ordinary, nobody looks at the camera, a business that can afford real search work: a boutique hotel in Old Quebec with a front desk and staff. Reference photos of Quebec City hotel front desks looked at first.
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}aic-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}aic-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const ITEMS = [
   { k: 'llms', t: 'An llms.txt file', v: 'skip', w: 'Google Search does not use it. Keeping one for other services does no harm, but it is not a ranking job.' },
@@ -75,8 +75,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'aic-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'aic-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of the manager of a boutique hotel in Old Quebec in a dark blazer, standing behind the wooden front desk with a young clerk, both reading a printed sheet, an old stone wall and a snowy street behind them.',
-    caption: 'An AI-made picture. In Quebec the guest may ask her question in French. A French page gives the answer something of yours to quote.' },
+    alt: 'The manager of a boutique hotel in Old Quebec in a dark blazer, standing behind the wooden front desk with a young clerk, both reading a printed sheet, an old stone wall and a snowy street behind them.',
+    caption: ' In Quebec the guest may ask her question in French. A French page gives the answer something of yours to quote.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>An AI SEO agency helps your business get named and linked in AI answers, such as Google's AI Overviews and AI Mode, and in assistants like ChatGPT. Google says the work is still SEO: its AI features draw on the same index and ranking systems. So pay for pages that can be indexed, content that truly helps, complete business details and honest measurement. Google says you can ignore special AI files, chunking and bought mentions. In Canada, add French pages if you sell to French speakers.</p>`,
@@ -108,7 +108,7 @@ module.exports = {
 </div>
 <p class="rwx-hint">On a phone, swipe the table sideways to see every column.</p>
 <p>One honest note. This list is about Google Search. Other assistants make their own choices, and a file that Google ignores may be read elsewhere. We keep an llms.txt file on our own site for that reason. We do not sell it as a way to rank.</p>
-${fig(2, 'AI-made picture of the hotel manager at the desk in her small office, crossing lines off a printed quote with a pen, her laptop closed beside her.', 'Five lines crossed off a quote, after one reading of the list Google published.')}`,
+${fig(2, 'The hotel manager at the desk in her small office, crossing lines off a printed quote with a pen, her laptop closed beside her.', 'Five lines crossed off a quote, after one reading of the list Google published.')}`,
     },
     {
       id: 'sort-a-quote', toc: 'Sort your quote', h2: 'Which lines on your quote are worth the money?',
@@ -128,7 +128,7 @@ ${TOOL}
 <li><strong>Measure, then decide.</strong> Google points owners to Search Console to see how people find their content through AI Overviews and AI Mode, and suggests studying the pages with a high click-through rate.</li>
 </ol>
 <p>Notice what is missing: a promise. The guide says that meeting every requirement does not mean Google will crawl, index or serve a page. An agency that guarantees a place in AI answers is promising something Google itself will not.</p>
-${fig(3, 'AI-made picture of a traveller in a winter coat with a small suitcase, standing on a snowy street of old stone houses and speaking a question into her phone.', 'A traveller asks her phone where to stay. The answer is built from pages it can read and quote.')}`,
+${fig(3, 'A traveller in a winter coat with a small suitcase, standing on a snowy street of old stone houses and speaking a question into her phone.', 'A traveller asks her phone where to stay. The answer is built from pages it can read and quote.')}`,
     },
     {
       id: 'two-languages', toc: 'English and French', h2: 'Why does LLM SEO in Canada need two languages?',
@@ -142,7 +142,7 @@ ${fig(3, 'AI-made picture of a traveller in a winter coat with a small suitcase,
 <li><strong>One language per page.</strong> Google advises a single language for content and navigation, and against side-by-side translations.</li>
 </ul>
 <p>If you sell in Quebec, French is also a legal matter, not only a search one. Our guide to choosing an <a href="/blog/seo-company-canada/">SEO company in Canada</a> covers that rule and four others.</p>
-${fig(4, 'AI-made picture of the front desk clerk talking with a couple in winter coats who have just arrived at the hotel, a room key on the wooden desk between them.', 'The same question arrives in French and in English. Each language needs a page of its own.')}`,
+${fig(4, 'The front desk clerk talking with a couple in winter coats who have just arrived at the hotel, a room key on the wooden desk between them.', 'The same question arrives in French and in English. Each language needs a page of its own.')}`,
     },
     {
       id: 'our-work', toc: 'How we work', h2: 'An AI SEO agency for Canada: how TechAuditPros works',
@@ -150,7 +150,7 @@ ${fig(4, 'AI-made picture of the front desk clerk talking with a couple in winte
 <p>TechAuditPros is based in Kochi, Kerala, India. We have no office in Canada. We work with Canadian businesses online, by video call, WhatsApp and email.</p>
 <p>We treat SEO, AEO and GEO as one job, as our <a href="/seo-aeo-geo/">service page</a> explains, and we start where Google's guide starts: can your pages be indexed, and do they answer real questions? Your accounts stay in your name, and we are added as users, so every number we report is one you can open yourself.</p>
 <p>For the wider picture, see our <a href="/ca/seo-services/">SEO services for Canadian businesses</a>. If you want to know which AI crawlers may read a site, and how to allow or refuse each one, our <a href="/blog/ai-seo-agency-uk/">guide to the robots, by name</a> has a file builder. And you can begin with <a href="/seo-free-trial/">two weeks of real work</a> before you decide.</p>
-${fig(5, 'AI-made picture of the hotel manager standing by the lobby window in the evening, reading a message on her phone, the front desk softly lit behind her.', 'A short message from our team in Kochi, read between two check-ins. We work by video call, WhatsApp and email.')}
+${fig(5, 'The hotel manager standing by the lobby window in the evening, reading a message on her phone, the front desk softly lit behind her.', 'A short message from our team in Kochi, read between two check-ins. We work by video call, WhatsApp and email.')}
 {{CTA}}`,
     },
   ],
@@ -183,5 +183,5 @@ ${fig(5, 'AI-made picture of the hotel manager standing by the lobby window in t
     { label: 'Gouvernement du Québec: Obligations des commerces et des entreprises en matière de langue française (in French)', url: 'https://www.quebec.ca/culture/langue-francaise/exercer-droits-langue-francaise/obligations' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the hotel in Old Quebec is an example, not a client. Google updates its guidance, so read the linked pages for the current wording. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The hotel in Old Quebec is an example, not a client. Google updates its guidance, so read the linked pages for the current wording. Checked on 28 December 2026.',
 };

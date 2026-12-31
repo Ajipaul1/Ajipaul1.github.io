@@ -127,8 +127,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'dma-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'dma-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a woman in a tailored navy trouser suit and a coral pink silk scarf running towards the camera on the wet sand of a wide, empty beach in Ras Al Khaimah at golden hour, with rugged mountains far behind her.',
-    caption: 'An AI-made picture. One runner, one direction. Marketing for a small business starts the same way: with one channel, chosen on purpose.' },
+    alt: 'A woman in a tailored navy trouser suit and a coral pink silk scarf running towards the camera on the wet sand of a wide, empty beach in Ras Al Khaimah at golden hour, with rugged mountains far behind her.',
+    caption: ' One runner, one direction. Marketing for a small business starts the same way: with one channel, chosen on purpose.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A digital marketing agency in the UAE sells five main channels: search (SEO and AI answers), paid ads, social media, email and WhatsApp. A small business should start with one or two: the channel its customers already use to find it, and one it still owns when the invoices stop. Keep every account in your own name. UAE telemarketing rules penalise marketing calls outside 9:00 am to 6:00 pm, individuals who advertise on social media need a permit, and the data protection law starts from consent.</p>`,
@@ -212,7 +212,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}dma-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/digital-marketing-agency-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four marketing checks for UAE firms in 15 seconds: own every account, pick one channel first, ask before you message, and call only between 9 am and 6 pm. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four marketing checks for UAE firms in 15 seconds: own every account, pick one channel first, ask before you message, and call only between 9 am and 6 pm.</figcaption>
 </figure>`,
     },
     {
@@ -286,5 +286,5 @@ ${TOOL}
     { label: 'Google Advertising Policies Help: Google third-party policy', url: 'https://support.google.com/adspolicy/answer/6086450?hl=en-GB' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Sunrise Yoga Loft is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Sunrise Yoga Loft is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
 };

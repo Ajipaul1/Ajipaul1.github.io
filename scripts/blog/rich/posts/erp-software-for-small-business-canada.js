@@ -11,7 +11,7 @@
 // No competitor names, no prices. Four pictures, no film; each shows a small business moving from spreadsheets to one system.
 const IMG = '/assets/images/blog/erp-software-for-small-business-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -72,8 +72,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman with loose auburn hair, in an emerald green wrap dress under an open camel wool coat, smiling at the counter of her outdoor gear and coffee shop in Vancouver as she holds a tablet turned away from the camera and hands a folded rain jacket to a customer, with kayaks on the wall and the harbour and mountains through the window.',
-    caption: 'An AI-made picture. One tablet at the counter: the sale, the stock and the invoice are entered once, not three times.' },
+    alt: 'A young woman with loose auburn hair, in an emerald green wrap dress under an open camel wool coat, smiling at the counter of her outdoor gear and coffee shop in Vancouver as she holds a tablet turned away from the camera and hands a folded rain jacket to a customer, with kayaks on the wall and the harbour and mountains through the window.',
+    caption: ' One tablet at the counter: the sale, the stock and the invoice are entered once, not three times.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software for a small business is one system that holds stock, orders, purchasing and accounts, so each figure is typed once. A Canadian small business is ready for it when the same data is typed again between accounting software and spreadsheets every week. Start with one module, usually stock and orders, and keep your accounting software linked to it. The system must keep your records in Canada, in English or French, hold a year-end inventory, and keep everything readable for six years.</p>`,
@@ -124,7 +124,7 @@ ${TOOL}
 </table>
 </div>
 <p>Notice what is missing from the middle column: the accounts. Keep the accounting software you have for the first stage. Your bookkeeper knows it, and your year-end is built on it. A good first module sends its invoices and supplier bills across without anyone typing them again. The books move last, if at all.</p>
-${fig(2, 'AI-made picture of the same woman in her emerald green wrap dress and open camel wool coat at the back door of her shop, laughing with a young staff member in a work apron as they check a delivery of boxed paddles and rain jackets against a tablet turned away from the camera, with the harbour behind them.', 'Stock is the usual first module. A delivery is checked in once, at the door, and every screen in the shop knows about it.')}
+${fig(2, 'The same woman in her emerald green wrap dress and open camel wool coat at the back door of her shop, laughing with a young staff member in a work apron as they check a delivery of boxed paddles and rain jackets against a tablet turned away from the camera, with the harbour behind them.', 'Stock is the usual first module. A delivery is checked in once, at the door, and every screen in the shop knows about it.')}
 <p>One rule holds whatever you choose: one item list. If the till, the website and the stock room each keep their own, no software can make them agree.</p>`,
     },
     {
@@ -165,7 +165,7 @@ ${fig(2, 'AI-made picture of the same woman in her emerald green wrap dress and 
 <li><strong>Check the totals.</strong> The stock value and the unpaid totals in the new system should match the frozen sheets to the cent.</li>
 <li><strong>Store two copies.</strong> One on the office computer, and one in a back-up that sits in Canada.</li>
 </ol>
-${fig(3, 'AI-made picture of the same woman in her emerald green wrap dress and camel wool coat at a small table in the coffee roasting corner of her shop, laughing with her bookkeeper, an older woman in glasses and a grey cardigan, over a laptop turned away from the camera, with paper ledgers set aside and sacks of coffee beans behind them.', 'Bring the bookkeeper in on the day the totals are checked. The old sheets are frozen and kept, not thrown away.')}
+${fig(3, 'The same woman in her emerald green wrap dress and camel wool coat at a small table in the coffee roasting corner of her shop, laughing with her bookkeeper, an older woman in glasses and a grey cardigan, over a laptop turned away from the camera, with paper ledgers set aside and sacks of coffee beans behind them.', 'Bring the bookkeeper in on the day the totals are checked. The old sheets are frozen and kept, not thrown away.')}
 <p>Ask your bookkeeper to join you for the third job. Our guide to <a href="/blog/erp-implementation-canada/">ERP implementation in Canada</a> covers the best day to switch and the tests to run before it.</p>`,
     },
     {
@@ -193,7 +193,7 @@ ${fig(3, 'AI-made picture of the same woman in her emerald green wrap dress and 
 <li><strong>Measure again.</strong> After three months, run the hours calculator with new numbers. If the hours have not dropped, fix that first.</li>
 <li><strong>Then the next module.</strong> Each part earns its place the same way.</li>
 </ol>
-${fig(4, 'AI-made picture of the same woman in her emerald green wrap dress and open camel wool coat walking the shop floor between racks of rain jackets and a row of kayaks, smiling as a young employee beside her holds a small handheld scanner up to a shelf of gear, with water and mountains outside the window.', 'One product group first. The team learns the scanner on paddling gear, and the coffee side follows when the numbers agree.')}
+${fig(4, 'The same woman in her emerald green wrap dress and open camel wool coat walking the shop floor between racks of rain jackets and a row of kayaks, smiling as a young employee beside her holds a small handheld scanner up to a shelf of gear, with water and mountains outside the window.', 'One product group first. The team learns the scanner on paddling gear, and the coffee side follows when the numbers agree.')}
 <p>A small first step has a small cost, and a small cost of being wrong. Be careful with any plan that switches everything on at once.</p>`,
     },
     {
@@ -239,5 +239,5 @@ ${fig(4, 'AI-made picture of the same woman in her emerald green wrap dress and 
     { label: 'BC Laws: Employment Standards Act (British Columbia), section 28, payroll records', url: 'https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96113_01' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The pictures are AI-made. The record rules come from the Income Tax Act, the Income Tax Regulations and the Excise Tax Act as published by the Department of Justice Canada, the record-keeping guidance from the Canada Revenue Agency, the privacy rules from the federal privacy law and the Office of the Privacy Commissioner of Canada, the payroll rule from BC Laws, and the small business figures from Innovation, Science and Economic Development Canada. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a software development company ourselves, with the help of AI tools. The record rules come from the Income Tax Act, the Income Tax Regulations and the Excise Tax Act as published by the Department of Justice Canada, the record-keeping guidance from the Canada Revenue Agency, the privacy rules from the federal privacy law and the Office of the Privacy Commissioner of Canada, the payroll rule from BC Laws, and the small business figures from Innovation, Science and Economic Development Canada. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
 };

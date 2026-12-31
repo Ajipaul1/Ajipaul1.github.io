@@ -72,8 +72,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wcd-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wcd-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a flower studio founder in a teal blazer running along a sandy Dubai beach at golden hour with a bouquet of white and peach flowers, seen from a low camera, the city skyline far behind her.',
-    caption: 'An AI-made picture. Getting the flowers to the customer is the easy part. First, choose who builds the website with care.' },
+    alt: 'A flower studio founder in a teal blazer running along a sandy Dubai beach at golden hour with a bouquet of white and peach flowers, seen from a low camera, the city skyline far behind her.',
+    caption: ' Getting the flowers to the customer is the easy part. First, choose who builds the website with care.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Before you hire a web design company in Dubai, ask for its trade licence number and the authority that issued it, then look it up yourself. The UAE's National Economic Register shows the licence details the government has on record, and Dubai's economy department has its own licence search. Ask whether the company is mainland or free zone. Put in the contract that your business holds the domain, the site files and the hosting account. Open an Arabic site it built on your own phone, and ask which country the server sits in.</p>`,
@@ -160,7 +160,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wcd-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-company-dubai.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before you hire a web design company in Dubai, in 15 seconds: look up the trade licence, ask mainland or free zone, keep the domain password, and ask where the site is hosted. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before you hire a web design company in Dubai, in 15 seconds: look up the trade licence, ask mainland or free zone, keep the domain password, and ask where the site is hosted.</figcaption>
 </figure>`,
     },
     {
@@ -230,5 +230,5 @@ ${TOOL}
     { label: 'Google Search Central: Managing multi-regional and multilingual sites', url: 'https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Jumeirah Bloom is invented, and so are Company A and the details on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web design and software company ourselves, with the help of AI tools. Demo Jumeirah Bloom is invented, and so are Company A and the details on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

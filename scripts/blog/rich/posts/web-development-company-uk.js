@@ -62,8 +62,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wdu-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wdu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of classic yachts with crimson sails racing past white chalk cliffs at sunrise, with dolphins leaping in front of them.',
-    caption: 'An AI-made picture. What Nell builds is easy to love. What her buyer could see of it from Dubai was, until now, a telephone.' },
+    alt: 'Classic yachts with crimson sails racing past white chalk cliffs at sunrise, with dolphins leaping in front of them.',
+    caption: ' What Nell builds is easy to love. What her buyer could see of it from Dubai was, until now, a telephone.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Hire a web development company in the UK when customers need to do something on your site, not just read it. If they ask general questions, a good website is enough. If they book times or check stock, the website has to be connected to your systems. If they want to see their own orders, papers or progress, you need a web app with a login. Build one screen first, for the call you hear most. Agree the security, the data contract and the handover in writing before any work starts.</p>`,
@@ -122,7 +122,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wdu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-development-company-uk.mp4" type="video/mp4" />
   </video>
-  <figcaption>Website or web app? Four things to settle before you pay a developer, in 15 seconds: who sees what, your most asked question, one screen first, and passkeys instead of passwords. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Website or web app? Four things to settle before you pay a developer, in 15 seconds: who sees what, your most asked question, one screen first, and passkeys instead of passwords.</figcaption>
 </figure>`,
     },
     {
@@ -212,5 +212,5 @@ ${TOOL}
     { label: 'GOV.UK: Data protection and your business', url: 'https://www.gov.uk/data-protection-your-business' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Fairlead Yachts is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development and software company ourselves, with the help of AI tools. Demo Fairlead Yachts is invented. This is general information, not legal advice for your case. Checked on 16 December 2026.',
 };

@@ -21,7 +21,7 @@ module.exports = {
   leadPic: {
     src: IMG + '/shop-owner-local-or-remote.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling shop owner on an American main street beside a laptop, with a map pin outside the window and a dotted line to a designer working far away',
-    caption: 'An illustration of the idea, made with an AI image tool: the pin outside your window is one way to find a web design company, and the dotted line is another. The real screens are in the sections below.',
+    caption: 'The idea in one picture: the pin outside your window is one way to find a web design company, and the dotted line is another. The real screens are in the sections below.',
   },
 
   answerHtml: `
@@ -212,5 +212,5 @@ module.exports = {
     { label: 'web.dev: Core Web Vitals', url: 'https://web.dev/articles/vitals' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labeled as one. The screens and the video show our own live website, captured on December 9, 2026. US points are linked to their official sources above. This guide is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens and the video show our own live website, captured on December 9, 2026. US points are linked to their official sources above. This guide is general information, not legal advice.',
 };

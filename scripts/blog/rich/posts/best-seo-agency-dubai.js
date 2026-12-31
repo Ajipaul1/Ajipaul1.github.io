@@ -81,8 +81,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'bsd-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'bsd-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a man in a midnight blue linen suit with a saffron orange pocket square running along the crest of a golden desert dune at golden hour, sand flying from his shoes, the Dubai skyline with one very tall slender tower small in the distance.',
-    caption: 'An AI-made picture. The skyline is full of agencies. No list can cross the sand for you, and the run is shorter than it looks.' },
+    alt: 'A man in a midnight blue linen suit with a saffron orange pocket square running along the crest of a golden desert dune at golden hour, sand flying from his shoes, the Dubai skyline with one very tall slender tower small in the distance.',
+    caption: ' The skyline is full of agencies. No list can cross the sand for you, and the run is shorter than it looks.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>There is no single best SEO agency in Dubai, and the top 10 lists that answer this search are not neutral judges. Some sell their top places, some are written by an agency that ranks itself first, and stars and awards prove less than they seem to. Use a list for names, not for the order. Check five things on it: how it ranked, its date, whether places are paid for, links to proof, and named weaknesses. Then test ten names yourself and keep three. One afternoon is enough.</p>`,
@@ -179,7 +179,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}bsd-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/best-seo-agency-dubai.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks for a Dubai top 10 list in 15 seconds: ask how the order was made, look for the word sponsored, read ten reviews instead of the count, and keep three to call. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks for a Dubai top 10 list in 15 seconds: ask how the order was made, look for the word sponsored, read ten reviews instead of the count, and keep three to call.</figcaption>
 </figure>`,
     },
     {
@@ -248,5 +248,5 @@ ${TOOL}
     { label: 'UAE Government portal: Media regulation', url: 'https://u.ae/en/media/media-in-the-uae/media-regulation' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Copper Kettle Coffee Roasters is invented, and so are the agencies and the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. Demo Copper Kettle Coffee Roasters is invented, and so are the agencies and the numbers on its screens. This is general information, not legal advice for your case. Checked on 28 December 2026.',
 };

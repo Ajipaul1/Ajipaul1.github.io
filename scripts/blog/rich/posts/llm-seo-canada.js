@@ -13,7 +13,7 @@
 // manufacturer in Vaughan, Ontario (reference photos of Ontario cabinet makers looked at first on Google Images).
 const IMG = '/assets/images/blog/llm-seo-canada/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lmc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lmc-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const ASK = [
   'Who is [your business name], and what do they do?',
@@ -87,8 +87,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lmc-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lmc-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of the owner of a kitchen cabinet manufacturing company in Ontario at her office desk, speaking a question into her phone, a laptop and cabinet door samples in front of her and the factory floor behind the window.',
-    caption: 'An AI-made picture. Buyers now ask an assistant before they ask a person. The question in the office: does it name us?' },
+    alt: 'The owner of a kitchen cabinet manufacturing company in Ontario at her office desk, speaking a question into her phone, a laptop and cabinet door samples in front of her and the factory floor behind the window.',
+    caption: ' Buyers now ask an assistant before they ask a person. The question in the office: does it name us?' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span> LLM SEO means making your business easy for AI assistants to find, understand and quote. LLM stands for large language model, the kind of software behind those assistants. Google says that "optimizing for generative AI search is optimizing for the search experience, and thus still SEO". In our own test of 14 Canadian buying questions, each AI answer linked to 8.5 websites on average, about a third of the linked pages were price or offer pages, and 36 of the 91 websites had a .ca address.</p>`,
@@ -102,7 +102,7 @@ module.exports = {
 <li><strong>It can understand you.</strong> Your name, place, services and terms are written as plain facts, and they are the same everywhere.</li>
 <li><strong>It has a reason to choose you.</strong> Your page answers the buyer's question better than the other pages it read.</li>
 </ol>
-${fig(2, 'AI-made picture of a couple in their half-renovated kitchen in a Canadian house, the old cabinets removed and snow outside the window, the man speaking a question into his phone while the woman looks at it with him.', 'Where the search starts now: a spoken question in a half-finished kitchen, and an answer that names three or four companies.')}
+${fig(2, 'A couple in their half-renovated kitchen in a Canadian house, the old cabinets removed and snow outside the window, the man speaking a question into his phone while the woman looks at it with him.', 'Where the search starts now: a spoken question in a half-finished kitchen, and an answer that names three or four companies.')}
 ${US('the first call is 30 minutes, and it starts with the questions your buyers ask, not with a package.')}` },
 
     { id: 'google', toc: "Google's view", h2: 'What Google says about optimizing for AI answers', html: `
@@ -146,14 +146,14 @@ ${US('we publish the misses with the hits. A result you cannot check is not a re
 <li><strong>A .ca address is not a condition.</strong> 55 of the 91 websites linked for these Canadian questions did not have one. Ours does not. What the page says counts for more than how its address ends.</li>
 <li><strong>New pages are read quickly, but only on narrow questions.</strong> The page that was linked six times was three days old. That fits Google's statement that its AI features are "rooted in our core Search ranking and quality systems": once a page is indexed, it can be used. On the website price questions, where many Canadian companies publish prices, the same site was not named at all. A crowded question takes more than one clear page.</li>
 </ol>
-${fig(4, 'AI-made picture of the showroom of the cabinet company: an employee in a plain polo shirt shows a white cabinet door sample to the couple from the kitchen, while the owner stands a few steps behind them.', 'What a good answer leads to: the couple from the kitchen, now in the showroom, with a sample in their hands.')}
+${fig(4, 'The showroom of the cabinet company: an employee in a plain polo shirt shows a white cabinet door sample to the couple from the kitchen, while the owner stands a few steps behind them.', 'What a good answer leads to: the couple from the kitchen, now in the showroom, with a sample in their hands.')}
 ${US('your price and terms page is among the first pages we read, because it is where a buying question leads.')}` },
 
     { id: 'sheet', toc: 'Your test sheet', h2: 'Run the test on your own business: a 15-box sheet', html: `
 <p>You can run the same kind of test in about fifteen minutes. Put the five questions below to three assistants, with your own business, service and place in the brackets. Tick a box each time your business is named in the answer. Open a new chat for each question, signed out if you can, so the assistant does not already know who you are.</p>
 ${TOOL}
 <p>Write the date on the sheet and keep it. Run it again next month with the same five questions. The change between two sheets tells you more than either sheet alone. Search Console's report on generative AI features shows the other half: which of your pages were shown.</p>
-${fig(3, 'AI-made picture of the owner at her office desk on a laptop video call split into four squares, three members of our team each at their own desk and her own face in the fourth, while she writes in a notebook.', 'A first call with our team in Kochi, by video. We work with Canadian businesses online: by video call, WhatsApp and email.')}
+${fig(3, 'The owner at her office desk on a laptop video call split into four squares, three members of our team each at their own desk and her own face in the fourth, while she writes in a notebook.', 'A first call with our team in Kochi, by video. We work with Canadian businesses online: by video call, WhatsApp and email.')}
 ${US('bring your sheet to the first call. It shows in two minutes where the work should start.')}` },
 
     { id: 'canada', toc: 'Canadian details', h2: 'LLM SEO details that are particular to Canada', html: `
@@ -174,7 +174,7 @@ ${US('the plan names each city and each language on its own line, so nothing is 
 <li><strong>Your accounts stay yours.</strong> Your accounts stay in your name, and we are added as users.</li>
 </ol>
 <p>The same team builds websites and business software, so a page that needs rebuilding does not wait for another supplier. The aim is a long partnership: we do the patient work, your business is named more often, and we grow with it.</p>
-${fig(5, 'AI-made picture of the factory floor of the cabinet company, two workers in safety glasses assembling a cabinet at a bench, the owner walking past them on a phone call.', 'Work goes on at the benches. The owner takes a call with our team on her way across the floor.')}
+${fig(5, 'The factory floor of the cabinet company, two workers in safety glasses assembling a cabinet at a bench, the owner walking past them on a phone call.', 'Work goes on at the benches. The owner takes a call with our team on her way across the floor.')}
 {{CTA}}` },
   ],
 
@@ -205,5 +205,5 @@ ${fig(5, 'AI-made picture of the factory floor of the cabinet company, two worke
     { label: 'Google Business Profile Help: Tips to improve your local ranking on Google', url: 'https://support.google.com/business/answer/7091?hl=en' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made, and the cabinet maker in Vaughan is an example, not a client. The test figures are our own count of 14 answers from Google\'s AI Mode, saved on 24 December 2026. Sorting pages by their address is a judgement, so a second count may differ by a page or two. The lines in quotation marks come from Google\'s own pages, read on 30 December 2026. Pages and AI answers change, so open the sources below before you rely on a line.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The cabinet maker in Vaughan is an example, not a client. The test figures are our own count of 14 answers from Google\'s AI Mode, saved on 24 December 2026. Sorting pages by their address is a judgement, so a second count may differ by a page or two. The lines in quotation marks come from Google\'s own pages, read on 30 December 2026. Pages and AI answers change, so open the sources below before you rely on a line.',
 };

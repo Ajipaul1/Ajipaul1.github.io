@@ -28,7 +28,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'bw-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling plumber sitting in the open door of his white van reading a new job on his phone, a timber Queenslander house and a purple jacaranda behind him',
-    caption: 'An AI-made illustration: the job came in while he was on the road. A sample homepage we designed follows below.' },
+    caption: 'The job came in while he was on the road. A sample homepage we designed follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Choose a Brisbane web design company on what it will deliver, not on how its own website looks. A good one builds a site that works on a phone first, loads fast, makes calling or booking one tap away, has a page for the services and suburbs you cover, and respects Australian rules on reviews, accessibility, privacy and email. Make sure your business owns the domain, the hosting account and the content, ask to click through live sites the company has built, and get a written plan and price before any work begins.</p>`,
@@ -52,7 +52,7 @@ module.exports = {
     {
       id: 'see-it', toc: 'See a sample', h2: 'See it: a sample homepage for a Brisbane tradie',
       html: `
-<p>To show what the list above looks like in practice, we designed a homepage for a made-up business, Demo Plumbing Co., serving Brisbane's north side. It is a sample made for this guide, marked as one on every screen, and it has no reviews because a made-up business has no customers. The photo in it is AI-made.</p>
+<p>To show what the list above looks like in practice, we designed a homepage for a made-up business, Demo Plumbing Co., serving Brisbane's north side. It is a sample made for this guide, marked as one on every screen, and it has no reviews because a made-up business has no customers.</p>
 <figure class="rwx-fig">
   <div class="rwx-devices two">
     <div class="rwx-dev desk"><img src="${IMG}bw-desk.webp" alt="Sample homepage for a made-up Brisbane plumber on a desktop: headline about blocked drains sorted today, call and text a photo buttons, three promises, a photo of a plumber at work and a next free slot card" width="1600" height="1000" loading="lazy" decoding="async" /></div>
@@ -64,7 +64,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}bw-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-company-brisbane.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 30 seconds. It opens on an AI-made scene of a dark street where one shop lights up and the streetlights form a path to its door, then shows the sample homepage on a desktop and a phone.</figcaption>
+  <figcaption>About 30 seconds. It opens on a scene of a dark street where one shop lights up and the streetlights form a path to its door, then shows the sample homepage on a desktop and a phone.</figcaption>
 </figure>
 <figure class="rwx-fig">
   <div class="rwx-devices two">
@@ -160,7 +160,7 @@ module.exports = {
 
   video: {
     name: 'Hard to find? Not any more: web design for Brisbane businesses',
-    description: 'A 30-second film. An AI-made opening scene shows a dark subtropical street at dusk where one small shop lights up and the streetlights switch on one by one, forming a path that leads people to its door, then a sample homepage we designed for a made-up Brisbane plumber on a desktop and a phone.',
+    description: 'A 30-second film. A opening scene shows a dark subtropical street at dusk where one small shop lights up and the streetlights switch on one by one, forming a path that leads people to its door, then a sample homepage we designed for a made-up Brisbane plumber on a desktop and a phone.',
     src: '/assets/videos/blog/web-design-company-brisbane.mp4',
     poster: IMG + 'bw-video-poster.jpg',
     duration: 'PT30S',
@@ -184,5 +184,5 @@ module.exports = {
     { label: 'auDA: com.au domain names', url: 'https://www.auda.org.au/au-domain-names/the-different-au-domain-names/com-au-domain-names/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Plumbing Co. is a made-up business; its sample homepage was designed by us for this guide on 10 December 2026, its photo is AI-made, and it shows no reviews. Australian rules are linked to their official sources above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Plumbing Co. is a made-up business; its sample homepage was designed by us for this guide on 10 December 2026 and it shows no reviews. Australian rules are linked to their official sources above; this guide is not legal advice.',
 };

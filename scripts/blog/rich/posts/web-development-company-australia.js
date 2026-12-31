@@ -31,7 +31,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'wd-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling removalist standing at the open back of a white moving truck full of boxes, reading a tablet, with gum trees and a red-brick house behind him',
-    caption: 'An AI-made illustration: the bookings arrive on their own while he works. A sample web app we built follows below.' },
+    caption: 'The bookings arrive on their own while he works. A sample web app we built follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Hire a web development company on what it will build and hand over, not on its portfolio alone. Ask it to show a working sample of the kind of system you need, put the scope and price in writing, and test everything on a private preview before launch. In Australia, make sure the contract says your business owns the new code, design and content (Business Queensland notes that a contractor otherwise keeps it), that the developer follows ASD's website security advice, and that on launch day you hold the domain, hosting, code and every login.</p>`,
@@ -77,7 +77,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}wd-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-development-company-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 29 seconds. It opens on an AI-made scene of moving boxes floating out of a house and packing themselves into a truck, then shows the sample web app on a phone, a desktop and a tablet.</figcaption>
+  <figcaption>About 29 seconds. It opens on a scene of moving boxes floating out of a house and packing themselves into a truck, then shows the sample web app on a phone, a desktop and a tablet.</figcaption>
 </figure>
 <p>A design-only website would stop at a contact form. The development work is everything behind it: the booking rules, the dashboard, the texts, the crew view and the record of every job. When you talk to a web development company, ask it to show you something similar that it has built and let you click through it.</p>`,
     },
@@ -203,7 +203,7 @@ module.exports = {
 
   video: {
     name: 'Now it books itself: web development for Australian businesses',
-    description: 'A 29-second film. An AI-made opening scene shows moving boxes floating out of a house on a leafy Australian street and packing themselves into a truck while a removalist smiles at his tablet, then a sample booking web app we built for a made-up Melbourne removals company on a phone, a desktop and a tablet.',
+    description: 'A 29-second film. A opening scene shows moving boxes floating out of a house on a leafy Australian street and packing themselves into a truck while a removalist smiles at his tablet, then a sample booking web app we built for a made-up Melbourne removals company on a phone, a desktop and a tablet.',
     src: '/assets/videos/blog/web-development-company-australia.mp4',
     poster: IMG + 'wd-video-poster.jpg',
     duration: 'PT29S',
@@ -228,5 +228,5 @@ module.exports = {
     { label: 'W3C: Web Content Accessibility Guidelines (WCAG) overview', url: 'https://www.w3.org/WAI/standards-guidelines/wcag/' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Removals Co. is a made-up business; its sample web app was built by us for this guide on 10 December 2026, and its names and moves are invented. Australian rules are linked to their official sources above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Removals Co. is a made-up business; its sample web app was built by us for this guide on 10 December 2026, and its names and moves are invented. Australian rules are linked to their official sources above; this guide is not legal advice.',
 };

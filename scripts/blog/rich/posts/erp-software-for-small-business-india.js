@@ -7,7 +7,7 @@
 // No competitor names, no prices. Four pictures, no film; each shows a small business moving from registers to one system.
 const IMG = '/assets/images/blog/erp-software-for-small-business-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}esi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -90,8 +90,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'esi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'esi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a mustard yellow Patiala suit with a bright pink phulkari dupatta, gold jhumka earrings and a long loose braid, smiling as she closes a thick paper ledger on the counter of her family sports goods shop in Jalandhar, while a young staff member beside her shows the stock on a tablet turned away from the camera, with cricket bats and footballs on the shelves behind them.',
-    caption: 'An AI-made picture. The fat register closes on the day one screen answers the same question faster.' },
+    alt: 'A young woman in a mustard yellow Patiala suit with a bright pink phulkari dupatta, gold jhumka earrings and a long loose braid, smiling as she closes a thick paper ledger on the counter of her family sports goods shop in Jalandhar, while a young staff member beside her shows the stock on a tablet turned away from the camera, with cricket bats and footballs on the shelves behind them.',
+    caption: ' The fat register closes on the day one screen answers the same question faster.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>ERP software for a small business in India is one system for billing, stock, purchases and accounts, in place of a billing program, paper registers and spreadsheets. You need it when the rules outgrow those tools: GST registration above 20 lakh rupees of turnover (40 lakh rupees if you sell only goods), a tax audit above 1 crore rupees, e-invoices above 5 crore rupees. Start with the one part that hurts most, usually stock and billing, and add the rest one part at a time.</p>`,
@@ -158,7 +158,7 @@ ${TOOL}
 <li><strong>Presumptive scheme.</strong> The two crore rupees line in section 58 becomes three crore rupees when cash is 5% or less of turnover. Under the scheme, profit is taken as 6% of the turnover received by banking or online modes and 8% of the rest, or the profit you claim, whichever is higher.</li>
 <li><strong>Cheques.</strong> For the tax audit test, a cheque or bank draft that is not account payee is counted as cash.</li>
 </ul>
-${fig(2, 'AI-made picture of the same woman in the mustard yellow Patiala suit and pink phulkari dupatta at the billing counter of the sports goods shop, laughing as she hands a new cricket bat to a customer who holds up his mobile phone to pay, while a shop assistant packs a football beside them and the counter screen is turned away from the camera.', 'Every payment has a mode: cash, bank or phone. A system that records the mode can tell you your cash share on any day.')}
+${fig(2, 'The same woman in the mustard yellow Patiala suit and pink phulkari dupatta at the billing counter of the sports goods shop, laughing as she hands a new cricket bat to a customer who holds up his mobile phone to pay, while a shop assistant packs a football beside them and the counter screen is turned away from the camera.', 'Every payment has a mode: cash, bank or phone. A system that records the mode can tell you your cash share on any day.')}
 <p>So the software has a job that a billing program rarely does. It must mark every receipt and every payment with how the money moved, and show your cash share on any day of the year. A good system warns you at 4%, not after the year has closed. Ask to see that report before you buy.</p>`,
     },
     {
@@ -177,7 +177,7 @@ ${fig(2, 'AI-made picture of the same woman in the mustard yellow Patiala suit a
 </tbody>
 </table>
 </div>
-${fig(3, 'AI-made picture of the same woman in the mustard yellow Patiala suit and pink phulkari dupatta in the stock room of the sports goods workshop, smiling as she counts a delivery of cartons with the storekeeper, an older man in a plain shirt who holds a tablet turned away from the camera, with rows of cricket bats and footballs on steel shelves.', 'Stock is one of the five accounts the Act names. When the delivery is entered at the door, the storekeeper and the counter see the same number.')}
+${fig(3, 'The same woman in the mustard yellow Patiala suit and pink phulkari dupatta in the stock room of the sports goods workshop, smiling as she counts a delivery of cartons with the storekeeper, an older man in a plain shirt who holds a tablet turned away from the camera, with rows of cricket bats and footballs on steel shelves.', 'Stock is one of the five accounts the Act names. When the delivery is entered at the door, the storekeeper and the counter see the same number.')}
 <p>Two more lines arrive with size. Invoices carry 4-digit HSN codes while the turnover of the last financial year is up to five crore rupees, and 6-digit codes above it. Above five crore rupees, e-invoices begin: invoices to other businesses are reported to the Invoice Registration Portal, which returns a unique Invoice Reference Number and a QR code.</p>
 <p>One small habit helps here. Store the HSN code on every item from the first day, at 6 digits if you can. It takes minutes now and saves a week later. For the rules on edit logs, back-ups and how many years to keep records, see our guide to <a href="/blog/cloud-based-erp-software-india/">cloud based ERP software in India</a>.</p>`,
     },
@@ -212,7 +212,7 @@ ${fig(3, 'AI-made picture of the same woman in the mustard yellow Patiala suit a
 </tbody>
 </table>
 </div>
-${fig(4, 'AI-made picture of the same woman in the mustard yellow Patiala suit and pink phulkari dupatta in the small office above the workshop in the evening, relaxed and laughing over cups of tea with her father in a turban and the family accountant in glasses, a laptop on the desk turned away from the camera and a closed paper ledger pushed to one side.', 'The evening review. One part of the system, five reports, and three people who all trust the same figures.')}
+${fig(4, 'The same woman in the mustard yellow Patiala suit and pink phulkari dupatta in the small office above the workshop in the evening, relaxed and laughing over cups of tea with her father in a turban and the family accountant in glasses, a laptop on the desk turned away from the camera and a closed paper ledger pushed to one side.', 'The evening review. One part of the system, five reports, and three people who all trust the same figures.')}
 <p>Then keep it small. Six habits do it.</p>
 <ol>
 <li><strong>One part first.</strong> It should be in daily use within weeks, not months.</li>
@@ -267,5 +267,5 @@ ${fig(4, 'AI-made picture of the same woman in the mustard yellow Patiala suit a
     { label: 'Press Information Bureau: Year End Review 2025, Ministry of Micro, Small and Medium Enterprises (revised classification from 1 April 2025)', url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209712' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The pictures are AI-made. The GST sections come from the CBIC Tax Information Portal, the notifications from the GST Council website, the income tax sections from the Income-tax Act, 2025 as published in the Gazette of India, and the enterprise classes from the Press Information Bureau. Limits change by notification and differ in some States. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency and software company ourselves, with the help of AI tools. The GST sections come from the CBIC Tax Information Portal, the notifications from the GST Council website, the income tax sections from the Income-tax Act, 2025 as published in the Gazette of India, and the enterprise classes from the Press Information Bureau. Limits change by notification and differ in some States. This is general information, not legal or tax advice, so check your own case with your accountant. Checked on 29 December 2026.',
 };

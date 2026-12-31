@@ -10,7 +10,7 @@
 // Five pictures, no film: a Jaipur saree and jewellery shop; two pictures show our own team, small, on a real video-call grid.
 const IMG = '/assets/images/blog/local-seo-services-india/';
 
-const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lsi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption><span class="rwx-ai">AI-made picture</span> ${cap}</figcaption></figure>`;
+const fig = (n, alt, cap) => `<figure class="rwx-pic"><img src="${IMG}lsi-p${n}.webp" alt="${alt}" width="1400" height="788" loading="lazy" decoding="async" /><figcaption> ${cap}</figcaption></figure>`;
 
 const TOOL = `
 <style>
@@ -77,8 +77,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lsi-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lsi-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a young woman in a magenta silk saree with a gold border, standing at the carved wooden door of her saree and jewellery shop in Jaipur at golden hour, welcoming a mother, a grandmother and a daughter who have just arrived from the street.',
-    caption: 'An AI-made picture. The result local SEO is paid for: people who searched nearby, now at the door.' },
+    alt: 'A young woman in a magenta silk saree with a gold border, standing at the carved wooden door of her saree and jewellery shop in Jaipur at golden hour, welcoming a mother, a grandmother and a daughter who have just arrived from the street.',
+    caption: ' The result local SEO is paid for: people who searched nearby, now at the door.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span> Local SEO services are the monthly work that helps a nearby customer find your business on Google Maps and in Google Search. A good service does eight jobs each month: keeps your Business Profile correct, adds photos, answers reviews, asks for reviews the allowed way, publishes posts and festival hours, improves your website pages, keeps your other listings matching, and reports the numbers. Each job leaves a proof you can check yourself. Nobody can sell you the first place: Google says there is no way to request or pay for a better local ranking.</p>`,
@@ -108,7 +108,7 @@ module.exports = {
 <li><strong>The business is listed in many places.</strong> Maps, directories, marketplaces and social pages all carry your name, address and phone number. When they disagree, customers and search engines both lose confidence. They must match, letter for letter.</li>
 </ol>
 <p class="lsi-us"><strong>With us:</strong> you know your street, your customers and the words they use. We know how to say all of that to Google. The plan is written from both.</p>
-${fig(4, 'AI-made picture of the same shop owner in a magenta saree handing wrapped parcels to a delivery rider on a scooter at her shop door, with a plain city map and coloured pins on the wall inside.', 'The pin, the delivery area and the hours on the profile must match how the shop really works.')}` },
+${fig(4, 'The same shop owner in a magenta saree handing wrapped parcels to a delivery rider on a scooter at her shop door, with a plain city map and coloured pins on the wall inside.', 'The pin, the delivery area and the hours on the profile must match how the shop really works.')}` },
 
     { id: 'jobs', toc: 'The eight monthly jobs', h2: 'The eight jobs a local SEO service should do every month', html: `
 <p>Ask any provider for this table filled in for your business. The third column matters most. Each proof sits in an account that belongs to you, so you can check it without taking anyone's word.</p>
@@ -127,7 +127,7 @@ ${fig(4, 'AI-made picture of the same shop owner in a magenta saree handing wrap
 <p class="rwx-hint">Swipe sideways on a phone to see all three columns.</p>
 <p>Not every job is large every month. In the first two or three months most of the hours go to jobs 1, 6 and 7: getting the profile, the pages and the listings right. After that the steady work is jobs 2, 3, 4, 5 and 8. A plan should say which month carries which job.</p>
 <p class="lsi-us"><strong>With us:</strong> the work is shared. You send photos and news from the shop by WhatsApp. We do the publishing, the pages and the listings. You can see every change in your own account.</p>
-${fig(2, 'AI-made picture of the shop owner at her wooden counter on a video call with three members of her marketing team on a tablet, while a shop assistant photographs a folded silk saree with a phone for the shop listing.', 'A call with the team, and new photos for the profile: two parts of the work that are easy to see.')}` },
+${fig(2, 'The shop owner at her wooden counter on a video call with three members of her marketing team on a tablet, while a shop assistant photographs a folded silk saree with a phone for the shop listing.', 'A call with the team, and new photos for the profile: two parts of the work that are easy to see.')}` },
 
     { id: 'checker', toc: 'Check your service', h2: 'Check your local SEO service in two minutes', html: `
 <p>Tick each proof your provider showed you this month. The checker counts them and tells you what to ask for next. If you do the work yourself, use it as your own monthly list. Nothing you tick leaves this page.</p>
@@ -148,7 +148,7 @@ ${TOOL}
 <p>India has its own standard as well. On 21 November 2022 the Department of Consumer Affairs launched Indian Standard IS 19000:2022, "Online Consumer Reviews: Principles and Requirements for their Collection, Moderation and Publication". It applies to every online platform that publishes consumer reviews. It is voluntary to begin with, and the Department said that once it is made mandatory, a breach may be treated as an unfair trade practice.</p>
 <p>So a service that offers "50 five-star reviews this month" is selling something Google's policy forbids. The allowed way is slower and it lasts: ask every customer, the same way, with nothing in return.</p>
 <p class="lsi-us"><strong>With us:</strong> you ask your customers. We write the request wording with you and help you answer each review. We never write, buy or trade reviews.</p>
-${fig(3, 'AI-made picture of the shop owner handing a wrapped purchase across the counter to a smiling couple, the woman customer holding her phone, in the warm light of the saree shop.', 'The allowed way to earn reviews: serve well, then ask every customer the same way, with nothing offered in return.')}` },
+${fig(3, 'The shop owner handing a wrapped purchase across the counter to a smiling couple, the woman customer holding her phone, in the warm light of the saree shop.', 'The allowed way to earn reviews: serve well, then ask every customer the same way, with nothing offered in return.')}` },
 
     { id: 'profile-rules', toc: 'Name and address rules', h2: 'Your name and address: the rules a service must not bend', html: `
 <p>Two more shortcuts are sold as local SEO. Both break Google's guidelines for representing a business, and both put your profile at risk of suspension.</p>
@@ -187,7 +187,7 @@ ${fig(3, 'AI-made picture of the shop owner handing a wrapped purchase across th
 <p>Three things are fixed in the way we work. Your accounts stay in your name, and we are added as users. You get a written plan with a price before any work starts, with the jobs named month by month. And the eight proofs in the table above are the standard we ask you to hold us to, month after month.</p>
 <p>The same team builds websites, so when a service page or an area page is missing, we write and build it instead of sending you a list of things to ask a developer for.</p>
 <p>Local SEO is not a one-month job, and we do not sell it as one. The aim is a long partnership: the same team beside you month after month, a profile that keeps getting better, and a shop that keeps getting busier.</p>
-${fig(5, 'AI-made picture of the shop owner and her two shop assistants celebrating in a busier, larger shop, with a laptop on the counter showing a video-call grid of her marketing team applauding, each in their own tile.', 'The aim of the work: a busier shop a year on, with the same team still on the call.')}
+${fig(5, 'The shop owner and her two shop assistants celebrating in a busier, larger shop, with a laptop on the counter showing a video-call grid of her marketing team applauding, each in their own tile.', 'The aim of the work: a busier shop a year on, with the same team still on the call.')}
 {{CTA}}` },
   ],
 
@@ -219,5 +219,5 @@ ${fig(5, 'AI-made picture of the shop owner and her two shop assistants celebrat
     { label: 'Google Search Central: Do you need an SEO? (no one can guarantee a number 1 ranking)', url: 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The pictures are AI-made, and the Jaipur shop and the name "Meera Silks" are examples, not clients. The lines in quotation marks come from Google\'s own help and policy pages and from the Press Information Bureau release of 21 November 2022, all read on 29 December 2026. Policies change, so open the sources below before you rely on a line. This is general information, not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a digital marketing agency ourselves, with the help of AI tools. The Jaipur shop and the name "Meera Silks" are examples, not clients. The lines in quotation marks come from Google\'s own help and policy pages and from the Press Information Bureau release of 21 November 2022, all read on 29 December 2026. Policies change, so open the sources below before you rely on a line. This is general information, not legal advice.',
 };

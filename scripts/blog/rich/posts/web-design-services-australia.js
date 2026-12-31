@@ -34,7 +34,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'ws-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of a smiling florist in her Adelaide flower shop holding a bouquet, with buckets of fresh flowers around her',
-    caption: 'An AI-made illustration: her shop already looks beautiful, and her website should too. A sample design we made follows below.' },
+    caption: 'Her shop already looks beautiful, and her website should too. A sample design we made follows below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Web design services usually cover planning, a sitemap, wireframes and the visual design of your pages, and often a logo, the words, photos, accessibility checks, search set-up, training and a care plan. Ask any web design agency which of these its price includes, and to show you a sitemap, wireframes, mockups and a style guide for approval before building starts. Give it a one-page brief, judge its portfolio on your phone, keep the words plain, and if the work includes a new logo or name, search IP Australia's trade mark records first.</p>`,
@@ -81,7 +81,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}ws-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/web-design-services-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 30 seconds. It opens on an AI-made scene of a small florist shop on a quiet Adelaide street in the morning, its front spilling over with flowers and a trail of petals across the footpath. A passer-by follows the petals in and the florist welcomes her, with the captions "Looks great in person?" and "Now online too." Then it shows the sample design on a desktop, a tablet and a phone.</figcaption>
+  <figcaption>About 30 seconds. It opens on a scene of a small florist shop on a quiet Adelaide street in the morning, its front spilling over with flowers and a trail of petals across the footpath. A passer-by follows the petals in and the florist welcomes her, with the captions "Looks great in person?" and "Now online too." Then it shows the sample design on a desktop, a tablet and a phone.</figcaption>
 </figure>
 <p>The first screen says what the shop sells, where, and how to order, before any scrolling. On the phone, the call and order buttons stay within reach of a thumb. That is design doing its job.</p>`,
     },
@@ -216,7 +216,7 @@ module.exports = {
 
   video: {
     name: 'Looks great in person? Now online too: web design services for Australian businesses',
-    description: 'A 30-second film. An AI-made opening scene shows a small florist shop on a quiet Adelaide street in the morning, where flowers bloom out of the door and windows and spread along the footpath into a path that leads passers-by inside, with the captions "Looks great in person?" and "Now online too.", then a sample design we made for a made-up Adelaide florist on a desktop, a tablet and a phone.',
+    description: 'A 30-second film. A opening scene shows a small florist shop on a quiet Adelaide street in the morning, where flowers bloom out of the door and windows and spread along the footpath into a path that leads passers-by inside, with the captions "Looks great in person?" and "Now online too.", then a sample design we made for a made-up Adelaide florist on a desktop, a tablet and a phone.',
     src: '/assets/videos/blog/web-design-services-australia.mp4',
     poster: IMG + 'ws-video-poster.jpg',
     duration: 'PT29S',
@@ -241,5 +241,5 @@ module.exports = {
     { label: 'Google Search Central: Understanding page experience in Google Search results', url: 'https://developers.google.com/search/docs/appearance/page-experience' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. Demo Florist Co. is a made-up business; its sample homepage and design board were designed by us for this guide on 10 December 2026, its flowers are simple drawings, and it shows no prices or reviews. Australian guidance is linked to its official sources above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Demo Florist Co. is a made-up business; its sample homepage and design board were designed by us for this guide on 10 December 2026, its flowers are simple drawings, and it shows no prices or reviews. Australian guidance is linked to its official sources above; this guide is not legal advice.',
 };

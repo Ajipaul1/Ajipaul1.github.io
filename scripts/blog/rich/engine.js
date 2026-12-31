@@ -130,7 +130,7 @@ const share = `
 </aside>`;
 
 const lp = post.leadPic;
-const leadPic = lp ? `<figure class="rwx-pic"><img src="${lp.src}" alt="${esc(lp.alt)}" width="${lp.w}" height="${lp.h}" decoding="async" /><figcaption>${lp.ai ? '<span class="rwx-ai">AI-made picture</span>' : ''}${esc(lp.caption)}</figcaption></figure>` : '';
+const leadPic = lp ? `<figure class="rwx-pic"><img src="${lp.src}" alt="${esc(lp.alt)}" width="${lp.w}" height="${lp.h}" decoding="async" /><figcaption>${lp.ai ? '' : ''}${esc(lp.caption)}</figcaption></figure>` : '';
 
 const main = `
 <main class="rwx" id="top">

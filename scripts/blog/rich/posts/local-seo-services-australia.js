@@ -33,8 +33,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'lsau-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'lsau-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a dive skipper on the deck of his small boat in golden evening light, smiling, with happy divers in wetsuits behind him.',
-    caption: 'An AI-made picture of the idea behind this guide: a full boat, because the right people found it. Scroll down for the sample screens and a short film.' },
+    alt: 'A dive skipper on the deck of his small boat in golden evening light, smiling, with happy divers in wetsuits behind him.',
+    caption: 'An The idea behind this guide: a full boat, because the right people found it. Scroll down for the sample screens and a short film.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Local SEO services help nearby customers find your business on the map, in suburb searches and in AI answers. Every package is made of the same twelve jobs: setting up and checking your Google Business Profile, keeping hours and photos current, asking for and answering reviews, writing a page for each place you serve, keeping your details the same everywhere, and counting calls and bookings each month. Do the jobs that need your knowledge yourself, pay for the slow technical ones, and ask any service to show you its list for the first thirty days.</p>`,
@@ -159,7 +159,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}lsau-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/local-seo-services-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>This 42-second film is a short story told in AI-made pictures and music: a dive boat waits at the dock on a quiet morning, two travellers search on a phone, and by afternoon they are under water above a reef. It ends with three sample screens of the work behind it. Turn the sound on to hear it.</figcaption>
+  <figcaption>This 42-second film is a short story told in pictures and music: a dive boat waits at the dock on a quiet morning, two travellers search on a phone, and by afternoon they are under water above a reef. It ends with three sample screens of the work behind it. Turn the sound on to hear it.</figcaption>
 </figure>
 <p>What to notice on the first screen: the owner's column is short but nothing in it can be handed over. Hours, photos and asking for reviews stay with the people on the boat.</p>`,
     },
@@ -222,7 +222,7 @@ module.exports = {
 
   video: {
     name: 'Be easy to find: a short story for Australian business owners',
-    description: 'In 42 seconds, told in AI-made pictures and music: a dive boat waits at the dock on a quiet morning, two travellers search on a phone and walk down to the marina, and by afternoon they are under water above a reef. On-screen words: "Some days, the boat stays in. Then someone nearby searches. And finds the way to you. Be easy to find." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: a dive boat waits at the dock on a quiet morning, two travellers search on a phone and walk down to the marina, and by afternoon they are under water above a reef. On-screen words: "Some days, the boat stays in. Then someone nearby searches. And finds the way to you. Be easy to find." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/local-seo-services-australia.mp4',
     poster: IMG + 'lsau-video-poster.jpg',
     duration: 'PT42S',
@@ -245,5 +245,5 @@ module.exports = {
     { label: 'ACCC: Online reviews for product and services', url: 'https://www.accc.gov.au/business/advertising-and-promotions/online-reviews-for-product-and-services' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film is made from AI-made pictures. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Coral Coast Dive Centre is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its numbers are invented to show the method. Quotes from Google were checked against its pages on 11 December 2026. Australian guidance is linked to its official source above; this guide is not legal advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. Its music is "Emotional Inspiring" by AtlasAudio, used under licence. Demo Coral Coast Dive Centre is a made-up business; its three sample screens were designed by us for this guide on 14 December 2026 and its numbers are invented to show the method. Quotes from Google were checked against its pages on 11 December 2026. Australian guidance is linked to its official source above; this guide is not legal advice.',
 };

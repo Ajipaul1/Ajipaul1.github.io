@@ -115,8 +115,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'wda-hub.webp', w: 1400, h: 735 },
   leadPic: { src: IMG + 'wda-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a business founder in a sand-coloured blazer running across a wide stone plaza in Dubai at golden hour, seen from a low camera, with the city skyline small and far behind her under a clear sky.',
-    caption: 'An AI-made picture. Getting ahead online in the UAE starts with a few things settled on paper, before a developer writes any code.' },
+    alt: 'A business founder in a sand-coloured blazer running across a wide stone plaza in Dubai at golden hour, seen from a low camera, with the city skyline small and far behind her under a clear sky.',
+    caption: ' Getting ahead online in the UAE starts with a few things settled on paper, before a developer writes any code.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>A website development company in the UAE builds the working parts of a website: customer logins, online payment, live stock, subscriptions, and links to your accounts or ERP system. Before you hire one, settle what is not code: a licence that covers selling online, the TDRA's no-objection certificate, the domain registered to your company, a decision on VAT, a named person for personal data, and invoices in Arabic. If you sell to other businesses, ask about e-invoicing, which begins in 2027. At the end, take home the code, the logins and the data.</p>`,
@@ -190,7 +190,7 @@ ${TOOL}
   <video controls playsinline preload="none" data-sound poster="${IMG}wda-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/website-development-company-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>Four checks before a UAE web build, in 15 seconds: the licence, the domain, the invoice in Arabic and the e-invoicing date. The scenes are AI-made and the words are ours.</figcaption>
+  <figcaption>Four checks before a UAE web build, in 15 seconds: the licence, the domain, the invoice in Arabic and the e-invoicing date.</figcaption>
 </figure>`,
     },
     {
@@ -285,5 +285,5 @@ ${TOOL}
     { label: 'Google Search Central: JavaScript SEO basics', url: 'https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development and software company ourselves, with the help of AI tools. The picture at the top is AI-made. The scenes and the music of the film are AI-made too, and the words on the film are ours. Demo Al Quoz Coffee Roasters is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros, a web development and software company ourselves, with the help of AI tools. Demo Al Quoz Coffee Roasters is invented, and so are the numbers on its screens. This is general information, not legal advice for your case. Checked on 23 December 2026.',
 };

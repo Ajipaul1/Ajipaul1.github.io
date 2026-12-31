@@ -28,7 +28,7 @@ module.exports = {
 
   leadPic: { src: IMG + 'au-cl-owner.webp', w: 1400, h: 788, ai: true,
     alt: 'Illustration of the owner of a small Australian winery smiling at a tablet among grapevines at golden hour, a ute and a tin shed behind her',
-    caption: 'An AI-made illustration: the office is wherever the work is. Real screens of a working ERP follow below.' },
+    caption: 'The office is wherever the work is. Real screens of a working ERP follow below.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Cloud ERP is business software for stock, sales, purchasing, payroll and accounts that runs on rented servers and opens in a web browser or an app, so there is no server in your back room and every device sees the same live figures. For an Australian business, the checks that matter most are where the records are stored, whether the system meets the ATO's record rules (most records kept for five years, and cloud records count the same as paper), who handles security and backups, and how you get a full copy of your records out if you ever leave.</p>`,
@@ -110,7 +110,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}au-cl-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/cloud-erp-australia.mp4" type="video/mp4" />
   </video>
-  <figcaption>About 30 seconds. It opens on an AI-made scene of an office desk standing in an outback salt lake at dawn, then shows the real demo on a tablet, a desktop and a phone.</figcaption>
+  <figcaption>About 30 seconds. It opens on a scene of an office desk standing in an outback salt lake at dawn, then shows the real demo on a tablet, a desktop and a phone.</figcaption>
 </figure>
 <figure class="rwx-fig">
   <div class="rwx-devices">
@@ -187,7 +187,7 @@ module.exports = {
 
   video: {
     name: 'Your office? Wherever you are: cloud ERP for Australian businesses',
-    description: 'A 30-second film. An AI-made opening scene shows an office desk standing in the middle of a still outback salt lake at dawn, where a woman sits down and opens her laptop, then a working cloud ERP in Australian dollars on a tablet, a desktop and a phone: the dashboard, a supplier bill, money to collect and team access. The screens come from a live demo with sample data.',
+    description: 'A 30-second film. A opening scene shows an office desk standing in the middle of a still outback salt lake at dawn, where a woman sits down and opens her laptop, then a working cloud ERP in Australian dollars on a tablet, a desktop and a phone: the dashboard, a supplier bill, money to collect and team access. The screens come from a live demo with sample data.',
     src: '/assets/videos/blog/cloud-erp-australia.mp4',
     poster: IMG + 'au-cl-video-poster.jpg',
     duration: 'PT30S',
@@ -214,5 +214,5 @@ module.exports = {
     { label: 'Australian Signals Directorate: Small business cyber security guide', url: 'https://www.cyber.gov.au/sites/default/files/2025-01/ACSC_Small_business_cyber_security_guide_January_2025.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is an AI-made illustration and is labelled as one, and the film opens on an AI-made scene. The screens show our own live ERP demo for a tyre distributor with sample data, set to Australian dollars and captured on 10 December 2026. Australian rules are linked to their official sources above; this guide is not legal, privacy or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens show our own live ERP demo for a tyre distributor with sample data, set to Australian dollars and captured on 10 December 2026. Australian rules are linked to their official sources above; this guide is not legal, privacy or tax advice.',
 };

@@ -65,8 +65,8 @@ module.exports = {
 
   hubPic: { src: IMG + 'aeu-hub.webp?v=2', w: 1400, h: 735 },
   leadPic: { src: IMG + 'aeu-owner.webp', w: 1400, h: 788, ai: true,
-    alt: 'AI-made picture of a classic-car restorer and a technician laughing over a tablet on the bare metal bonnet of a convertible.',
-    caption: 'An AI-made picture of the idea behind this guide: hands on the car, and nothing forgotten. The sample screens and a short film are further down.' },
+    alt: 'A classic-car restorer and a technician laughing over a tablet on the bare metal bonnet of a convertible.',
+    caption: 'An The idea behind this guide: hands on the car, and nothing forgotten. The sample screens and a short film are further down.' },
 
   answerHtml: `
 <p><span class="tag">Short answer</span>Automotive ERP software runs a car business on one record: the job card, the parts store, the cars for sale and the accounts. A workshop with two bays and no parts counter is usually fine with a garage app. Choose an ERP when parts, labour, branches or used-car sales have to agree with the money. In the UAE, test three things before you buy: written customer approval before a repair, an invoice that marks each part as new, used or renovated, and VAT on the margin for used cars.</p>`,
@@ -124,7 +124,7 @@ module.exports = {
   <video controls playsinline preload="none" data-sound poster="${IMG}aeu-video-poster.jpg" width="1920" height="1080">
     <source src="/assets/videos/blog/automotive-erp-software-uae.mp4" type="video/mp4" />
   </video>
-  <figcaption>A 42-second story in AI-made pictures and music: Karim is losing track of his jobs, until Maya brings him her grandfather's old car. Three sample screens follow. It is best with the sound on.</figcaption>
+  <figcaption>A 42-second story in pictures and music: Karim is losing track of his jobs, until Maya brings him her grandfather's old car. Three sample screens follow. It is best with the sound on.</figcaption>
 </figure>
 <p>The board is sorted by promise, not by job number. That one choice changes how a team talks in the morning. If you would like to try a working system, our <a href="/demo/tyre-erp/">tyre business demo</a> is open to everyone, with sample data.</p>`,
     },
@@ -246,7 +246,7 @@ ${MARGIN}
 
   video: {
     name: 'Nothing forgotten: a short story for people who care for cars',
-    description: 'In 42 seconds, told in AI-made pictures and music: Karim restores classic cars in Dubai and is losing track of his jobs. Maya and Leo bring him her grandfather\'s old green convertible, and this time every part is in its place, the car is ready, and they drive it through the dunes. On-screen words: "Some days, a promise gets lost. Then someone trusts you with a treasure. This time, nothing is forgotten. Run smarter." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
+    description: 'In 42 seconds, told in pictures and music: Karim restores classic cars in Dubai and is losing track of his jobs. Maya and Leo bring him her grandfather\'s old green convertible, and this time every part is in its place, the car is ready, and they drive it through the dunes. On-screen words: "Some days, a promise gets lost. Then someone trusts you with a treasure. This time, nothing is forgotten. Run smarter." Three sample screens of the work follow, and it ends on the TechAuditPros line "Get found. Sell more. Run smarter."',
     src: '/assets/videos/blog/automotive-erp-software-uae.mp4',
     poster: IMG + 'aeu-video-poster.jpg',
     duration: 'PT42S',
@@ -270,5 +270,5 @@ ${MARGIN}
     { label: 'UAE Federal Tax Authority: VAT guide on the profit margin scheme, VATGPM1, January 2026', url: 'https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Profit%20Margin-Scheme-EN-02-01-2026-re.pdf' },
   ],
 
-  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The picture at the top is AI-made and labelled, and the film is built from AI-made pictures with the music "Emotional Inspiring" by AtlasAudio, used under licence. Demo Saffron Motor Atelier is made up, and its screens are samples we built. The repair and VAT rules were read in the two official documents listed above on 15 December 2026. This is general information, not legal or tax advice.',
+  note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The film uses the music "Emotional Inspiring" by AtlasAudio, used under licence. Demo Saffron Motor Atelier is made up, and its screens are samples we built. The repair and VAT rules were read in the two official documents listed above on 15 December 2026. This is general information, not legal or tax advice.',
 };
