@@ -1,0 +1,32 @@
+/* Country picker for phones and tablets. Written by scripts/nav/mobile_countries.py */
+.ccnav{ display:none; }
+@media (max-width:1319px){
+  .ccnav{ display:block; position:relative; margin-left:auto; font-family:'Outfit',sans-serif; }
+  .ccnav + .mnav{ margin-left:.6rem; }
+  .ccnav summary{ display:inline-flex; align-items:center; gap:.45rem; height:2.85rem; padding:0 .85rem; border-radius:.7rem; border:1px solid rgba(255,255,255,.3); background:color-mix(in srgb,var(--bg) 55%,transparent); font:500 1rem/1 'Outfit',sans-serif; list-style:none; cursor:pointer; white-space:nowrap; }
+  .ccnav summary::-webkit-details-marker{ display:none; }
+  .ccnav summary:focus-visible,.ccnav__panel a:focus-visible{ outline:3px solid #D9531E; outline-offset:2px; }
+  .ccnav summary svg{ width:1.15rem; height:1.15rem; flex:none; }
+  .ccnav summary .chev{ width:.8rem; height:.8rem; transition:transform .2s; }
+  .ccnav[open] summary .chev{ transform:rotate(180deg); }
+  .ccnav__panel{ position:absolute; right:0; top:calc(100% + .6rem); z-index:11; display:grid; min-width:15rem; padding:.6rem; border-radius:1rem; border:1px solid var(--line); background:#071a2b; box-shadow:0 1.8rem 3.4rem rgba(0,0,0,.55); max-height:calc(100vh - 6.5rem); overflow-y:auto; }
+  .ccnav__panel a{ display:flex; align-items:center; justify-content:space-between; min-height:2.9rem; padding:.55rem .9rem; border-radius:.6rem; font-size:1.05rem; }
+  .ccnav__panel a[aria-current]{ font-weight:600; }
+  .ccnav__panel a[aria-current]::after{ content:""; width:.55rem; height:.55rem; border-radius:50%; background:#D9531E; }
+}
+/* Phones: globe only, a slimmer brand, so everything fits on one line */
+@media (max-width:520px){
+  .nav{ padding-left:1rem; padding-right:1rem; }
+  .nav .brand{ gap:.5rem; }
+  .nav .nav__side{ display:none; }
+  .nav .brand small{ display:none; }
+  .ccnav summary{ width:2.85rem; padding:0; justify-content:center; }
+  .ccnav summary .chev{ display:none; }
+  .ccnav summary .ccnav__t{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .ccnav + .mnav{ margin-left:.5rem; }
+  .ccnav__panel{ right:-5.3rem; }
+}
+@media (max-width:374px){ .nav .brand b{ font-size:1.1rem; } .nav .brand svg{ height:1.25rem; } .mnav summary{ padding:0 .8rem; } .ccnav__panel{ right:-4.7rem; } }
+@media (max-width:335px){ .nav{ padding-left:.75rem; padding-right:.75rem; } .nav .brand{ gap:.4rem; } .nav .brand b{ font-size:.98rem; } .nav .brand svg{ height:1.1rem; } }
+/* A long link on the homepage pushed small phones sideways */
+@media (max-width:400px){ .x-lnk{ white-space:normal; max-width:100%; } }
