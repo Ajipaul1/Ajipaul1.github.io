@@ -604,3 +604,7 @@ body.x main .x-hall__you a{ gap:1.05rem; border-style:dashed; border-color:rgba(
   .x-cue__k{ font-size:.86rem; } .x-cue__t{ font-size:clamp(1.9rem,9vw,3.6rem); }
 }
 @media (prefers-reduced-motion:reduce){ .x-cue{ display:none; } }
+
+/* six countries, one page each */
+.x-cty{ padding-top:0; } .x-cty__g{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3.2rem 1.6rem; margin-top:3.4rem; } .x-cty__g a{ display:block; } .x-cty__g img{ display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:1.2rem; } .x-cty__g h3{ margin:1.2rem 0 0; font:500 clamp(1.25rem,1.7vw,1.6rem)/1.2 'Outfit',sans-serif; letter-spacing:-.018em; text-wrap:balance; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.22em; } .x-cty__g a:hover h3{ color:#C24A1B; } .x-cty__g p{ margin:.6rem 0 0; font-size:1.04rem; line-height:1.55; opacity:.82; } .x-cty__g a:focus-visible{ outline:3px solid #C24A1B; outline-offset:6px; border-radius:1.2rem; }
+@media (max-width:900px){ .x-cty__g{ grid-template-columns:1fr 1fr; } } @media (max-width:560px){ .x-cty__g{ grid-template-columns:1fr; gap:2.4rem; margin-top:2.4rem; } }

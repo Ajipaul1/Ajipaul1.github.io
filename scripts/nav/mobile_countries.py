@@ -31,7 +31,7 @@ for p in glob.glob('**/*.html', recursive=True):
     else:
         s = s.replace('<details class="mnav">', block + '<details class="mnav">', 1)
     s = s.replace('tap-country.css?v=1"', 'tap-country.css?v=2"')
-    if 'tap-country.css' not in s: s = s.replace('</head>', CSS + '\n</head>', 1)
+    if 'tap-country.css' not in s: s = s.replace('</head>', CSS + '\n</head>', 1) if '</head>' in s else s.replace('<link rel="preconnect"', CSS + '\n<link rel="preconnect"', 1)
     if 'tap-country.js' not in s: s = s.replace('</body>', JS + '\n</body>', 1)
     if s != s0:
         open(p, 'w', encoding='utf8', newline='').write(s); n += 1
