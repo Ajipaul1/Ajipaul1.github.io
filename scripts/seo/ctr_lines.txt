@@ -33,7 +33,7 @@
 /uk/scotland/ | ERP Software for Scotland, Edinburgh & Aberdeen: Demo First | Custom ERP for Edinburgh, Aberdeen and all of Scotland: field work, batch traceability, stock, works orders. Try a working demo first. | -
 /uk/seo-services/ | SEO Services for UK Businesses: First 2 Weeks Free, No Card | SEO services for UK businesses: technical SEO, content, local and links, plus AEO and GEO. First 2 weeks cost nothing, then £399 a month. | -
 /uk/website-development/ | Website Development Services for UK Businesses: From £299 | Custom website design and development for UK businesses: fast, mobile-first and ready for Google and AI search. Sites from £299. | -
-/us/ | = | Custom ERP software, websites and SEO for US businesses. Websites from $399; SEO at $499 a month with the first 2 weeks free. | -
+/us/ | Web Design and SEO Company USA: First 2 Weeks Free | Websites from $399. SEO at $499 a month, first 2 weeks free, no card. Custom ERP with a demo first. You own all of it. | -
 /us/erp/ | Custom ERP Software Development in the USA: Try a Demo First | Custom ERP software for US businesses: inventory, orders, purchasing, production and finance in one system. Try a working demo first. | -
 /us/seo-services/ | SEO Services for US Businesses: First 2 Weeks Free, No Card | Technical, local and content SEO plus AEO and GEO for US businesses. First 2 weeks of real work cost nothing, then $499 a month. | -
 /us/website-development/ | Website Design & Development Services USA: From $399 | Custom website design and development for US businesses: fast, mobile-first and ready for Google and AI search. Sites from $399. | -
