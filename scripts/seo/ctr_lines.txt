@@ -28,7 +28,7 @@
 /uk/ | Web Design and SEO Agency UK: First 2 Weeks Free | Web design, SEO and custom ERP for UK businesses, from one small team. Websites from £299. SEO £399 a month, first 2 weeks free. | -
 /uk/erp/ | Custom & Bespoke ERP Software Development UK: Demo First | Custom and bespoke ERP software for UK businesses: stock, orders, production and finance, MTD-ready. Try a working demo for 2 weeks. | -
 /uk/london/ | = | Custom ERP, websites and search work for London businesses, working with Xero and Sage. ERP demo first; 2 weeks of SEO work free. | -
-/uk/manchester/ | ERP Software for Manchester Manufacturers: Try a Demo First | Custom manufacturing and cloud ERP for Greater Manchester: stock, works orders, purchasing, finance. Try a working demo before you pay. | -
+/uk/manchester/ | ERP Software for Manchester Manufacturers: Try a Demo First | ERP system for Manchester manufacturers and small businesses: cloud, stock, works orders, finance. Try a working demo before you pay. | -
 /uk/reading/ | Web Design & Development in Reading, Berkshire: From £299 | Web design and development for businesses in Reading, Berkshire: fast, clear websites built to be found. Starter sites from £299. | -
 /uk/scotland/ | ERP Software for Scotland, Edinburgh & Aberdeen: Demo First | Custom ERP for Edinburgh, Aberdeen and all of Scotland: field work, batch traceability, stock, works orders. Try a working demo first. | -
 /uk/seo-services/ | SEO Services for UK Businesses: First 2 Weeks Free, No Card | SEO services for UK businesses: technical SEO, content, local and links, plus AEO and GEO. First 2 weeks cost nothing, then £399 a month. | -
@@ -54,7 +54,7 @@
 /blog/best-web-design-company-uae/ | = | No web design company is best for every UAE business. Score three on speed and Arabic. | W2
 /blog/best-web-design-company-usa/ | = | Find the best web design company for a US business in one afternoon: speed, access, ownership. | W1
 /blog/calgary-web-design-company/ | = | Hiring a Calgary web design company? Quadrant addresses, Alberta PIPA, GST and a sample site. | W3
-/blog/cloud-erp-australia/ | Cloud ERP in Australia (2026): What to Check Before You Buy | Cloud ERP in Australia: where your data lives, ATO record rules and who backs it up. | E3
+/blog/cloud-erp-australia/ | Cloud ERP in Australia (2026): What to Check Before You Buy | Cloud ERP in Australia: is it secure, can data be hosted here, and the ATO rules. | E3
 /blog/cloud-erp-software-usa/ | Cloud ERP Software: A US Buyer's Guide, 12 Questions | Cloud ERP software for US businesses: real screens, the four kinds and 12 questions to ask. | E1
 /blog/custom-erp-software-usa/ | = | Custom ERP software in the USA: who owns the code, and seven points to get in writing. | E2
 /blog/digital-marketing-agency-uae/ | = | A digital marketing agency in the UAE sells many channels. Pick your first one or two. | S3
@@ -133,7 +133,7 @@
 /blog/ecommerce-website-development-uk.html | = | What an ecommerce build involves in the UK: VAT, stock, delivery, returns and cost. | P1
 /blog/enterprise-ai-adoption-literacy-integration-guide.html | = | A playbook for bringing AI into a company: where to adopt it and the skills teams need. | D1
 /blog/erp-for-small-business-uk.html | = | ERP for UK small businesses: five signs you have outgrown spreadsheets. | E3
-/blog/erp-implementation-guide.html | = | ERP implementation from decision to daily use: the 8 steps, timelines and why projects fail. | E1
+/blog/erp-implementation-guide.html | = | How long ERP implementation takes: 8 steps, milestones by week and why projects fail. | E1
 /blog/erp-implementation-uk-guide.html | = | ERP implementation for UK businesses: seven phases, realistic timelines, what drives cost. | E2
 /blog/erp-software-price-in-india-what-the-quote-contains.html | = | Published ERP prices in India run from ₹5,500 a year to ₹1 crore. See what a quote holds. | E3
 /blog/erp-system-examples.html | = | ERP system examples by business type: what a distributor, manufacturer, retailer and clinic run. | D1

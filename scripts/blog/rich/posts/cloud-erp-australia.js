@@ -12,10 +12,11 @@ const IMG = '/assets/images/blog/cloud-erp-australia/';
 module.exports = {
   url: '/blog/cloud-erp-australia/',
   title: 'Cloud ERP in Australia (2026): What to Check Before You Buy',
-  description: 'Cloud ERP in Australia: where your data lives, ATO record rules and who backs it up. Your team tries a working demo before any quote.',
+  description: 'Cloud ERP in Australia: is it secure, can data be hosted here, and the ATO rules. Your team tries a working demo before any quote.',
   h1: 'Cloud ERP in Australia: your whole business, wherever you are',
   lede: 'Cloud ERP lets you run stock, sales, bills and the books from a laptop in the office, a tablet in the shed or a phone in the car park. The question is not whether it works; it is where your records live, who keeps them safe and how you take them with you if you leave. This guide answers those questions for Australian businesses, with official sources, real screens and a short film.',
   datePublished: '2026-12-10',
+  dateModified: '2026-12-31',
   region: 'Australia',
   hreflang: 'en-au',
   locale: 'en_AU',
@@ -34,6 +35,23 @@ module.exports = {
 <p><span class="tag">Short answer</span>Cloud ERP is business software for stock, sales, purchasing, payroll and accounts that runs on rented servers and opens in a web browser or an app, so there is no server in your back room and every device sees the same live figures. For an Australian business, the checks that matter most are where the records are stored, whether the system meets the ATO's record rules (most records kept for five years, and cloud records count the same as paper), who handles security and backups, and how you get a full copy of your records out if you ever leave.</p>`,
 
   sections: [
+    {
+      id: 'secure-hosted', toc: 'Secure, and hosted here?', h2: 'Is cloud ERP secure, and can the data be hosted in Australia?',
+      html: `
+<p><strong>Yes to both, if you ask for it.</strong> Cloud ERP can be hosted in Australia, because the large cloud platforms run data centres here. It is secure when the provider protects the platform and you control the logins. Get the region in writing, and ask about the backups too: they can sit in a different place from the live data.</p>
+<div class="rwx-tablewrap">
+<table class="rwx-table">
+<thead><tr><th scope="col">Cloud platform</th><th scope="col">Australian regions it lists</th><th scope="col">What to ask your ERP provider</th></tr></thead>
+<tbody>
+<tr><th scope="row">Amazon Web Services</th><td>Sydney and Melbourne</td><td>Which of the two holds the live data, and which holds the backup?</td></tr>
+<tr><th scope="row">Microsoft Azure</th><td>New South Wales, Victoria and Canberra</td><td>Is the paired region for backups also in Australia?</td></tr>
+<tr><th scope="row">Google Cloud</th><td>Sydney and Melbourne</td><td>Is our system fixed to an Australian region, or can it move?</td></tr>
+</tbody>
+</table>
+</div>
+<p class="rwx-hint">Regions read on each platform's own page on 31 December 2026; the links are under Sources. On a phone, swipe the table sideways.</p>
+<p>An Australian region answers "where is it stored?" It does not answer "who can open it?" Support staff overseas may still have access, so ask that as a separate question. When we build a system for you, you choose the hosting region and the account can be in your own name.</p>`,
+    },
     {
       id: 'what-it-means', toc: 'What it means', h2: 'What does cloud ERP actually mean for an Australian business?',
       html: `
@@ -183,6 +201,7 @@ module.exports = {
     { q: 'What happens to my records if I cancel a cloud ERP subscription?', a: 'It depends on the contract. Some providers keep a read-only login for a time, others delete data after a set period. Because most records must be kept for five years, export everything before you cancel and store it somewhere you control.' },
     { q: 'Can cloud ERP work when the internet is down?', a: 'Some systems keep working offline for sales or stock counts and send the records when the connection returns; others stop until it does. A backup mobile connection and a paper fallback at the counter cover most outages.' },
     { q: 'Can I try a cloud ERP before talking to anyone?', a: 'Yes. Our live demo on this site is an ERP for a tyre distributor with sample data, set up for the browser on a desktop, a tablet or a phone. It needs no sign-up and resets on every reload.' },
+    { q: 'Is cloud ERP secure and can the data be hosted in Australia?', a: 'Yes to both, if you ask for it. Amazon Web Services, Microsoft Azure and Google Cloud all list data centre regions in Australia, so a cloud ERP can keep its data here. Security is shared: the provider protects the platform, and you control logins and multi-factor authentication. Ask for the region of the live data and of the backups in writing.' },
   ],
 
   video: {
@@ -212,6 +231,9 @@ module.exports = {
     { label: 'OAIC: APP guidelines, chapter 8, cross-border disclosure of personal information', url: 'https://www.oaic.gov.au/privacy/australian-privacy-principles-guidelines/chapter-8-app-8-cross-border-disclosure-of-personal-information/' },
     { label: 'Australian Signals Directorate: Cloud shared responsibility model for individuals and small and medium businesses', url: 'https://www.cyber.gov.au/business-government/protecting-devices-systems/cloud-computing/cloud-shared-responsibility-model-guidance-for-individuals-and-small-and-medium-businesses' },
     { label: 'Australian Signals Directorate: Small business cyber security guide', url: 'https://www.cyber.gov.au/sites/default/files/2025-01/ACSC_Small_business_cyber_security_guide_January_2025.pdf' },
+    { label: 'Amazon Web Services: AWS Regions', url: 'https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html' },
+    { label: 'Microsoft: List of Azure regions', url: 'https://learn.microsoft.com/en-us/azure/reliability/regions-list' },
+    { label: 'Google Cloud: Regions and zones', url: 'https://docs.cloud.google.com/compute/docs/regions-zones' },
   ],
 
   note: '<strong>How this guide was made.</strong> Prepared by TechAuditPros with the help of AI tools. The screens show our own live ERP demo for a tyre distributor with sample data, set to Australian dollars and captured on 10 December 2026. Australian rules are linked to their official sources above; this guide is not legal, privacy or tax advice.',

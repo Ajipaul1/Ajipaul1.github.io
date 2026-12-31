@@ -274,3 +274,9 @@ Search Console (28 days) showed four more pages between positions 30 and 50. Eac
 - New section #erp-company-checks before the FAQ: "Seven checks before you hire an ERP software development company in the USA" (ask this / why it matters / our answer), with US Copyright Office (Title 17, sections 101, 201, 204) and IRS record-keeping sources. One AI-made cinematic picture (assets/images/us-erp/usc-call.webp).
 - FAQ 12 to 16 (page + FAQ data): how to choose the company, who owns the code, try before paying, custom accounting software (honest: finance sync to the accounting software, not a ledger replacement).
 - Title and description not touched. Edit script: D:/Projects/_tools/tap-blog-kit/us9/strengthen_us_erp.py (run once).
+
+## 31-12-2026: lifting the pages nearest page one, round 3
+- /uk/manchester/: three sections (cloud ERP or server, small business, provider / partner / custom), 13 questions, "audit" as a service removed (rule 12), phone page no longer scrolls sideways. Title unchanged.
+- /blog/erp-implementation-guide.html: weeks column in the milestone table, small business section, 9 questions, title now starts "ERP Implementation Timeline".
+- /blog/cloud-erp-australia/: section "Is cloud ERP secure, and can the data be hosted in Australia?" with regions read on the AWS, Microsoft and Google pages; page and post source both changed.
+- /uk/best-website-design-companies-small-business/: section "What does a website design company do for you?", 10 questions, links in from two UK guides. Title unchanged.

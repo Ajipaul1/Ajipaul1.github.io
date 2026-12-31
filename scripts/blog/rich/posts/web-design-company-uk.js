@@ -211,6 +211,7 @@ ${TOOL}
   },
 
   related: [
+    { tag: 'Guide', url: '/uk/best-website-design-companies-small-business/', title: 'Nine UK website design companies compared' },
     { tag: 'Service', url: '/uk/website-development/', title: 'Website development for UK businesses' },
     { tag: 'Guide', url: '/blog/ecommerce-website-development-company-uk/' },
     { tag: 'Guide', url: '/blog/web-development-company-uk/' },

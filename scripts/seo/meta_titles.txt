@@ -5,7 +5,7 @@ blog/custom-website-vs-template.html | Custom Website vs. Template vs. Builder: 
 blog/ecommerce-seo-strategy/index.html | Ecommerce SEO Strategy for Product and Category Pages
 blog/ecommerce-website-development-india-shopify-woocommerce-custom.html | Ecommerce in India: Shopify vs WooCommerce vs Custom
 blog/ecommerce-website-development-uk.html | Ecommerce Website Development in the UK: What It Takes
-blog/erp-implementation-guide.html | ERP Implementation: Steps, Timeline, Cost and Why It Fails
+blog/erp-implementation-guide.html | ERP Implementation Timeline, Steps, Cost and Why It Fails
 blog/erp-implementation-uk-guide.html | ERP Implementation UK: Steps, Timeline, Cost and Partner
 blog/erp-system-examples.html | ERP System Examples From 8 Types of Business
 blog/gst-e-invoicing-and-your-erp-india.html | GST E-Invoicing and Your ERP: What to Automate
