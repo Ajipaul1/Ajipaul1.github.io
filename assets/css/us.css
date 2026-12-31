@@ -134,7 +134,7 @@
   .am-hero .x-film{ position:relative; inset:auto; aspect-ratio:4/3; margin-top:4.2rem; }
   .am-hero .x-film::after{ background:linear-gradient(0deg,#0B1A30 0,rgba(11,26,48,0) 15%); }
   .am-hero__in{ padding:0 var(--x-pad) 1.8rem; margin-top:0; } .am-hero h1{ font-size:1.02rem; color:rgba(255,255,255,.9); }
-  .am-say{ margin-top:.5rem; height:2.2em; font-size:clamp(2.05rem,9.2vw,3.2rem); } .am-say li{ bottom:auto; top:0; }
+  .am-say{ margin-top:.5rem; max-width:none; height:2.2em; font-size:clamp(2.05rem,9.2vw,3.2rem); } .am-say li{ bottom:auto; top:0; }
   .am-hero__lede{ margin-top:.4rem; font-size:1.03rem; line-height:1.45; } .am-cta .btn{ flex:1 1 100%; justify-content:center; }
   .am-own__g,.am-meet__g,.am-clock,.am-cpa dl,.am-lib__l{ grid-template-columns:1fr; } .am-own__g>div:first-child{ position:static; } .am-own__g .btn,.am-pick .btn,.am-day__f .btn{ width:100%; justify-content:center; box-sizing:border-box; }
   .am-meet .am-big img{ height:auto; aspect-ratio:4/3; } .am-day article{ flex-basis:80%; } .am-cmp{ min-width:0; font-size:.95rem; } .am-cmp th,.am-cmp td{ padding:.85rem .6rem; } .am-cmp tbody th{ width:26%; }

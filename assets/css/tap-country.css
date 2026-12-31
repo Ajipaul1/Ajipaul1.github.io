@@ -30,3 +30,14 @@
 @media (max-width:335px){ .nav{ padding-left:.75rem; padding-right:.75rem; } .nav .brand{ gap:.4rem; } .nav .brand b{ font-size:.98rem; } .nav .brand svg{ height:1.1rem; } }
 /* A long link on the homepage pushed small phones sideways */
 @media (max-width:400px){ .x-lnk{ white-space:normal; max-width:100%; } }
+
+/* Older pages with the white header: same button beside the three-line menu */
+@media (max-width:768px){
+  .ccnav--light{ margin:0 .55rem 0 auto; }
+  .ccnav.ccnav--light summary{ box-sizing:border-box; width:2.75rem; height:2.75rem; padding:0; justify-content:center; color:#0B1D33; border:1.5px solid rgba(11,29,51,.55); background:#fff; }
+  .ccnav.ccnav--light summary svg{ width:1.35rem; height:1.35rem; }
+  .ccnav--light .ccnav__t{ position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .ccnav.ccnav--light .ccnav__panel{ right:-3.2rem; z-index:1200; background:#fff; border:1px solid rgba(11,29,51,.16); }
+  .ccnav.ccnav--light .ccnav__panel a{ margin:0; border:0; color:#0B1D33; text-decoration:none; font-family:'Outfit',sans-serif; }
+}
+@media (min-width:769px){ .ccnav.ccnav--light{ display:none; } }
