@@ -5,7 +5,7 @@ import re, glob
 C = [('in', 'India', 'India'), ('ae', 'UAE', 'UAE'), ('uk', 'United Kingdom', 'UK'),
      ('us', 'United States', 'USA'), ('ca', 'Canada', 'Canada'), ('au', 'Australia', 'Australia')]
 A, Z = '<!-- cc:nav -->', '<!-- /cc:nav -->'
-CSS = '<link rel="stylesheet" href="/assets/css/tap-country.css?v=2">'
+CSS = '<link rel="stylesheet" href="/assets/css/tap-country.css?v=3">'
 JS = '<script src="/assets/js/tap-country.js?v=1" defer></script>'
 TOGGLE = re.compile(r'<button[^>]*class="[^"]*mobile-menu-toggle[^>]*>')
 GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>'
@@ -30,7 +30,7 @@ for p in glob.glob('**/*.html', recursive=True):
         s = TOGGLE.sub(lambda m: block + m.group(0), s, count=1)
     else:
         s = s.replace('<details class="mnav">', block + '<details class="mnav">', 1)
-    s = s.replace('tap-country.css?v=1"', 'tap-country.css?v=2"')
+    s = re.sub(r'tap-country\.css\?v=\d+', 'tap-country.css?v=3', s)
     if 'tap-country.css' not in s: s = s.replace('</head>', CSS + '\n</head>', 1) if '</head>' in s else s.replace('<link rel="preconnect"', CSS + '\n<link rel="preconnect"', 1)
     if 'tap-country.js' not in s: s = s.replace('</body>', JS + '\n</body>', 1)
     if s != s0:

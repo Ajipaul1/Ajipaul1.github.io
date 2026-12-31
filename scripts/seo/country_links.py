@@ -4,6 +4,7 @@ Safe to repeat: it replaces its own block.   python -I -X utf8 scripts/seo/count
 import re, glob, sys, zlib, collections
 from html.parser import HTMLParser
 A, Z = '<!--cc:link-->', '<!--/cc:link-->'
+CA, CZ = '<!--cc:card-->', '<!--/cc:card-->'   # the country box near the top of the article
 WHERE = [('uk', r'\b(uk|london|manchester|birmingham|scotland)\b'), ('ae', r'\b(uae|dubai|abu-dhabi)\b'), ('us', r'\b(usa|us|united-states)\b'),
          ('ca', r'\b(canada|toronto|calgary|vancouver)\b'), ('au', r'\b(au|australia|sydney|melbourne|brisbane|perth)\b'), ('in', r'\b(india|indian|mumbai|pune|kochi|kerala|calicut|gst)\b')]
 SPECIAL = {'how-much-does-a-website-cost': 'us'}
@@ -29,6 +30,25 @@ GEN = {'erp': ['Rules and taxes change from country to country, so we keep a pag
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'use', 'path', 'circle', 'rect', 'line', 'col', 'wbr', 'area', 'embed', 'track'}
 BAD = {'li', 'td', 'th', 'details', 'figure', 'blockquote', 'aside', 'form', 'header', 'footer', 'nav', 'a', 'button', 'script', 'style', 'template', 'dialog'}
 BADC = re.compile(r'card|note|faq|cta|quote|author|by-?line|source|hero|toc|calc|tool|foot|cv-|offer|related|disclaimer|lede|lead|kicker|meta|caption|box|tip|out\b|panel|result', re.I)
+
+TITLE = {'uk': 'Web design and SEO agency for UK businesses', 'ae': 'Web design and SEO company for UAE businesses', 'us': 'Web design and SEO company for US businesses',
+         'ca': 'Web design and SEO company for Canadian businesses', 'au': 'Web design and SEO company for Australian businesses', 'in': 'Web design and SEO company in India'}
+NAME = {'uk': 'United Kingdom', 'ae': 'UAE', 'us': 'United States', 'ca': 'Canada', 'au': 'Australia', 'in': 'India'}
+LINE = {'uk': 'Business in the UK? See our work, prices and film for your country.', 'ae': 'Business in the UAE? See our work, prices and film for your country.',
+        'us': 'Business in the USA? See our work, prices and film for your country.', 'ca': 'Business in Canada? See our work, prices and film for your country.',
+        'au': 'Business in Australia? See our work, prices and film for your country.', 'in': 'Business in India? See our work, starter price and film.'}
+
+def card(c):
+    if c: return (CA + '<aside class="ccbox" aria-label="Our page for %s"><a href="/%s/"><img src="/assets/images/home10/country-%s.webp" width="840" height="630" loading="lazy" alt=""><span><small>%s</small><b>%s</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></aside>' % (NAME[c], c, c, LINE[c], TITLE[c]) + CZ + '\n')
+    return CA + '<aside class="ccbox ccbox--all" aria-label="Our page for your country"><p>Web design and SEO company for your country</p><div>%s</div></aside>' % ''.join('<a href="/%s/">%s</a>' % (x, NAME[x]) for x in NAME) + CZ + '\n'
+
+def put_card(h, c):
+    m = re.compile(r'<h2[^>]*>').search(h, h.index('<h1')); i = m.start()
+    while True:
+        o = re.search(r'<(?:div|section)[^>]*>\s*$', h[max(0, i - 400):i])
+        if not o: break
+        i = max(0, i - 400) + o.start()
+    return h[:i] + card(c) + h[i:]
 
 class P(HTMLParser):
     def __init__(s, t):
@@ -65,6 +85,7 @@ for p in sorted(glob.glob('blog/**/*.html', recursive=True)):
     h0 = open(p, encoding='utf8', newline='').read()
     if re.search(r'http-equiv="refresh"|name="robots" content="[^"]*noindex', h0): continue
     h = re.sub(' ?' + re.escape(A) + '.*?' + re.escape(Z), '', h0, flags=re.S)
+    h = re.sub(re.escape(CA) + '.*?' + re.escape(CZ) + r'\n?', '', h, flags=re.S)
     slug = p[5:].replace('/index.html', '').replace('.html', ''); n = zlib.crc32(slug.encode()); k = topic(slug)
     c = SPECIAL.get(slug) or next((c for c, x in WHERE if re.search(x, slug)), None)
     if c: s = re.sub(r'\[(.*?)\]', r'<a href="/%s/">\1</a>' % c, S[k][n % 4]).format(who=WHO[c], the=THE[c], firm=FIRM.get(c, 'company'))
@@ -77,6 +98,8 @@ for p in sorted(glob.glob('blog/**/*.html', recursive=True)):
     def score(x): return (len(re.findall(KEY[k], x[1], re.I)) > 0) * 3 + (x[2] == 0) * 2 + (not x[3]) + (.25 <= x[4] / end <= .8) * 2 + bool(re.search(r'hire|choose|cost|price|quote|company|agency|partner|help|team|start', x[5] + ' ' + x[1], re.I)) * 2
     b = max(q, key=lambda x: (score(x), -abs(x[4] / end - .5)))
     h = h[:b[0]].rstrip() + ' ' + A + s + Z + h[b[0]:]
+    h = put_card(h, c)
+    if 'tap-country.css' not in h: h = h.replace('</head>', '<link rel="stylesheet" href="/assets/css/tap-country.css?v=3">\n</head>', 1)
     done[c or 'general'] += 1
     if show: print(slug, '|', c, k, '|', b[5].strip()[:50], '|', b[1][-150:], '>>', re.sub('<[^>]+>', '', s))
     elif h != h0: open(p, 'w', encoding='utf8', newline='').write(h); done['written'] += 1

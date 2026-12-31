@@ -41,3 +41,13 @@
   .ccnav.ccnav--light .ccnav__panel a{ margin:0; border:0; color:#0B1D33; text-decoration:none; font-family:'Outfit',sans-serif; }
 }
 @media (min-width:769px){ .ccnav.ccnav--light{ display:none; } }
+
+/* Country box near the top of every blog article (scripts/seo/country_links.py) */
+.ccbox{ margin:1.9rem 0; font-family:'Outfit',sans-serif; }
+.ccbox > a{ display:grid; grid-template-columns:9.5rem 1fr auto; align-items:center; gap:1.3rem; padding:.7rem 1.5rem .7rem .7rem; border-radius:1.1rem; background:#0B1D33; color:#fff !important; text-decoration:none !important; border:0; }
+.ccbox img{ display:block; width:100%; height:6.6rem; margin:0; object-fit:cover; border-radius:.7rem; box-shadow:none; }
+.ccbox small{ display:block; font-size:.98rem; line-height:1.4; color:rgba(255,255,255,.88) !important; } .ccbox b{ display:block; margin-top:.25rem; font-weight:600; font-size:1.28rem; line-height:1.25; letter-spacing:-.012em; color:#FFB38A !important; }
+.ccbox svg{ width:1.6rem; height:1.6rem; fill:none; stroke:#fff; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; transition:translate .2s; } .ccbox > a:hover svg{ translate:.3rem 0; } .ccbox > a:hover b{ text-decoration:underline; text-underline-offset:.2em; }
+.ccbox a:focus-visible{ outline:3px solid #D9531E; outline-offset:3px; }
+.ccbox--all{ padding:1.3rem 1.5rem 1.4rem; border-radius:1.1rem; background:#0B1D33; } .ccbox--all p{ margin:0 0 .9rem; font-weight:600; font-size:1.2rem; line-height:1.3; color:#fff !important; } .ccbox--all div{ display:flex; flex-wrap:wrap; gap:.6rem; } .ccbox.ccbox--all div a{ display:inline-flex; align-items:center; min-height:2.75rem; padding:0 1.1rem; box-sizing:border-box; border:1px solid rgba(255,255,255,.45); border-radius:2rem; color:#fff !important; text-decoration:none !important; font-size:1rem; font-weight:500; } .ccbox.ccbox--all div a:hover{ background:#D9531E; border-color:#D9531E; }
+@media (max-width:560px){ .ccbox > a{ grid-template-columns:6.4rem 1fr; gap:1rem; padding:.7rem 1rem .7rem .7rem; } .ccbox > a svg{ display:none; } .ccbox b{ font-size:1.12rem; } .ccbox small{ font-size:.92rem; } }
